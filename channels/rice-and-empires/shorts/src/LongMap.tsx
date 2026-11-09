@@ -41,6 +41,12 @@ const CAMS: Record<string, [Cam, Cam]> = {
   southernhan: [{lon: 109.6, lat: 22.2, w: 1350}, {lon: 109.2, lat: 21.9, w: 1250}],
   bachdang: [{lon: 106.9, lat: 20.8, w: 380}, {lon: 106.7, lat: 20.95, w: 260}],
   full: [{lon: 106.6, lat: 18.0, w: 1800}, {lon: 106.4, lat: 17.4, w: 2000}],
+  // L006 (1771–1789): reusable early-modern states
+  divided_1770: [{lon: 106.8, lat: 17.0, w: 1500}, {lon: 106.6, lat: 16.6, w: 1650}],
+  tayson_1771: [{lon: 108.4, lat: 14.6, w: 900}, {lon: 108.6, lat: 14.0, w: 700}],
+  tayson_march: [{lon: 106.6, lat: 18.4, w: 1100}, {lon: 106.2, lat: 19.6, w: 900}],
+  qing_1788: [{lon: 106.0, lat: 22.6, w: 900}, {lon: 105.6, lat: 22.1, w: 780}],
+  dongda_1789: [{lon: 105.86, lat: 20.98, w: 70}, {lon: 105.85, lat: 20.97, w: 52}],
 };
 
 type Lbl = {lon: number; lat: number; t: string; big?: boolean; color?: string; at?: number};
@@ -54,6 +60,11 @@ const LABELS: Record<string, Lbl[]> = {
   southernhan: [{lon: 113.26, lat: 23.13, t: 'SOUTHERN HAN', big: true, color: BRAND.vermilion, at: 0.1}, {lon: 105.85, lat: 21.03, t: 'Jinghai / Tĩnh Hải', big: true, at: 0.5}],
   bachdang: [{lon: 106.55, lat: 21.12, t: 'Bạch Đằng River', big: true, at: 0.15}, {lon: 107.15, lat: 20.55, t: 'Southern Han fleet', color: BRAND.vermilion, at: 0.45}],
   full: [{lon: 105.85, lat: 21.03, t: 'Red River region', big: true, color: BRAND.vermilion, at: 0.15}, {lon: 108.3, lat: 14.2, t: 'Champa', at: 0.45}, {lon: 105.2, lat: 12.6, t: 'Funan / Khmer lands', at: 0.6}],
+  divided_1770: [{lon: 105.85, lat: 21.03, t: 'Thăng Long · TRỊNH', big: true, at: 0.1}, {lon: 107.58, lat: 16.47, t: 'Phú Xuân · NGUYỄN', big: true, at: 0.3}, {lon: 106.5, lat: 17.95, t: 'Gianh River', color: BRAND.vermilion, at: 0.55}, {lon: 106.7, lat: 10.8, t: 'Gia Định', at: 0.7}],
+  tayson_1771: [{lon: 108.85, lat: 13.95, t: 'Tây Sơn', big: true, color: BRAND.vermilion, at: 0.15}, {lon: 109.22, lat: 13.77, t: 'Quy Nhơn', at: 0.45}, {lon: 107.58, lat: 16.47, t: 'Phú Xuân', at: 0.6}],
+  tayson_march: [{lon: 107.58, lat: 16.47, t: 'Phú Xuân', big: true, at: 0.05}, {lon: 105.68, lat: 18.67, t: 'Nghệ An', at: 0.35}, {lon: 105.9, lat: 20.15, t: 'Tam Điệp', at: 0.55}, {lon: 105.85, lat: 21.03, t: 'Thăng Long', big: true, color: BRAND.vermilion, at: 0.7}],
+  qing_1788: [{lon: 106.85, lat: 22.34, t: 'Guangxi', big: true, color: BRAND.vermilion, at: 0.05}, {lon: 103.2, lat: 23.6, t: 'Yunnan', big: true, color: BRAND.vermilion, at: 0.15}, {lon: 106.73, lat: 21.97, t: 'Border pass', at: 0.4}, {lon: 105.85, lat: 21.03, t: 'Thăng Long', big: true, at: 0.65}],
+  dongda_1789: [{lon: 105.875, lat: 20.87, t: 'Hà Hồi', at: 0.15}, {lon: 105.84, lat: 20.925, t: 'Ngọc Hồi', big: true, color: BRAND.vermilion, at: 0.35}, {lon: 105.82, lat: 21.01, t: 'Đống Đa', big: true, color: BRAND.vermilion, at: 0.55}, {lon: 105.855, lat: 21.035, t: 'Thăng Long', at: 0.7}],
 };
 // Arrows (from → to), drawn as brush strokes.
 const ARROWS: Record<string, [number, number][][]> = {
@@ -61,6 +72,10 @@ const ARROWS: Record<string, [number, number][][]> = {
   nanzhao: [[[100.6, 25.1], [102.4, 23.9], [104.3, 22.3], [105.6, 21.2]]],
   southernhan: [[[112.8, 22.8], [110.6, 21.0], [108.2, 20.6], [107.0, 20.8]]],
   bachdang: [[[107.6, 20.35], [107.2, 20.6], [106.9, 20.85]]],
+  tayson_1771: [[[108.85, 13.95], [108.6, 15.2], [107.7, 16.4]]],
+  tayson_march: [[[107.58, 16.47], [106.5, 17.6], [105.75, 18.6], [105.75, 19.8], [105.9, 20.15], [105.85, 21.0]]],
+  qing_1788: [[[106.85, 22.4], [106.73, 21.97], [106.3, 21.5], [105.9, 21.1]], [[103.0, 23.6], [104.2, 22.6], [105.2, 21.8]]],
+  dongda_1789: [[[105.88, 20.8], [105.875, 20.87], [105.84, 20.925], [105.845, 21.0]], [[105.78, 20.9], [105.8, 20.97], [105.82, 21.005]]],
 };
 // Tinted zones: [lon, lat, radius°]
 const ZONES: Record<string, [number, number, number][]> = {
@@ -70,6 +85,16 @@ const ZONES: Record<string, [number, number, number][]> = {
   annan: [[105.85, 21.0, 0.9]],
   southernhan: [[112.5, 23.2, 2.4], [109.5, 22.6, 1.8]],
   full: [[105.9, 21.0, 1.3], [105.8, 19.5, 1.0], [107.0, 17.2, 0.9]],
+  divided_1770: [[105.9, 20.6, 1.5], [107.6, 16.4, 1.2], [108.8, 13.6, 1.1]],
+  tayson_1771: [[108.85, 13.95, 0.6]],
+};
+
+// Dashed frontier lines (e.g. the Trịnh–Nguyễn line at the Gianh River) and fort markers (small squares).
+const LINES: Record<string, [number, number][][]> = {
+  divided_1770: [[[105.3, 18.05], [105.9, 17.85], [106.47, 17.7]]],
+};
+const FORTS: Record<string, [number, number][]> = {
+  dongda_1789: [[105.875, 20.87], [105.84, 20.925], [105.82, 21.01]],
 };
 
 export const RedRiverMap: React.FC<{state: string; frames: number; cinzel: string; body: string}> = ({state, frames, cinzel, body}) => {
@@ -115,6 +140,14 @@ export const RedRiverMap: React.FC<{state: string; frames: number; cinzel: strin
           const [x, y] = P(106.62 + i * 0.022, 20.97 - i * 0.012);
           return <line key={i} x1={x} y1={y - 8 * k} x2={x} y2={y + 8 * k} stroke={BRAND.ink} strokeWidth={2.5 * k} opacity={reveal(0.55)} />;
         })}
+      {(LINES[state] ?? []).map((l, i) => (
+        <path key={`l${i}`} d={path(l)} fill="none" stroke={BRAND.vermilion} strokeWidth={6 * k} strokeDasharray={`${18 * k} ${12 * k}`} opacity={reveal(0.45)} />
+      ))}
+      {(FORTS[state] ?? []).map(([lo, la], i) => {
+        const [x, y] = P(lo, la);
+        const s = 22 * k;
+        return <rect key={`f${i}`} x={x - s / 2} y={y - s / 2} width={s} height={s} fill="none" stroke={BRAND.ink} strokeWidth={4 * k} opacity={reveal(0.1 + i * 0.2)} />;
+      })}
       {(ARROWS[state] ?? []).map((a, i) => {
         const d = interpolate(p, [0.2, 0.7], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
         const end = P(...(a[a.length - 1] as [number, number]));
