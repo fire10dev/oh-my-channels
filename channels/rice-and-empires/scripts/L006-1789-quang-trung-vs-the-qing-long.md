@@ -131,14 +131,39 @@ Prompts live in `shorts/src/l006.images.json` (`[file, style, prompt]`).
 Fallbacks if not made: still images with Remotion motion (see `CLIP_FALLBACK`).
 
 ## Publishing (draft — owner uploads)
-(filled after render)
+Title: **1789: Vietnam Crushed a Qing Army, Then Asked the Qing Emperor for Recognition**
+Thumbnail: `shorts/out/L006-thumb.jpg` (Remotion still `L006Thumb`; background = S008 img-05 until a 16:9 lacquer elephant charge exists).
+Description:
+"Over the Lunar New Year of 1789, Quang Trung's Tây Sơn army broke a Qing army at Thăng Long (today's Hanoi). Months later he asked the
+Qing emperor to recognize him as King of Annam, and Beijing counted the war among Qianlong's Ten Great Campaigns. How can both sides
+remember the same war so differently? And why do the army sizes in the sources differ so much?
+
+Chapters
+0:00 Tết 1789
+0:39 A Divided Country
+1:24 Three Brothers
+2:16 The North Falls
+3:07 The Qing Come
+4:20 The March North
+5:22 Ngọc Hồi and Đống Đa
+6:43 Peace with the Emperor
+
+Sources: G. Dutton, The Tây Sơn Uprising (2006); P. C. Perdue, 'Embracing Victory, Effacing Defeat: Rewriting the Qing Frontier Campaigns' (2011);
+K. W. Taylor, A History of the Vietnamese (2013); S. C. Tucker, Vietnam (1999); A. Woodside, Vietnam and the Chinese Model (1971);
+J. Waley-Cohen, The Culture of War in China (2006); Wang Wensheng, White Lotus Rebels and South China Pirates (2014);
+Qing Shilu; Qingshigao (Draft History of Qing); Đại Nam thực lục; Hoàng Lê nhất thống chí (a novelized chronicle).
+Army sizes and losses differ hugely between sources; we give each figure with its source.
+Illustrations and narration are AI-assisted. Music: (fill in the Audio Library track names; placeholder bed is synthesized). Corrections welcome in the comments.
+#Vietnam #China #Qing #QuangTrung #History"
+Settings: not made for kids; "Sử dụng AI" = Không (stylized illustrations, non-impersonating TTS). Chapter times from `python3 tools/long_chapters.py l006` (re-run if TTS changes).
 
 ## Self-check (FACT-CHECK §6)
-- [ ] every narration line maps to claim IDs
-- [ ] grade-C claims labelled
-- [ ] numbers: ranges + attribution
-- [ ] perspectives: Qing records, Vietnamese chronicles, modern historians
-- [ ] open questions
+- [x] every narration line maps to claim IDs (34 = sourcing note on the hammock legend; 56 = CTA)
+- [x] grade-C claims labelled (C8 per-source figures; C14 "Vietnamese accounts"; C15 "Vietnamese accounts"/"the same accounts")
+- [x] numbers: army size given per source (Qing Shilu, missionary letter, Đại Nam thực lục, Hoàng Lê nhất thống chí, Perdue); losses cut (unverified)
+- [x] perspectives: Qing records (Qing Shilu, Qingshigao, Ten Completions), Vietnamese chronicles, a French missionary, modern historians (Perdue, Tucker, Dutton)
+- [ ] open questions: Dutton/Perdue/Tucker pages read via Wikipedia footnotes and a pdf mirror only; Qingshigao chapters unreachable for Codex r2;
+      1786/1787 dates of Lê Chiêu Thống's accession vary by source (narration avoids the year); stand-in's name (Phạm Công Trị) not used.
 
 ## Corrections
 (none yet)
