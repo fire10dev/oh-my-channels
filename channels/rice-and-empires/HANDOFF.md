@@ -11,7 +11,7 @@ Plans and the copy-paste session prompts live in `docs/plans/LONG-BATCH-HANDOFF.
 - ✅ Composition `L006` + `L006Thumb` in `Root.tsx`. Tooling changes (additive, L003 unchanged): timeline ribbon configurable per video (`shorts/src/<vid>.ribbon.json`), per-video clip fallback (`<vid>.clipfallback.json`), Vietnamese titles fall back to Be Vietnam Pro (Cinzel lacks ọ/ồ/ễ), Thumb loads the Vietnamese subset.
   New generic map states in `LongMap.tsx`: `divided_1770`, `tayson_1771`, `tayson_march`, `qing_1788`, `dongda_1789` (+ `LINES`/`FORTS` layers). Test stills OK.
 - ✅ Thumbnail `shorts/out/L006-thumb.jpg` (bg = S008 img-05, 9:16 upscaled → replace with a 16:9 lacquer elephant charge when images exist).
-- 🔴 Images: 0/55 new. All 55 are placeholders (`shorts/public/l006/.placeholders`, brand lacquer.jpg). gen.mjs failed on all 3 sources in the parallel L007 run (AI Studio `locator.fill` timeout, Gemini FAIL, Flow click timeout → probably signed out). Prompts: `shorts/src/l006.images.json`; ready queue `tools/queue_l006.json`.
+- 🔴 Images: 0/55 new. All 55 are placeholders (`shorts/public/l006/.placeholders`, brand lacquer.jpg). gen.mjs failed on all 3 sources in the parallel L007 run (AI Studio `locator.fill` timeout, Gemini FAIL, Flow click timeout; retry 06:57 failed the same way → probably signed out; L006 run not started to avoid two runs on one profile). Prompts: `shorts/src/l006.images.json`; ready queue `tools/queue_l006.json`.
 - ⏭ Clips: none made (Flow unusable without the built-in browser). Fallbacks: S008 img-00/06/05 (`shorts/src/l006.clipfallback.json`).
 - 🎵 Music: L003 placeholder beds (`shorts/src/l006.music.json`).
 
