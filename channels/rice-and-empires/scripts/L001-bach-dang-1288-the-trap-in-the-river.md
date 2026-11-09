@@ -56,7 +56,7 @@ Image tags: **[R]** artistic reconstruction · **[A]** artwork based on the docu
 | | **6 · The trap** | | | |
 | 28 | The Vietnamese commander was Prince Trần Hưng Đạo, still honoured today in temples along this river. | B14 | Người chỉ huy phía Đại Việt là Hưng Đạo Vương Trần Quốc Tuấn, đến nay vẫn được thờ trong các đền dọc con sông này. | new-19 [R] small riverside shrine |
 | 29 | Before the fleet came, his forces drove large sharpened stakes into the riverbed. | S002:C12 B7 | Trước khi hạm đội đến, quân của ông đóng những cọc gỗ lớn vót nhọn xuống lòng sông. | s002/img-07 |
-| 30 | The usual account goes like this. At high water, the stakes were hidden. The fleet was drawn in. As the tide fell, the ships were caught on the stakes, and then attacked. | S002:C12 B7 | Cách kể quen thuộc là thế này: khi nước lớn, cọc bị che khuất. Hạm đội bị dụ vào. Khi nước rút, thuyền mắc vào những hàng cọc, rồi bị tấn công. | new-10a [D] high tide / new-10b [D] falling tide |
+| 30 | The usual account goes like this. At high water, the stakes were hidden. The fleet was drawn in. As the tide fell, the ships were caught on the stakes, and then attacked. | S002:C12 B7 | Cách kể quen thuộc là thế này: khi nước lớn, cọc bị che khuất. Hạm đội bị dụ vào. Khi nước rút, thuyền mắc vào những hàng cọc, rồi bị tấn công. | new-10a [D] high tide / new-10b [R] falling tide |
 | 31 | Most historical sources agree on that core. The details are still debated: when exactly the stakes went in, where the fleet was caught, and how stakes this large were set into the riverbed at all. | B7 | Phần cốt lõi đó được đa số nguồn đồng ý. Chi tiết thì vẫn còn tranh luận: cọc được đóng chính xác lúc nào, hạm đội bị mắc ở đâu, và những cọc lớn như vậy được đóng xuống lòng sông bằng cách nào. | new-10b |
 | 32 | What the sources agree on is the result. The Yuan fleet withdrawing down the Bạch Đằng was trapped and destroyed. | S002:C12 S002:C13 | Điều các nguồn thống nhất là kết quả: hạm đội Nguyên rút theo sông Bạch Đằng bị mắc bẫy và bị phá. | new-18 [R] Yuan junks among stakes, fire |
 | 33 | On land, the retreating army was attacked on its way north through the mountains. Toghan himself barely made it back to China. | B4 | Trên bộ, đạo quân rút lui bị đánh dọc đường núi lên phía bắc. Bản thân Thoát Hoan chạy về được Trung Quốc trong gang tấc. | new-11 |
@@ -145,7 +145,7 @@ River as a character: new-08 (map) → new-17 (low-tide mudflats) → new-10a/10
 - new-03 [R] Yuan imperial hall, emperor on throne (no readable text) · new-04 [R] envoys with gift boxes before a court
 - new-05 [R] Yuan war junks along a rocky coast · new-06 [R] grain junks at sea · new-07 [R] convoy burning at night
 - new-08 [D] stylized lacquer map of a tidal river mouth with islands, two route arrows (no letters) · new-09 [R] 10th-century small oared boats among stakes
-- new-10a [D] river cross-section, high water hides stakes · new-10b [D] same, falling water, junk hull caught on stakes · new-10c [D] decorative timeline bar with a blurred band (date range)
+- new-10a [D] river cross-section, high water hides stakes · new-10b [R] falling water, junk stranded on stakes (Lite gave a scene, not a cross-section) · new-10c [D] decorative timeline bar with a blurred band (date range)
 - new-11 [R] army camp in rain, then marching north through mountains · new-12 [R] two old books, one Chinese-style, one Vietnamese-style
 - new-13 [A] aerial view of rice fields and ponds beside a wide river · new-14 [A] open-air pond with stakes and a small pavilion
 - new-15 [R] golden statue carried by envoys · new-16 [R] calm river at dawn, rotting stakes in mud · new-17 [R] mudflats and narrow channels between rocky islets at low tide
@@ -167,8 +167,38 @@ Thumbnail (review r1 §6): a Yuan junk caught above sharpened stakes as the tide
 3. Waikato C14 calibrated ranges (VMAP page) for #41.
 4. ~~Codex r1~~ skipped (owner). VI column owner-OK.
 
-## Publishing (draft)
-Title: **The Trap in the River: How Đại Việt Beat Kublai Khan's Fleet (1288)** — alt: *Wooden Stakes vs. the Yuan Navy: Bạch Đằng, 1288*
-Description: one paragraph + chapters + sources (Lien et al. 2011; Taylor 2013; Lo 2012; Baldanza 2016; Anderson 2014; Miksic & Yian 2016;
-Sun 2014; Pringle 2009) + "Army and fleet sizes are unknown; we give none. Illustrations are artistic reconstructions, not records.
-Illustrations and narration are AI-assisted. Corrections welcome."
+## Publishing (final 2026-11-09; owner watched the draft render 14:16 and said OK)
+**Published 2026-11-09 14:22 (+07), Public: https://youtu.be/fZFcYTAF4uA**
+File: `shorts/out/L001-bach-dang-1288.mp4` (9:30, −14.2 LUFS). Not made for kids. "Altered or synthetic content" = No (stylized art, see AGENTS §5).
+Title: **The Trap in the River: How Đại Việt Beat Kublai Khan's Fleet (1288)**
+Description:
+```
+In 1288, a Yuan fleet sent by Kublai Khan was destroyed on the Bạch Đằng River in northern Vietnam, caught on wooden stakes driven into the riverbed. Archaeologists have since found three stake yards near Quảng Yên. What can the mud prove, what can't it prove, and why did the winner still send tribute?
+
+Chapters
+0:00 Cold open
+0:46 An invitation that was refused
+1:23 Twice before
+2:18 The third invasion
+2:46 Hunger
+3:42 A river with a memory
+4:30 The trap
+5:24 What the mud says
+7:53 The winner pays tribute
+9:09 Outro
+
+Key sources
+- Lê Thị Liên, Nguyễn Thị Mai Hương, C. Pham, M. Staniforth, J. Delgado, J. Kimura, R. Sasaki, "Understanding the Bach Dang Battlefield from recent research results" (2011)
+- K. W. Taylor, A History of the Vietnamese (2013)
+- Lo Jung-pang, China as a Sea Power, 1127–1368 (2012)
+- K. Baldanza, Ming China and Vietnam (2016)
+- J. Anderson, in China's Encounters on the South and Southwest (2014)
+- J. N. Miksic and Goh G. Y., Ancient Southeast Asia (2016)
+- H. Pringle, Archaeology 62(4) (2009)
+
+Army and fleet sizes are unknown; we give none. Illustrations are artistic reconstructions, not historical records. Illustrations and narration are AI-assisted. Corrections welcome in the comments.
+
+#Vietnam #History #Mongols #KublaiKhan #Archaeology
+```
+Pinned comment: "Spotted an error? Tell us with a source and we'll correct it."
+Thumbnail (later): Yuan junk caught on stakes as the tide falls (new-18 or new-10b), text THE RIVER TRAP.

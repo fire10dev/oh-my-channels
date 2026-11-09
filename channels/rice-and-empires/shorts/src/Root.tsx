@@ -142,7 +142,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition
       id="L001"
       component={LongVideo}
-      defaultProps={{lines: l001 as LongLine[], timeline: l001t as LongTimed[], dir: 'l001', title: 'THE TRAP IN THE RIVER', subtitle: 'Bạch Đằng · 1288'}}
+      defaultProps={{lines: l001 as LongLine[], timeline: l001t as LongTimed[], dir: 'l001', title: 'THE TRAP IN THE RIVER', subtitle: 'Bạch Đằng · 1288', bgm: 'bgm/ambient-long.mp3', bgmVolume: 0.1}}
       width={1920}
       height={1080}
       fps={LONG_FPS}

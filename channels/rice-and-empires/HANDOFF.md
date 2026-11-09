@@ -73,5 +73,16 @@ S006 not uploaded (waits for img-02 regen). Pinned comments not posted yet.
   Build: `python3 tools/md2long.py scripts/L001-*.md l001 tools/say_l001.json` (writes `shorts/src/l001.json`; placeholder timeline if no TTS)
   → TTS `cd tools && .venv/bin/python tts_kokoro.py ../shorts/src/l001.json ../shorts/public/l001 af_heart 1.0` → copy timeline to
   `shorts/src/l001.timeline.json` → images `shorts/public/l001/<key>.jpg` (re-run md2long) → render → loudnorm → `python3 tools/long_chapters.py l001` for description chapters.
+- **L001 images done 2026-11-09 13:56**: 32/32 in git-ignored `shorts/public/l001/` (only on the owner's Mac). 7 at 2752×1536
+  (Nano Banana 2.1: new-01..04, 06, 07, 09), 25 at 1376×768 (Nano Banana 2 Lite, owner chose Lite instead of waiting for the 15:00 reset).
+  Worker pitfall: in a long chat AI Studio re-renders older images with new blob URLs → "first new src" grabbed old images (5 duplicates).
+  Fix in the run: compare 16×9 pixel signatures, take the LAST fresh image; always `md5 -r` for duplicates + contact sheet after a batch.
+- **L001 PUBLISHED 2026-11-09 14:22 (+07)**: https://youtu.be/fZFcYTAF4uA — Public (goes live after SD processing), owner OK in chat
+  ("Xem xong, OK" + chose "Công khai ngay"). Uploaded via the built-in browser (Studio works there on the owner's Mac). Not for kids;
+  Sử dụng AI = Không. No custom thumbnail, no pinned comment yet, no playlist.
+- **L001 draft rendered 2026-11-09 14:14**: `shorts/out/L001-bach-dang-1288.mp4` (git-ignored, owner's Mac) 9:30, −14.2 LUFS, 758 MB,
+  Kokoro af_heart 1.0 (≈ 163 wpm), BGM `DUR=720 NAME=ambient-long tools/make_ambient.sh`. Chapters: `python3 tools/long_chapters.py l001`.
+  Owner to watch; then upload (owner drags file) with title/description from the script §Publishing + chapter list.
+  Optional later: regenerate the 25 Lite images at 2K with 2.1 (queue `tools/l001_images.json`).
   Images: 22 new 16:9 keys + 10 `s002-img-NN` keys (S002 images live only on the night machine; better: new 16:9 versions).
 - Rebuild the narration table from the Shorts: `python3 tools/build_long.py . > rows.md` (row list + Codex fixes live in that file).
