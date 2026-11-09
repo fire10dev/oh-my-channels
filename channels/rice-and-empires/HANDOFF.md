@@ -79,7 +79,7 @@ S006 not uploaded (waits for img-02 regen). Pinned comments not posted yet.
   Fix in the run: compare 16×9 pixel signatures, take the LAST fresh image; always `md5 -r` for duplicates + contact sheet after a batch.
 - **L001 PUBLISHED 2026-11-09 14:22 (+07)**: https://youtu.be/fZFcYTAF4uA — Public (goes live after SD processing), owner OK in chat
   ("Xem xong, OK" + chose "Công khai ngay"). Uploaded via the built-in browser (Studio works there on the owner's Mac). Not for kids;
-  Sử dụng AI = Không. No custom thumbnail, no pinned comment yet, no playlist.
+  Sử dụng AI = Không. Thumbnail 14:25: Still `ThumbL001` (`shorts/src/Thumb.tsx`, new-10b + "THE RIVER TRAP"), owner dragged it in. No pinned comment yet, no playlist.
 - **L001 draft rendered 2026-11-09 14:14**: `shorts/out/L001-bach-dang-1288.mp4` (git-ignored, owner's Mac) 9:30, −14.2 LUFS, 758 MB,
   Kokoro af_heart 1.0 (≈ 163 wpm), BGM `DUR=720 NAME=ambient-long tools/make_ambient.sh`. Chapters: `python3 tools/long_chapters.py l001`.
   Owner to watch; then upload (owner drags file) with title/description from the script §Publishing + chapter list.

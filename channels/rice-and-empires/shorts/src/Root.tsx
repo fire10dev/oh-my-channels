@@ -1,5 +1,6 @@
 import {Composition, Still} from 'remotion';
 import {Avatar, Banner, BannerSafe} from './Brand';
+import {Thumb} from './Thumb';
 import {FPS, ListShort, totalFrames} from './ListShort';
 import {LONG_FPS, LongVideo, longFrames, type LongLine, type LongTimed} from './LongVideo';
 import l001 from './l001.json';
@@ -40,6 +41,7 @@ export const RemotionRoot: React.FC = () => (
     <Still id="Avatar" component={Avatar} width={800} height={800} />
     <Still id="Banner" component={Banner} width={2560} height={1440} />
     <Still id="BannerSafe" component={BannerSafe} width={2560} height={1440} />
+    <Still id="ThumbL001" component={Thumb} width={1280} height={720} defaultProps={{img: 'l001/new-10b.jpg', title: 'THE RIVER TRAP', tag: '1288', focusX: 30}} />
     <Composition
       id="S001"
       component={ListShort}
