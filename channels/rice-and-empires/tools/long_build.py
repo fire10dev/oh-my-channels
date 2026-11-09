@@ -4,6 +4,7 @@ Usage: python3 tools/long_build.py scripts/L003-*.md l003 tools/say_l003.json
 Table rows: | NN | ch | EN narration | claims | shots | VI |
 Shots: iNN (new image <vid>/img-NN.jpg) · sN:NN (reused 9:16 image from Short N) · MAP:<state> · TL:<year|full> · CLIP:<n>
        CARD:<n|end> (chapter card, own segment before/after the row) · SRC:<text> (lower-third over the row, not a shot).
+Ribbon: optional shorts/src/<vid>.ribbon.json = {y0,y1,start,end,marks,caption,chYear,lead?}.
 Music: optional shorts/src/<vid>.music.json = [{src, fromCh, gain?}] (paths under shorts/public).
 Clips: <vid>/clip-<n>.mp4 if present, else the fallback image in CLIP_FALLBACK.
 """
@@ -60,7 +61,9 @@ missing = sorted({s['src'] for r in rows for s in r['shots'] if 'src' in s and n
 out = pathlib.Path(f'shorts/src/{vid}.json')
 mf = pathlib.Path(f'shorts/src/{vid}.music.json')
 music = json.loads(mf.read_text()) if mf.exists() else []
-out.write_text(json.dumps({'chapters': chapters, 'rows': rows, 'music': music}, ensure_ascii=False, indent=1))
+rf = pathlib.Path(f'shorts/src/{vid}.ribbon.json')  # optional timeline-ribbon config (LongVideo RibbonCfg)
+extra = {'ribbon': json.loads(rf.read_text())} if rf.exists() else {}
+out.write_text(json.dumps({'chapters': chapters, 'rows': rows, 'music': music, **extra}, ensure_ascii=False, indent=1))
 pathlib.Path(f'shorts/src/{vid}.scenes.json').write_text(
     json.dumps([{'id': r['id'], 'say': r['say']} for r in rows], ensure_ascii=False, indent=1))
 print(f"{len(rows)} rows, {sum(len(r['sub'].split()) for r in rows)} words, "
