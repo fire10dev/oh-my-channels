@@ -63,7 +63,15 @@ S006 not uploaded (waits for img-02 regen). Pinned comments not posted yet.
 `tools/upload/upload.mjs` (YouTube Data API v3; usage in README). Playwright variant dropped: Google blocks sign-in in automated Chrome. Dry-run parsing works; blocked on owner creating the OAuth client (`~/.cache/rice-youtube/client_secret.json`) + `auth`. Then test `S006 --private --confirm`. Test link: (pending)
 
 ## Long videos (owner 2026-11-08: "từ tư liệu đã có làm videos dài")
-- `scripts/L001-vietnam-two-thousand-years-what-we-know.md` — 16:9, ~2,070 words ≈ 14 min, 11 chapters, chronological, built only from the
-  reviewed Short lines (S002–S011) + 2 framing lines. Codex `docs/reviews/L001-r1..r3.md`; v4 wording not re-reviewed. Owner: review VI column.
-- Next: build a 16:9 `LongVideo` composition (chapter cards, 9:16 images pillarboxed on blurred copy), TTS, render. Chapters 1/6/8 need S009–S011 images.
+- **L001 topic changed 2026-11-08** (owner: "2000 năm quá tham vọng… kênh không phải dạy lịch sử"): old overview archived in
+  `scripts/_archive/L001-old-vietnam-two-thousand-years.md`. New: `scripts/L001-bach-dang-1288-the-trap-in-the-river.md` — v2 2026-11-09
+  after an editorial review (log in the file), archaeology checked against the full Lien et al. 2011 paper; 1,469 words ≈ 10.5 min.
+  Branch `video/long-001`. Not Codex-reviewed; owner: review VI column. Open questions for round 3 at the end of the file.
+- **`LongVideo` composition built 2026-11-09** (`shorts/src/LongVideo.tsx`, 1920×1080, id `L001`): chapter cards, chapter label top-left,
+  image tag top-right ([R]/[A]/[D] → "Artistic reconstruction" …), bottom captions ≤ 12-word chunks, title/split/end cards, 9:16 images
+  pillarboxed, missing image → placeholder. Layout constants `shorts/src/long.config.json`.
+  Build: `python3 tools/md2long.py scripts/L001-*.md l001 tools/say_l001.json` (writes `shorts/src/l001.json`; placeholder timeline if no TTS)
+  → TTS `cd tools && .venv/bin/python tts_kokoro.py ../shorts/src/l001.json ../shorts/public/l001 af_heart 1.0` → copy timeline to
+  `shorts/src/l001.timeline.json` → images `shorts/public/l001/<key>.jpg` (re-run md2long) → render → loudnorm → `python3 tools/long_chapters.py l001` for description chapters.
+  Images: 22 new 16:9 keys + 10 `s002-img-NN` keys (S002 images live only on the night machine; better: new 16:9 versions).
 - Rebuild the narration table from the Shorts: `python3 tools/build_long.py . > rows.md` (row list + Codex fixes live in that file).

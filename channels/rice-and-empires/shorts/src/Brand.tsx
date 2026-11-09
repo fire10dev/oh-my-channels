@@ -16,7 +16,7 @@ export const BRAND = {
 };
 
 // Dong Son bronze drum sun: 14-ray star + rings. Pure SVG so it stays crisp at 98 px.
-const DrumStar: React.FC<{size: number}> = ({size}) => {
+export const DrumStar: React.FC<{size: number}> = ({size}) => {
   const c = 400;
   const rays = 14;
   const star = Array.from({length: rays * 2}, (_, i) => {

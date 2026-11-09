@@ -1,6 +1,9 @@
 import {Composition, Still} from 'remotion';
 import {Avatar, Banner, BannerSafe} from './Brand';
 import {FPS, ListShort, totalFrames} from './ListShort';
+import {LONG_FPS, LongVideo, longFrames, type LongLine, type LongTimed} from './LongVideo';
+import l001 from './l001.json';
+import l001t from './l001.timeline.json';
 import s001 from './s001.json';
 import s001t from './s001.timeline.json';
 import s002 from './s002.json';
@@ -135,6 +138,15 @@ export const RemotionRoot: React.FC = () => (
       height={1920}
       fps={FPS}
       durationInFrames={totalFrames(s011t)}
+    />
+    <Composition
+      id="L001"
+      component={LongVideo}
+      defaultProps={{lines: l001 as LongLine[], timeline: l001t as LongTimed[], dir: 'l001', title: 'THE TRAP IN THE RIVER', subtitle: 'Bạch Đằng · 1288'}}
+      width={1920}
+      height={1080}
+      fps={LONG_FPS}
+      durationInFrames={longFrames(l001 as LongLine[], l001t as LongTimed[])}
     />
   </>
 );
