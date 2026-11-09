@@ -5,6 +5,24 @@ For a fresh Claude session (other account / other machine) continuing this work.
 ## Next: long-video batch L004–L007 (Vietnam × China)
 Plans and the copy-paste session prompts live in `docs/plans/LONG-BATCH-HANDOFF.md`. Run one video per session and one session per night.
 
+## L006 long video "1789: Quang Trung vs the Qing" — 2026-11-10 06:15–08:40 (+07), branch `long/L006` (worktree `yt-channel-asia-history-L006`), NOT rendered
+- ✅ Script `scripts/L006-1789-quang-trung-vs-the-qing-long.md` v4: 56 rows, 1,241 words, 8 chapters, claims C1–C25, Codex r1–r3 (`docs/reviews/L006-r*.md`; r3 FAIL → fixed/hedged, not re-reviewed). §Publishing + self-check written.
+- ✅ Kokoro TTS (af_heart 1.0): `shorts/public/l006/vo-*.wav` (git-ignored), 488 s → video ≈ 9:05. `tools/say_l006.json`. Chapters: `python3 tools/long_chapters.py l006`.
+- ✅ Composition `L006` + `L006Thumb` in `Root.tsx`. Tooling changes (additive, L003 unchanged): timeline ribbon configurable per video (`shorts/src/<vid>.ribbon.json`), per-video clip fallback (`<vid>.clipfallback.json`), Vietnamese titles fall back to Be Vietnam Pro (Cinzel lacks ọ/ồ/ễ), Thumb loads the Vietnamese subset.
+  New generic map states in `LongMap.tsx`: `divided_1770`, `tayson_1771`, `tayson_march`, `qing_1788`, `dongda_1789` (+ `LINES`/`FORTS` layers). Test stills OK.
+- ✅ Thumbnail `shorts/out/L006-thumb.jpg` (bg = S008 img-05, 9:16 upscaled → replace with a 16:9 lacquer elephant charge when images exist).
+- 🔴 Images: 0/60 new. All 60 are placeholders (`shorts/public/l006/.placeholders`, brand lacquer.jpg). gen.mjs failed on all 3 sources in the parallel L007 run (AI Studio `locator.fill` timeout, Gemini FAIL, Flow click timeout → probably signed out). Prompts: `shorts/src/l006.images.json`; ready queue `tools/queue_l006.json`.
+- ⏭ Clips: none made (Flow unusable without the built-in browser). Fallbacks: S008 img-00/06/05 (`shorts/src/l006.clipfallback.json`).
+- 🎵 Music: L003 placeholder beds (`shorts/src/l006.music.json`).
+
+### Remaining (in order)
+1. Images (one video at a time — check `pgrep -fl gen.mjs` first): `cd tools/imagegen && IMG_AR=16:9 node gen.mjs run ../queue_l006.json $TMPDIR/stage-l006`
+   (if signed out: owner runs `node gen.mjs login` once). Then `tools/long_import.sh l006` until `.placeholders` is empty.
+2. Optional: re-make the thumbnail bg as 16:9 (`shorts/public/l006/thumb-bg.jpg`) → `npx remotion still src/index.ts L006Thumb out/L006-thumb.png`.
+3. Render: `python3 tools/long_build.py scripts/L006-*.md l006 tools/say_l006.json` → `cd shorts && npx remotion render src/index.ts L006 out/L006-raw.mp4`
+   → `ffmpeg -i out/L006-raw.mp4 -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:v copy out/L006-quang-trung-1789.mp4` + contact sheet.
+4. Owner: read the VI column + claims C1–C25; listen to Vietnamese names (`tools/say_l006.json`); pick Audio Library music; upload after OK.
+
 ## L003 long video "1,000 years of Chinese rule" — overnight 2026-11-09 → 10 (branch `night/2026-11-09`, NOT rendered)
 State 00:35 (+07), stopped at the usage limit:
 - ✅ Script `scripts/L003-a-thousand-years-of-chinese-rule-long.md` v4: 55 lines, 1,215 words, C1–C27, Codex r1–r3 (r3 FAIL → fixed/hedged, not re-reviewed).
