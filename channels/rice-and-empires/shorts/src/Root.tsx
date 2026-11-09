@@ -36,6 +36,8 @@ import {LFPS, LongVideo, longTotal} from './LongVideo';
 import {Thumb} from './Thumb';
 import l003 from './l003.json';
 import l003t from './l003.timeline.json';
+import l006 from './l006.json';
+import l006t from './l006.timeline.json';
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -150,6 +152,16 @@ export const RemotionRoot: React.FC = () => (
       height={1080}
       fps={LFPS}
       durationInFrames={longTotal(l003 as any, l003t)}
+    />
+    <Still id="L006Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l006/thumb-bg.jpg', big: 'TẾT 1789', line: 'THEN HE ASKED FOR PEACE', tag: 'Quang Trung vs the Qing'}} />
+    <Composition
+      id="L006"
+      component={LongVideo}
+      defaultProps={{data: l006 as any, timeline: l006t, vid: 'l006'}}
+      width={1920}
+      height={1080}
+      fps={LFPS}
+      durationInFrames={longTotal(l006 as any, l006t)}
     />
   </>
 );

@@ -14,6 +14,9 @@ md, vid = pathlib.Path(sys.argv[1]), sys.argv[2]
 subs = json.loads(pathlib.Path(sys.argv[3]).read_text()) if len(sys.argv) > 3 else []
 pub = pathlib.Path('shorts/public')
 CLIP_FALLBACK = {'1': ('tall', 's006/img-00.jpg'), '2': ('img', 'l003/flow-han.jpg'), '3': ('tall', 's006/img-04.jpg')}
+_cf = pathlib.Path(f'shorts/src/{vid}.clipfallback.json')  # optional per-video override: {"1": ["tall", "s008/img-00.jpg"], ...}
+if _cf.exists():
+    CLIP_FALLBACK = {k: tuple(v) for k, v in json.loads(_cf.read_text()).items()}
 
 text = md.read_text()
 m = re.search(r'^Chapter cards: (.+)$', text, re.M)

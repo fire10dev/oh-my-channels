@@ -42,7 +42,7 @@ const CAMS: Record<string, [Cam, Cam]> = {
   bachdang: [{lon: 106.9, lat: 20.8, w: 380}, {lon: 106.7, lat: 20.95, w: 260}],
   full: [{lon: 106.6, lat: 18.0, w: 1800}, {lon: 106.4, lat: 17.4, w: 2000}],
   // L006 (1771–1789): reusable early-modern states
-  divided_1770: [{lon: 106.8, lat: 17.0, w: 1500}, {lon: 106.6, lat: 16.6, w: 1650}],
+  divided_1770: [{lon: 106.6, lat: 18.9, w: 1500}, {lon: 106.6, lat: 18.6, w: 1600}],
   tayson_1771: [{lon: 108.4, lat: 14.6, w: 900}, {lon: 108.6, lat: 14.0, w: 700}],
   tayson_march: [{lon: 106.6, lat: 18.4, w: 1100}, {lon: 106.2, lat: 19.6, w: 900}],
   qing_1788: [{lon: 106.0, lat: 22.6, w: 900}, {lon: 105.6, lat: 22.1, w: 780}],
@@ -60,7 +60,7 @@ const LABELS: Record<string, Lbl[]> = {
   southernhan: [{lon: 113.26, lat: 23.13, t: 'SOUTHERN HAN', big: true, color: BRAND.vermilion, at: 0.1}, {lon: 105.85, lat: 21.03, t: 'Jinghai / Tĩnh Hải', big: true, at: 0.5}],
   bachdang: [{lon: 106.55, lat: 21.12, t: 'Bạch Đằng River', big: true, at: 0.15}, {lon: 107.15, lat: 20.55, t: 'Southern Han fleet', color: BRAND.vermilion, at: 0.45}],
   full: [{lon: 105.85, lat: 21.03, t: 'Red River region', big: true, color: BRAND.vermilion, at: 0.15}, {lon: 108.3, lat: 14.2, t: 'Champa', at: 0.45}, {lon: 105.2, lat: 12.6, t: 'Funan / Khmer lands', at: 0.6}],
-  divided_1770: [{lon: 105.85, lat: 21.03, t: 'Thăng Long · TRỊNH', big: true, at: 0.1}, {lon: 107.58, lat: 16.47, t: 'Phú Xuân · NGUYỄN', big: true, at: 0.3}, {lon: 106.5, lat: 17.95, t: 'Gianh River', color: BRAND.vermilion, at: 0.55}, {lon: 106.7, lat: 10.8, t: 'Gia Định', at: 0.7}],
+  divided_1770: [{lon: 105.85, lat: 21.03, t: 'Thăng Long · TRỊNH', big: true, at: 0.1}, {lon: 107.58, lat: 16.47, t: 'Phú Xuân · NGUYỄN', big: true, at: 0.3}, {lon: 106.5, lat: 17.95, t: 'Gianh River', color: BRAND.vermilion, at: 0.55}],
   tayson_1771: [{lon: 108.85, lat: 13.95, t: 'Tây Sơn', big: true, color: BRAND.vermilion, at: 0.15}, {lon: 109.22, lat: 13.77, t: 'Quy Nhơn', at: 0.45}, {lon: 107.58, lat: 16.47, t: 'Phú Xuân', at: 0.6}],
   tayson_march: [{lon: 107.58, lat: 16.47, t: 'Phú Xuân', big: true, at: 0.05}, {lon: 105.68, lat: 18.67, t: 'Nghệ An', at: 0.35}, {lon: 105.9, lat: 20.15, t: 'Tam Điệp', at: 0.55}, {lon: 105.85, lat: 21.03, t: 'Thăng Long', big: true, color: BRAND.vermilion, at: 0.7}],
   qing_1788: [{lon: 106.85, lat: 22.34, t: 'Guangxi', big: true, color: BRAND.vermilion, at: 0.05}, {lon: 103.2, lat: 23.6, t: 'Yunnan', big: true, color: BRAND.vermilion, at: 0.15}, {lon: 106.73, lat: 21.97, t: 'Border pass', at: 0.4}, {lon: 105.85, lat: 21.03, t: 'Thăng Long', big: true, at: 0.65}],
@@ -165,7 +165,7 @@ export const RedRiverMap: React.FC<{state: string; frames: number; cinzel: strin
         return (
           <g key={i} opacity={o}>
             <circle cx={x} cy={y} r={(state === 'annan' ? 9 + pulse * 6 : 7) * k} fill={l.color ?? BRAND.ink} />
-            <text x={l.lon > 111 ? x - 16 * k : x + 16 * k} y={y - 14 * k} textAnchor={l.lon > 111 ? 'end' : 'start'} fontFamily={l.big ? cinzel : body} fontWeight={700} fontSize={fs} fill={l.color ?? BRAND.ink} stroke="#efe0bc" strokeWidth={6 * k} paintOrder="stroke">
+            <text x={l.lon > 111 ? x - 16 * k : x + 16 * k} y={y - 14 * k} textAnchor={l.lon > 111 ? 'end' : 'start'} fontFamily={l.big && !/[\u1E00-\u1EFF]/.test(l.t) ? cinzel : body} fontWeight={700} fontSize={fs} fill={l.color ?? BRAND.ink} stroke="#efe0bc" strokeWidth={6 * k} paintOrder="stroke">
               {l.t}
             </text>
           </g>

@@ -20,6 +20,8 @@ import {RedRiverMap} from './LongMap';
 
 const {fontFamily: cinzel} = loadCinzel('normal', {weights: ['700', '900'], subsets: ['latin']});
 const {fontFamily: body} = loadBVP('normal', {weights: ['500', '600'], subsets: ['latin', 'vietnamese']});
+// Cinzel has no Vietnamese stacked/dot-below letters (ọ, ồ, ễ…) or good digits → such titles fall back to Be Vietnam Pro.
+const titleFont = (t: string) => (/[\u1E00-\u1EFF0-9]/.test(t) ? body : cinzel);
 
 export const LFPS = 30;
 const PAD = 0.45; // air after each narration row (s)
@@ -314,7 +316,7 @@ const LowerThird: React.FC<{text: string; frames: number}> = ({text, frames}) =>
   );
 };
 const ChapterTag: React.FC<{ch: number; title: string}> = ({ch, title}) => (
-  <div style={{position: 'absolute', left: 60, top: 44, fontFamily: cinzel, fontWeight: 700, fontSize: 22, color: BRAND.goldLight, opacity: 0.85, letterSpacing: 2, textShadow: '0 2px 6px rgba(0,0,0,0.9)'}}>
+  <div style={{position: 'absolute', left: 60, top: 44, fontFamily: titleFont(title), fontWeight: 700, fontSize: 22, color: BRAND.goldLight, opacity: 0.85, letterSpacing: 2, textShadow: '0 2px 6px rgba(0,0,0,0.9)'}}>
     {ch > 0 ? `${ROMAN[ch]} · ` : ''}
     {title}
   </div>
@@ -355,7 +357,7 @@ const ChapterCard: React.FC<{card: string; title: string; frames: number}> = ({c
           {!end && (
             <div style={{fontFamily: cinzel, fontWeight: 700, fontSize: 34, color: BRAND.gold, letterSpacing: 8}}>{ch === 0 ? 'PROLOGUE' : `CHAPTER ${ROMAN[ch]}`}</div>
           )}
-          <div style={{fontFamily: cinzel, fontWeight: 900, fontSize: end ? 92 : 84, color: BRAND.goldLight, lineHeight: 1.1, marginTop: 14}}>{end ? 'RICE & EMPIRES' : title}</div>
+          <div style={{fontFamily: end ? cinzel : titleFont(title), fontWeight: 900, fontSize: end ? 92 : 84, color: BRAND.goldLight, lineHeight: 1.1, marginTop: 14}}>{end ? 'RICE & EMPIRES' : title}</div>
           <div style={{width: 300 * tIn, height: 3, background: BRAND.vermilion, marginTop: 26}} />
           {end && <div style={{fontFamily: body, fontSize: 34, color: BRAND.parchment, marginTop: 22}}>Sources in the description · corrections welcome</div>}
         </div>
