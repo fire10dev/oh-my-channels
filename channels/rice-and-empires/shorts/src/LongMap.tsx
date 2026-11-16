@@ -41,6 +41,11 @@ const CAMS: Record<string, [Cam, Cam]> = {
   southernhan: [{lon: 109.6, lat: 22.2, w: 1350}, {lon: 109.2, lat: 21.9, w: 1250}],
   bachdang: [{lon: 106.9, lat: 20.8, w: 380}, {lon: 106.7, lat: 20.95, w: 260}],
   full: [{lon: 106.6, lat: 18.0, w: 1800}, {lon: 106.4, lat: 17.4, w: 2000}],
+  ming_invasion: [{lon: 105.6, lat: 23.0, w: 1250}, {lon: 105.9, lat: 22.0, w: 1000}],
+  ming_1407: [{lon: 106.0, lat: 20.6, w: 900}, {lon: 106.0, lat: 20.4, w: 780}],
+  lamson: [{lon: 105.6, lat: 20.3, w: 700}, {lon: 105.5, lat: 19.6, w: 820}],
+  dongquan_siege: [{lon: 105.85, lat: 21.03, w: 520}, {lon: 105.85, lat: 21.03, w: 360}],
+  chilang_1427: [{lon: 106.6, lat: 22.2, w: 560}, {lon: 106.4, lat: 21.6, w: 460}],
 };
 
 type Lbl = {lon: number; lat: number; t: string; big?: boolean; color?: string; at?: number};
@@ -54,6 +59,11 @@ const LABELS: Record<string, Lbl[]> = {
   southernhan: [{lon: 113.26, lat: 23.13, t: 'SOUTHERN HAN', big: true, color: BRAND.vermilion, at: 0.1}, {lon: 105.85, lat: 21.03, t: 'Jinghai / Tĩnh Hải', big: true, at: 0.5}],
   bachdang: [{lon: 106.55, lat: 21.12, t: 'Bạch Đằng River', big: true, at: 0.15}, {lon: 107.15, lat: 20.55, t: 'Southern Han fleet', color: BRAND.vermilion, at: 0.45}],
   full: [{lon: 105.85, lat: 21.03, t: 'Red River region', big: true, color: BRAND.vermilion, at: 0.15}, {lon: 108.3, lat: 14.2, t: 'Champa', at: 0.45}, {lon: 105.2, lat: 12.6, t: 'Funan / Khmer lands', at: 0.6}],
+  ming_invasion: [{lon: 108.3, lat: 22.8, t: 'Guangxi', big: true, color: BRAND.vermilion, at: 0.05}, {lon: 102.7, lat: 25.0, t: 'Yunnan', big: true, color: BRAND.vermilion, at: 0.05}, {lon: 105.85, lat: 21.03, t: 'Đông Đô (Thăng Long)', at: 0.7}],
+  ming_1407: [{lon: 105.85, lat: 21.03, t: 'Đông Quan', at: 0.15}, {lon: 106.6, lat: 20.0, t: 'JIAOZHI', big: true, color: BRAND.vermilion, at: 0.4}],
+  lamson: [{lon: 105.85, lat: 21.03, t: 'Đông Quan', at: 0.1}, {lon: 105.6, lat: 20.08, t: 'Tây Đô', at: 0.25}, {lon: 105.4, lat: 19.92, t: 'Lam Sơn', big: true, color: BRAND.vermilion, at: 0.45}, {lon: 105.68, lat: 18.67, t: 'Nghệ An', at: 0.65}],
+  dongquan_siege: [{lon: 105.85, lat: 21.03, t: 'Đông Quan', big: true, color: BRAND.vermilion, at: 0.15}],
+  chilang_1427: [{lon: 106.76, lat: 21.85, t: 'Lạng Sơn', at: 0.05}, {lon: 106.58, lat: 21.62, t: 'Chi Lăng', big: true, color: BRAND.vermilion, at: 0.45}, {lon: 106.2, lat: 21.27, t: 'Xương Giang', at: 0.65}, {lon: 105.85, lat: 21.03, t: 'Đông Quan', at: 0.8}],
 };
 // Arrows (from → to), drawn as brush strokes.
 const ARROWS: Record<string, [number, number][][]> = {
@@ -61,6 +71,13 @@ const ARROWS: Record<string, [number, number][][]> = {
   nanzhao: [[[100.6, 25.1], [102.4, 23.9], [104.3, 22.3], [105.6, 21.2]]],
   southernhan: [[[112.8, 22.8], [110.6, 21.0], [108.2, 20.6], [107.0, 20.8]]],
   bachdang: [[[107.6, 20.35], [107.2, 20.6], [106.9, 20.85]]],
+  ming_invasion: [[[108.3, 22.8], [107.3, 22.3], [106.7, 21.8], [106.0, 21.1]], [[102.7, 25.0], [103.6, 23.3], [104.8, 21.8], [105.7, 21.1]]],
+  chilang_1427: [[[106.85, 22.05], [106.76, 21.85], [106.6, 21.66]]],
+};
+// Siege rings: [lon, lat, radius°], dashed, pulsing.
+const RINGS: Record<string, [number, number, number][]> = {
+  dongquan_siege: [[105.85, 21.03, 0.32]],
+  lamson: [[105.4, 19.92, 0.25]],
 };
 // Tinted zones: [lon, lat, radius°]
 const ZONES: Record<string, [number, number, number][]> = {
@@ -70,6 +87,7 @@ const ZONES: Record<string, [number, number, number][]> = {
   annan: [[105.85, 21.0, 0.9]],
   southernhan: [[112.5, 23.2, 2.4], [109.5, 22.6, 1.8]],
   full: [[105.9, 21.0, 1.3], [105.8, 19.5, 1.0], [107.0, 17.2, 0.9]],
+  ming_1407: [[105.9, 21.0, 1.2], [105.7, 19.9, 0.9], [105.6, 18.6, 0.8]],
 };
 
 export const RedRiverMap: React.FC<{state: string; frames: number; cinzel: string; body: string}> = ({state, frames, cinzel, body}) => {
@@ -115,6 +133,10 @@ export const RedRiverMap: React.FC<{state: string; frames: number; cinzel: strin
           const [x, y] = P(106.62 + i * 0.022, 20.97 - i * 0.012);
           return <line key={i} x1={x} y1={y - 8 * k} x2={x} y2={y + 8 * k} stroke={BRAND.ink} strokeWidth={2.5 * k} opacity={reveal(0.55)} />;
         })}
+      {(RINGS[state] ?? []).map(([lo, la, r], i) => {
+        const [x, y] = P(lo, la);
+        return <circle key={i} cx={x} cy={y} r={r * 100 * (1 + 0.06 * pulse)} fill="none" stroke={BRAND.vermilion} strokeWidth={5 * k} strokeDasharray={`${18 * k} ${12 * k}`} opacity={reveal(0.3)} />;
+      })}
       {(ARROWS[state] ?? []).map((a, i) => {
         const d = interpolate(p, [0.2, 0.7], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
         const end = P(...(a[a.length - 1] as [number, number]));

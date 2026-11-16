@@ -36,6 +36,8 @@ import {LFPS, LongVideo, longTotal} from './LongVideo';
 import {Thumb} from './Thumb';
 import l003 from './l003.json';
 import l003t from './l003.timeline.json';
+import l005 from './l005.json';
+import l005t from './l005.timeline.json';
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -150,6 +152,16 @@ export const RemotionRoot: React.FC = () => (
       height={1080}
       fps={LFPS}
       durationInFrames={longTotal(l003 as any, l003t)}
+    />
+    <Still id="L005Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l005/thumb-bg.jpg', big: '20 YEARS', line: 'WHEN CHINA CAME BACK', tag: 'The Ming occupation, 1407–1427'}} />
+    <Composition
+      id="L005"
+      component={LongVideo}
+      defaultProps={{data: l005 as any, timeline: l005t, vid: 'l005'}}
+      width={1920}
+      height={1080}
+      fps={LFPS}
+      durationInFrames={longTotal(l005 as any, l005t)}
     />
   </>
 );
