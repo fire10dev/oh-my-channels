@@ -23,6 +23,10 @@ Kênh: `off-limits-life` (@OffLimitsLife) · `tiny-leg-theory` (@TinyLegTheory +
 - Stage: idea → script → assets → render → ready (xong, chưa đăng) → published.
 - Việc chờ user (duyệt, nghe, đăng, chọn nhạc) = task `--owner user` → hiện ở chip "Việc của tôi" trong app.
 
+## Đăng YouTube (API)
+- `node shared/youtube/yt.mjs upload <kênh> --file x.mp4 --meta x.json (--private | --now | --at "YYYY-MM-DD HH:MM") [--confirm]` — thiếu `--confirm` = dry-run.
+- Token đã có cho cả 7 kênh (`~/.config/oh-my-channels/youtube/`); `whoami <kênh>` để kiểm. Tên kênh, meta.json, quota: `shared/youtube/README.md`.
+
 ## Media
 - Không commit media (mp4/wav/mp3/ảnh render…): `.gitignore` gốc + của từng kênh. Media nằm cạnh code, đường dẫn ghi trong YT Hub.
 - Nhạc/sfx dùng chung: `ythub asset list --kind music`; gắn vào video `ythub asset link <CODE> <ID> --role music`
