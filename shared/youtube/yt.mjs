@@ -20,6 +20,8 @@ import {fileURLToPath} from 'node:url';
 export const SCOPES = [
   'https://www.googleapis.com/auth/youtube.upload',
   'https://www.googleapis.com/auth/youtube.readonly',
+  'https://www.googleapis.com/auth/youtube', // thumbnails.set
+  'https://www.googleapis.com/auth/youtube.force-ssl', // captions.insert
 ];
 export const CONFIG_DIR = process.env.YT_CONFIG_DIR || path.join(os.homedir(), '.config', 'oh-my-channels', 'youtube');
 const LOG = path.join(process.env.TMPDIR || '/tmp', 'yt-upload.log');
