@@ -28,3 +28,9 @@ shared/library/**
 # render engine downloads / bundler caches
 .remotion/
 .cache/
+
+# local-only (2026-11-29 merge sweep)
+shared/capcut/pyJianYingDraft/
+research/ref-nobody/**/*.jpg
+research/ref-nobody/**/*.webp
+.serena/

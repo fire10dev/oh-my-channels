@@ -1,0 +1,11 @@
+caption = "happy eurodance, bright synth lead, piano stabs, soft kick, instrumental only, no vocals, catchy 2-bar hook repeated, bright and friendly for babies, soft high end, no harsh cymbals, no heavy sub-bass, clean mix"
+lyrics = """[Instrumental]"""
+instrumental = true
+duration = 180
+bpm = 126
+keyscale = "C major"
+timesignature = "4"
+batch_size = 1
+audio_format = "wav"
+backend = "mlx"
+save_dir = "/Users/nino/Projects/FIRE10.DEV/REPO/oh-my-channels/channels/baby-sensory/out/music/ace-w08"

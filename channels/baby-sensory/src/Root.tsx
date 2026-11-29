@@ -9,6 +9,10 @@ import { DongHo } from "./v2/DongHo";
 import { ShapeMorph } from "./v2/ShapeMorph";
 import { FeltToy } from "./v2/FeltToy";
 import { Watercolor } from "./v3/Watercolor";
+import { Song } from "./bb/Song";
+import { VIDEOS } from "./bb/videos";
+import { WcSong } from "./wc/WcSong";
+import { WC_VIDEOS } from "./wc/wcVideos";
 
 const V2 = { durationInFrames: 180, fps: FPS, width: 1920, height: 1080 };
 
@@ -22,5 +26,11 @@ export const Root: React.FC = () => (
     <Composition id="ShapeMorph" component={ShapeMorph} {...V2} />
     <Composition id="FeltToy" component={FeltToy} {...V2} />
     <Composition id="Watercolor" component={Watercolor} durationInFrames={960} fps={FPS} width={1920} height={1080} />
+    {VIDEOS.map((v) => (
+      <Composition key={v.id} id={`BB-${v.id}`} component={Song} defaultProps={{ cfg: v }} durationInFrames={Math.round(v.seconds * FPS)} fps={FPS} width={1920} height={1080} />
+    ))}
+    {WC_VIDEOS.map((v) => (
+      <Composition key={v.id} id={`WC-${v.id}`} component={WcSong} defaultProps={{ cfg: v }} durationInFrames={Math.round(v.seconds * FPS)} fps={FPS} width={1920} height={1080} />
+    ))}
   </>
 );

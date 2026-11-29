@@ -1,5 +1,5 @@
 """out/<lang>/UPLOAD.md + UPLOAD.csv from meta/<lang>.json, only for rendered videos; --hub registers them in YT Hub.
-Usage: python3 tools/package.py en [--hub] [--start 2026-11-25]
+Usage: python3 tools/package.py en [--hub] [--start 2026-11-25] [--only e0]
 Schedule: 2/day (critic r1: new channel, no 8/day). EN 14:00 & 20:00 UTC; ES 18:00 & 01:00(+1) UTC (LatAm noon/evening)."""
 import csv, json, os, subprocess, sys
 from datetime import datetime, timedelta, timezone
@@ -16,6 +16,8 @@ meta = json.loads((ROOT / f"meta/{lang}.json").read_text())
 ch = meta["_channel"]
 out = ROOT / "out" / lang
 ids = [k for k in meta if not k.startswith("_") and (out / f"{k}.mp4").exists()]
+if "--only" in sys.argv:  # id prefix, e.g. --only e0 (ES remake 2026-11-28; w0NNes are retired)
+    ids = [k for k in ids if k.startswith(sys.argv[sys.argv.index("--only") + 1])]
 day0 = datetime.strptime(start, "%Y-%m-%d").replace(hour=19, tzinfo=AUD_TZ)
 ICT = timezone(timedelta(hours=7))
 rows, md = [], [f"# {ch['name']} — upload sheet ({lang})", "",

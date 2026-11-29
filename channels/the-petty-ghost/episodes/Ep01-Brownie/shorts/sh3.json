@@ -1,0 +1,137 @@
+{
+ "code": "PG-E01-SH3",
+ "beats": [
+  {
+   "id": "h",
+   "shot": {
+    "img": "V3",
+    "move": "push"
+   },
+   "music": "tense",
+   "lead": 0.05,
+   "lines": [
+    [
+     "MN",
+     "He kept this house lucky for three hundred years. The new owner gave him a uniform."
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "id": "a",
+   "shot": {
+    "img": "K12",
+    "move": "slowpush",
+    "focus": 73
+   },
+   "sfx": [
+    "creak"
+   ],
+   "lines": [
+    [
+     "MN",
+     "Leithin Hall, Scotland. The brownie showed himself only once to each master. Everyone else saw only his hand."
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "shot": {
+    "img": "K13",
+    "move": "pull",
+    "focus": 6
+   },
+   "music": "sad",
+   "sfx": [
+    "rain"
+   ],
+   "lines": [
+    [
+     "MN",
+     "When his favorite master died, he mourned. He stopped eating, for days."
+    ]
+   ]
+  },
+  {
+   "id": "c",
+   "shot": {
+    "img": "K15",
+    "move": "push",
+    "focus": 28
+   },
+   "music": "tense",
+   "lines": [
+    [
+     "MN",
+     "The heir came home, saw a thin, starved little man, and was offended."
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "shot": {
+    "img": "K16",
+    "move": "push",
+    "focus": 95
+   },
+   "lines": [
+    [
+     "MN",
+     "Meat. Drink. And a new livery."
+    ]
+   ],
+   "pause": 1.4
+  },
+  {
+   "id": "e",
+   "shot": {
+    "img": "K17",
+    "move": "slowpush",
+    "focus": 76
+   },
+   "music": "swell",
+   "sfx": [
+    "wind"
+   ],
+   "card": {
+    "kind": "quote",
+    "text": "A' the luck of Leithin Ha'\nGangs wi' me to Bodsbeck Ha'."
+   },
+   "lines": [
+    [
+     "BR",
+     "All the luck of Leithin Haw, goes with me, to Bodsbeck Haw!"
+    ]
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "f",
+   "shot": {
+    "img": "K18",
+    "move": "pull"
+   },
+   "lines": [
+    [
+     "MN",
+     "In a few years, Leithin Hall was in ruins."
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "id": "g",
+   "shot": {
+    "host": "close"
+   },
+   "music": "bed",
+   "lines": [
+    [
+     "MN",
+     "He wasn't starving. He was in mourning. Full file on the channel."
+    ]
+   ],
+   "pause": 1.0
+  }
+ ]
+}

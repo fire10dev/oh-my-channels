@@ -1,0 +1,215 @@
+{
+ "id": "e003",
+ "lang": "es",
+ "voice": "ef_dora",
+ "speed": 1.05,
+ "brand": "PARADOJAS DEL MAPA",
+ "theme": "atlas",
+ "accent": "#c2410c",
+ "cover_frame": 45,
+ "source": "Tratado de 1904 · CIJ, fallo del 1/10/2018 · Armada Boliviana",
+ "music": "shared/library/music/yt-audio-library/Tales from Southern Mexico - Jimena Contreras.mp3",
+ "beats": [
+  {
+   "say": "Este país no tiene mar. Pero tiene armada.",
+   "title": "Sin mar, con armada",
+   "cam": {
+    "lon": -65,
+    "lat": -17,
+    "span": 24
+   },
+   "hl": [
+    {
+     "a3": "BOL",
+     "color": "#16a34a"
+    }
+   ]
+  },
+  {
+   "say": "Bolivia tenía costa en el Pacífico: el Litoral.",
+   "cam": {
+    "lon": -68,
+    "lat": -21,
+    "span": 14
+   },
+   "hl": [
+    {
+     "a3": "BOL",
+     "color": "#16a34a"
+    }
+   ],
+   "zone": {
+    "pts": [
+     [
+      -70.3,
+      -21.4
+     ],
+     [
+      -68.4,
+      -21.2
+     ],
+     [
+      -67.9,
+      -22.8
+     ],
+     [
+      -68.4,
+      -24.9
+     ],
+     [
+      -70.6,
+      -24.9
+     ],
+     [
+      -70.5,
+      -23.3
+     ]
+    ],
+    "color": "#f59e0b"
+   }
+  },
+  {
+   "say": "La perdió en la Guerra del Pacífico, frente a Chile, entre 1879 y 1884.",
+   "cam": {
+    "lon": -68,
+    "lat": -21,
+    "span": 14
+   },
+   "hl": [
+    {
+     "a3": "BOL",
+     "color": "#16a34a"
+    },
+    {
+     "a3": "CHL",
+     "color": "#dc2626",
+     "label": "Chile"
+    }
+   ],
+   "zone": {
+    "pts": [
+     [
+      -70.3,
+      -21.4
+     ],
+     [
+      -68.4,
+      -21.2
+     ],
+     [
+      -67.9,
+      -22.8
+     ],
+     [
+      -68.4,
+      -24.9
+     ],
+     [
+      -70.6,
+      -24.9
+     ],
+     [
+      -70.5,
+      -23.3
+     ]
+    ],
+    "color": "#f59e0b"
+   },
+   "big": {
+    "value": "1879",
+    "label": "Guerra del Pacífico"
+   }
+  },
+  {
+   "say": "Desde entonces no tiene salida al mar. Pero su Armada sigue activa, en los ríos y en el lago Titicaca.",
+   "cam": {
+    "lon": -68.8,
+    "lat": -16.2,
+    "span": 10
+   },
+   "hl": [
+    {
+     "a3": "BOL",
+     "color": "#16a34a"
+    },
+    {
+     "a3": "PER",
+     "color": "#f59e0b"
+    }
+   ],
+   "pins": [
+    {
+     "lon": -69.35,
+     "lat": -15.8,
+     "text": "Lago Titicaca"
+    }
+   ]
+  },
+  {
+   "say": "Cada veintitrés de marzo, Bolivia celebra el Día del Mar y reclama una salida al océano.",
+   "cam": {
+    "lon": -66,
+    "lat": -19,
+    "span": 20
+   },
+   "hl": [
+    {
+     "a3": "BOL",
+     "color": "#16a34a"
+    }
+   ],
+   "big": {
+    "value": "23 de marzo",
+    "label": "Día del Mar"
+   }
+  },
+  {
+   "say": "En 2018, la Corte Internacional de Justicia decidió que Chile no está obligado a negociar. Síguenos para más.",
+   "title": "El mar que no vuelve",
+   "cam": {
+    "lon": -68,
+    "lat": -21,
+    "span": 16
+   },
+   "hl": [
+    {
+     "a3": "BOL",
+     "color": "#16a34a"
+    },
+    {
+     "a3": "CHL",
+     "color": "#dc2626"
+    }
+   ],
+   "zone": {
+    "pts": [
+     [
+      -70.3,
+      -21.4
+     ],
+     [
+      -68.4,
+      -21.2
+     ],
+     [
+      -67.9,
+      -22.8
+     ],
+     [
+      -68.4,
+      -24.9
+     ],
+     [
+      -70.6,
+      -24.9
+     ],
+     [
+      -70.5,
+      -23.3
+     ]
+    ],
+    "color": "#f59e0b"
+   }
+  }
+ ]
+}

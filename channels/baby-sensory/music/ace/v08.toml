@@ -1,0 +1,34 @@
+caption = "bubblegum pop children's song, bouncy synth bass, glockenspiel, hand claps, cheerful, warm clear female vocal, slow articulate singing for babies, soft mix, smooth high end, no harsh cymbals, no heavy sub-bass"
+lyrics = """[Intro]
+
+[Verse 1]
+Bouncy, bouncy, Strawberry,
+Bounce a little, one, two, three!
+Up and down, up and down,
+Bouncy Berry, round and round!
+
+[Verse 2]
+Bouncy, bouncy, Strawberry,
+Bounce with blueberries, one, two, three!
+Up and down, up and down,
+Bouncy Berry, round and round!
+
+[Verse 3]
+Bouncy, bouncy, way up high,
+Bouncy Berry, touch the sky!
+Up and down! Up and down!
+Bouncy Berry, safe and sound!
+
+[Instrumental]
+
+[Outro]
+"""
+duration = 160
+bpm = 120
+keyscale = "F major"
+timesignature = "4"
+vocal_language = "en"
+batch_size = 1
+audio_format = "wav"
+backend = "mlx"
+save_dir = "/Users/nino/Projects/FIRE10.DEV/REPO/oh-my-channels/channels/baby-sensory/out/music/ace-v08"

@@ -39,6 +39,7 @@ Kênh: `off-limits-life` (@OffLimitsLife) · `tiny-leg-theory` (@TinyLegTheory +
 - Kênh giải trí: hẹn giờ **19:00 theo giờ khán giả** (Mỹ: America/New_York, Mexico/LatAm: America/Mexico_City, VN: Asia/Ho_Chi_Minh), 1 video/ngày, bắt đầu từ hôm nay nếu còn kịp.
 
 ## Media
+- **Nhạc: chỉ Flow Music (tự làm) hoặc YouTube Audio Library, mọi kênh** (owner 2026-11-29). Cấm nhạc CC/stock bên ngoài (Scott Buckley, Kevin MacLeod, Pixabay…): dù license đúng và có ghi công vẫn dính Content ID claim sai (Sentric, 5 video Rice & Empires), owner không muốn mất thời gian kháng cáo. Asset cũ `shared/library/music/scott-buckley/` không gắn vào video mới.
 - Không commit media (mp4/wav/mp3/ảnh render…): `.gitignore` gốc + của từng kênh. Media nằm cạnh code, đường dẫn ghi trong YT Hub.
 - Nhạc/sfx dùng chung: `ythub asset list --kind music`; gắn vào video `ythub asset link <CODE> <ID> --role music`
   (license + dòng ghi công nằm trong asset — đưa vào mô tả video khi license đòi).

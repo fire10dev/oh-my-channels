@@ -3,6 +3,8 @@
 //   node tools/upload.mjs auth en                 # once per channel: consent in the browser, pick the Brand Account
 //   node tools/upload.mjs up en                   # dry run: list what would be uploaded
 //   node tools/upload.mjs up en --confirm [w003 w004]  # upload (scheduled: private + publishAt from UPLOAD.csv)
+//   node tools/upload.mjs stat en                 # status + views of uploaded videos
+//   node tools/upload.mjs privatize es --confirm [w003es…]  # set private + drop publishAt (unschedule)
 //   options: --private (no publishAt, stays private) · --limit N
 //
 // Input: out/<lang>/UPLOAD.csv (tools/package.py). Done list: out/<lang>/uploaded.json (re-runs skip those ids).
@@ -31,7 +33,7 @@ const flag = (n) => argv.includes(`--${n}`);
 const opt = (n, d) => { const i = argv.indexOf(`--${n}`); return i >= 0 ? argv[i + 1] : d; };
 const [cmd, lang] = argv;
 const ch = CHANNELS[lang];
-if (!ch || !['auth', 'up', 'resched'].includes(cmd)) { console.log('usage: node tools/upload.mjs auth|up|resched en|es [--confirm] [ids…]'); process.exit(1); }
+if (!ch || !['auth', 'up', 'resched', 'stat', 'privatize'].includes(cmd)) { console.log('usage: node tools/upload.mjs auth|up|resched|stat|privatize en|es [--confirm] [ids…]'); process.exit(1); }
 const TOKEN = path.join(CFG, `${ch.slug}.json`);
 
 const client = () => { const j = JSON.parse(fs.readFileSync(SECRET, 'utf8')); return j.installed || j.web; };
@@ -174,6 +176,7 @@ async function resched() {
     if (!d) continue;
     const want = new Date(r.publish_utc.replace(' ', 'T') + ':00Z');
     if (d.publishAt && new Date(d.publishAt).getTime() === want.getTime()) continue;
+    if (d.publishAt && new Date(d.publishAt) <= new Date()) { console.log(`SKIP ${r.id} already public since ${d.publishAt}`); continue; }
     if (want < new Date(Date.now() + 15 * 60e3)) { console.log(`SKIP ${r.id} new slot ${r.publish_utc} UTC too close`); continue; }
     const label = `${r.id} ${d.publishAt} → ${want.toISOString()} (${r.publish_ict} +07)`;
     if (!confirm) { console.log(`DRY ${label}`); continue; }
@@ -189,5 +192,51 @@ async function resched() {
   }
 }
 
-try { await (cmd === 'auth' ? auth() : cmd === 'resched' ? resched() : up()); }
+// Pull uploaded videos back: privacyStatus private and no publishAt (a private video with publishAt still goes public).
+async function privatize() {
+  const doneFile = path.join(ROOT, 'out', lang, 'uploaded.json');
+  const done = JSON.parse(fs.readFileSync(doneFile, 'utf8'));
+  const tok = JSON.parse(fs.readFileSync(TOKEN, 'utf8'));
+  const at = (await tokenRequest({grant_type: 'refresh_token', refresh_token: tok.refresh_token})).access_token;
+  const me = await myChannel(at);
+  if (me.id !== ch.id) throw new Error(`token is for "${me.title}" ${me.id}, expected ${ch.name} ${ch.id}`);
+  const only = argv.slice(2).filter((a) => /^w\d{3}/.test(a));
+  for (const [k, d] of Object.entries(done)) {
+    if (only.length && !only.includes(k)) continue;
+    if (!flag('confirm')) { console.log(`DRY ${k} ${d.videoId} publishAt=${d.publishAt || '-'} → private`); continue; }
+    const res = await fetch('https://www.googleapis.com/youtube/v3/videos?part=status', {
+      method: 'PUT', headers: {authorization: `Bearer ${at}`, 'content-type': 'application/json'},
+      body: JSON.stringify({id: d.videoId, status: {privacyStatus: 'private', selfDeclaredMadeForKids: false, containsSyntheticMedia: false}}),
+    });
+    const j = await res.json();
+    if (!res.ok) throw new Error(`${k} update ${res.status}: ${JSON.stringify(j.error?.message || j).slice(0, 300)}`);
+    d.publishAt = null; d.privatizedAt = new Date().toISOString(); d.status = j.status;
+    fs.writeFileSync(doneFile, JSON.stringify(done, null, 2));
+    try { execFileSync('ythub', ['log', k, 'set private, schedule removed (repetitive-content redo)', '--kind', 'upload'], {stdio: 'ignore'}); } catch {}
+    console.log(`OK ${k} ${d.videoId} ${j.status.privacyStatus} publishAt=${j.status.publishAt || '-'}`);
+  }
+}
+
+// Status + stats of uploaded videos (read-only).
+async function stat() {
+  const done = JSON.parse(fs.readFileSync(path.join(ROOT, 'out', lang, 'uploaded.json'), 'utf8'));
+  const tok = JSON.parse(fs.readFileSync(TOKEN, 'utf8'));
+  const at = (await tokenRequest({grant_type: 'refresh_token', refresh_token: tok.refresh_token})).access_token;
+  const ids = Object.values(done).map((d) => d.videoId);
+  const r = await fetch(`https://www.googleapis.com/youtube/v3/videos?part=status,statistics,snippet,contentDetails&id=${ids.join(',')}`, {headers: {authorization: `Bearer ${at}`}});
+  const j = await r.json();
+  if (!r.ok) throw new Error(`videos.list: ${JSON.stringify(j.error?.message || j)}`);
+  const byId = Object.fromEntries(j.items.map((v) => [v.id, v]));
+  for (const [k, d] of Object.entries(done)) {
+    const v = byId[d.videoId];
+    if (!v) { console.log(`${k} ${d.videoId} MISSING`); continue; }
+    const s = v.status, t = v.statistics;
+    console.log([k, d.videoId, s.privacyStatus, s.uploadStatus, s.publishAt || '-', `kids=${s.madeForKids}`, `embed=${s.embeddable}`,
+      `lang=${v.snippet.defaultLanguage || '-'}/${v.snippet.defaultAudioLanguage || '-'}`, `cat=${v.snippet.categoryId}`,
+      `views=${t.viewCount} likes=${t.likeCount || 0} cmts=${t.commentCount || 0}`, v.contentDetails.regionRestriction ? `region=${JSON.stringify(v.contentDetails.regionRestriction)}` : '',
+      s.rejectionReason || s.failureReason || ''].join(' | '));
+  }
+}
+
+try { await (cmd === 'auth' ? auth() : cmd === 'resched' ? resched() : cmd === 'stat' ? stat() : cmd === 'privatize' ? privatize() : up()); }
 catch (e) { console.log(`FAIL ${e.message}`); process.exit(2); }

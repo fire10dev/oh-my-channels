@@ -1,0 +1,180 @@
+{
+ "id": "e009",
+ "lang": "es",
+ "voice": "ef_dora",
+ "speed": 1.05,
+ "brand": "PARADOJAS DEL MAPA",
+ "theme": "atlas",
+ "accent": "#c2410c",
+ "cover_frame": 45,
+ "source": "Distancias: cálculo geodésico · IAATO (turismo antártico)",
+ "music": "shared/library/music/yt-audio-library/Exploring The Crystal Caves - Asher Fulero.mp3",
+ "beats": [
+  {
+   "say": "Esta ciudad argentina está más cerca de la Antártida que de su propia capital.",
+   "title": "Más cerca del hielo",
+   "cam": {
+    "lon": -64,
+    "lat": -52,
+    "span": 34
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#0284c7"
+    }
+   ],
+   "pins": [
+    {
+     "lon": -68.3,
+     "lat": -54.8,
+     "text": "Ushuaia"
+    }
+   ]
+  },
+  {
+   "say": "Es Ushuaia, en Tierra del Fuego.",
+   "cam": {
+    "lon": -68,
+    "lat": -54.6,
+    "span": 8
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#0284c7"
+    },
+    {
+     "a3": "CHL",
+     "color": "#dc2626"
+    }
+   ],
+   "pins": [
+    {
+     "lon": -68.3,
+     "lat": -54.8,
+     "text": "Ushuaia"
+    }
+   ]
+  },
+  {
+   "say": "Hasta las islas antárticas hay unos mil kilómetros, cruzando el paso de Drake.",
+   "cam": {
+    "lon": -63,
+    "lat": -58.5,
+    "span": 24
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#0284c7"
+    },
+    {
+     "a3": "ATA",
+     "color": "#94a3b8"
+    }
+   ],
+   "line": {
+    "pts": [
+     [
+      -68.3,
+      -54.8
+     ],
+     [
+      -58.4,
+      -62.1
+     ]
+    ],
+    "color": "#c2410c",
+    "arrow": true
+   },
+   "big": {
+    "value": "1.000 km",
+    "label": "hasta la Antártida"
+   }
+  },
+  {
+   "say": "Hasta Buenos Aires, más de dos mil trescientos.",
+   "cam": {
+    "lon": -62,
+    "lat": -46,
+    "span": 40
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#0284c7"
+    }
+   ],
+   "line": {
+    "pts": [
+     [
+      -68.3,
+      -54.8
+     ],
+     [
+      -58.38,
+      -34.6
+     ]
+    ],
+    "color": "#c2410c",
+    "arrow": true,
+    "label": "2.370 km"
+   },
+   "pins": [
+    {
+     "lon": -58.38,
+     "lat": -34.6,
+     "text": "Buenos Aires"
+    }
+   ]
+  },
+  {
+   "say": "Por eso, la gran mayoría de los viajes a la Antártida salen de aquí.",
+   "cam": {
+    "lon": -65,
+    "lat": -58,
+    "span": 28
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#0284c7"
+    },
+    {
+     "a3": "ATA",
+     "color": "#94a3b8"
+    }
+   ],
+   "pins": [
+    {
+     "lon": -68.3,
+     "lat": -54.8,
+     "text": "Ushuaia"
+    }
+   ]
+  },
+  {
+   "say": "El fin del mundo queda más cerca del hielo que de casa. Síguenos para más.",
+   "title": "El fin del mundo",
+   "cam": {
+    "lon": -64,
+    "lat": -52,
+    "span": 34
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#0284c7"
+    }
+   ],
+   "pins": [
+    {
+     "lon": -68.3,
+     "lat": -54.8,
+     "text": "Ushuaia"
+    }
+   ]
+  }
+ ]
+}

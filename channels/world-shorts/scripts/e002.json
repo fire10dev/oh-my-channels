@@ -1,0 +1,195 @@
+{
+ "id": "e002",
+ "lang": "es",
+ "voice": "ef_dora",
+ "speed": 1.05,
+ "brand": "PARADOJAS DEL MAPA",
+ "theme": "atlas",
+ "accent": "#c2410c",
+ "cover_frame": 45,
+ "source": "Fronteras: CIA World Factbook · IBGE",
+ "music": "shared/library/music/yt-audio-library/Caipirinha in Hawaii - Carmen María and Edu Espinal.mp3",
+ "beats": [
+  {
+   "say": "Brasil tiene frontera con casi toda Sudamérica.",
+   "title": "Brasil y sus 10 vecinos",
+   "cam": {
+    "lon": -60,
+    "lat": -20,
+    "span": 52
+   },
+   "hl": [
+    {
+     "a3": "BRA",
+     "color": "#16a34a"
+    }
+   ]
+  },
+  {
+   "say": "Diez vecinos: Argentina, Bolivia, Colombia, Guyana, Paraguay, Perú, Surinam, Uruguay, Venezuela y la Guayana Francesa.",
+   "cam": {
+    "lon": -60,
+    "lat": -18,
+    "span": 50
+   },
+   "hl": [
+    {
+     "a3": "BRA",
+     "color": "#16a34a"
+    },
+    {
+     "a3": "ARG",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "BOL",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "COL",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "GUY",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "PRY",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "PER",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "SUR",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "URY",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "VEN",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "FRA",
+     "color": "#f59e0b"
+    }
+   ]
+  },
+  {
+   "say": "Solo dos países sudamericanos no lo tocan.",
+   "cam": {
+    "lon": -66,
+    "lat": -24,
+    "span": 54
+   },
+   "hl": [
+    {
+     "a3": "BRA",
+     "color": "#16a34a"
+    },
+    {
+     "a3": "CHL",
+     "color": "#dc2626",
+     "label": "Chile"
+    },
+    {
+     "a3": "ECU",
+     "color": "#dc2626",
+     "label": "Ecuador"
+    }
+   ]
+  },
+  {
+   "say": "Chile queda detrás de los Andes y de Bolivia. Ecuador, detrás de Perú y Colombia.",
+   "cam": {
+    "lon": -72,
+    "lat": -22,
+    "span": 46
+   },
+   "hl": [
+    {
+     "a3": "CHL",
+     "color": "#dc2626",
+     "label": "Chile"
+    },
+    {
+     "a3": "ECU",
+     "color": "#dc2626",
+     "label": "Ecuador"
+    },
+    {
+     "a3": "BOL",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "PER",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "COL",
+     "color": "#f59e0b"
+    }
+   ]
+  },
+  {
+   "say": "En el mundo, solo China y Rusia, con catorce cada uno, tienen más vecinos que Brasil.",
+   "cam": {
+    "lon": -60,
+    "lat": -18,
+    "span": 50
+   },
+   "hl": [
+    {
+     "a3": "BRA",
+     "color": "#16a34a"
+    }
+   ],
+   "bars": {
+    "items": [
+     {
+      "label": "China",
+      "value": 14,
+      "color": "#dc2626",
+      "note": "14 vecinos"
+     },
+     {
+      "label": "Rusia",
+      "value": 14,
+      "color": "#2563eb",
+      "note": "14 vecinos"
+     },
+     {
+      "label": "Brasil",
+      "value": 10,
+      "color": "#16a34a",
+      "note": "10 vecinos"
+     }
+    ],
+    "unit": " vecinos"
+   }
+  },
+  {
+   "say": "Y Brasil, él solo, ocupa casi la mitad de Sudamérica. Síguenos para más.",
+   "title": "Casi medio continente",
+   "cam": {
+    "lon": -60,
+    "lat": -20,
+    "span": 52
+   },
+   "hl": [
+    {
+     "a3": "BRA",
+     "color": "#16a34a"
+    }
+   ],
+   "big": {
+    "value": "47 %",
+    "label": "de Sudamérica es Brasil"
+   }
+  }
+ ]
+}

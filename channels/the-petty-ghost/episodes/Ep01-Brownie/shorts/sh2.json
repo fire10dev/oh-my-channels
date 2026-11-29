@@ -1,0 +1,101 @@
+{
+ "code": "PG-E01-SH2",
+ "beats": [
+  {
+   "id": "h",
+   "shot": {
+    "img": "V2",
+    "move": "push"
+   },
+   "music": "sneak",
+   "lead": 0.05,
+   "lines": [
+    [
+     "MN",
+     "Two girls. One bowl. One spoon. Three mouths."
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "id": "a",
+   "shot": {
+    "img": "K10",
+    "move": "panR"
+   },
+   "sfx": [
+    "crickets"
+   ],
+   "lines": [
+    [
+     "MN",
+     "Scotland. Two lasses took a bowl of buttered brose out to the byre, to eat it in the dark. Taking turns."
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "shot": {
+    "img": "K10",
+    "move": "panL"
+   },
+   "lines": [
+    [
+     "L1",
+     "I've only had three sups, and it's all done!"
+    ],
+    [
+     "L2",
+     "All done, indeed!"
+    ]
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "c",
+   "shot": {
+    "img": "K11",
+    "move": "push"
+   },
+   "music": "cut",
+   "lines": [
+    [
+     "BR",
+     "Ha, ha, ha! Brownie has got the most of it!"
+    ]
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "d",
+   "shot": {
+    "host": "close"
+   },
+   "music": "bed",
+   "lines": [
+    [
+     "MN",
+     "He sat right between them. Two sups for every one of theirs."
+    ],
+    [
+     "MN",
+     "Unpaid, technically. He just paid himself."
+    ]
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "e",
+   "shot": {
+    "host": "wide"
+   },
+   "lines": [
+    [
+     "MN",
+     "Full file on the channel. Subscribe, or I'm sitting between you at dinner."
+    ]
+   ],
+   "pause": 1.0
+  }
+ ]
+}

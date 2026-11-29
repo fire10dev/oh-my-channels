@@ -307,5 +307,155 @@
    "mapas"
   ],
   "comment": "¿Qué país comparamos después?"
+ },
+ "e001": {
+  "title": "México es más grande que España, Francia, Alemania e Italia juntas 🇲🇽 #mapas",
+  "hook": "México parece pequeño en el mapa. No lo es.",
+  "desc": "México mide 1.964.375 km². España, Francia, Alemania e Italia juntas suman 1.717.341 km². Si llevas México a Europa a tamaño real, las tapa a las cuatro y sobra espacio.\nEl mapa de Mercator agranda lo que está lejos del ecuador, por eso México parece más pequeño de lo que es.\n\nFuentes: INEGI (México), INE (España), INSEE (Francia metropolitana), Destatis (Alemania), ISTAT (Italia).",
+  "tags": [
+   "méxico",
+   "geografía",
+   "mapas",
+   "mercator",
+   "tamaño real",
+   "europa",
+   "datos curiosos"
+  ],
+  "comment": "¿Qué país de Latinoamérica crees que también está 'encogido' en el mapa? 👇"
+ },
+ "e002": {
+  "title": "Brasil tiene 10 vecinos… menos estos 2 🇧🇷 #mapas",
+  "hook": "Brasil tiene frontera con casi toda Sudamérica.",
+  "desc": "Brasil limita con 10 territorios: Argentina, Bolivia, Colombia, Guyana, Paraguay, Perú, Surinam, Uruguay, Venezuela y la Guayana Francesa. Solo Chile y Ecuador no tocan Brasil.\nÚnicamente China y Rusia (14 vecinos cada uno) tienen más. Brasil ocupa cerca del 47 % de Sudamérica.\n\nFuentes: CIA World Factbook, IBGE.",
+  "tags": [
+   "brasil",
+   "sudamérica",
+   "fronteras",
+   "geografía",
+   "mapas",
+   "chile",
+   "ecuador"
+  ],
+  "comment": "¿Sabías que Chile y Ecuador no tienen frontera con Brasil? 👇"
+ },
+ "e003": {
+  "title": "Bolivia no tiene mar… pero sí armada ⚓ #mapas",
+  "hook": "Este país no tiene mar. Pero tiene armada.",
+  "desc": "Bolivia tenía costa en el Pacífico (el Litoral) y la perdió frente a Chile en la Guerra del Pacífico (1879–1884); el Tratado de 1904 fijó la frontera. Aun así mantiene su Armada, que opera en ríos y en el lago Titicaca.\nCada 23 de marzo se celebra el Día del Mar. En 2018 la Corte Internacional de Justicia resolvió que Chile no está obligado a negociar una salida al mar.\nEl área del Litoral en el mapa es aproximada.\n\nFuentes: Tratado de Paz y Amistad de 1904; CIJ, fallo del 1 de octubre de 2018; Armada Boliviana.",
+  "tags": [
+   "bolivia",
+   "chile",
+   "guerra del pacífico",
+   "día del mar",
+   "titicaca",
+   "historia",
+   "mapas"
+  ],
+  "comment": "¿Debería Bolivia recuperar una salida al mar? Respeto en los comentarios 🙏"
+ },
+ "e004": {
+  "title": "La cima más lejos del centro de la Tierra no es el Everest 🏔️ #mapas",
+  "hook": "El punto más alejado del centro de la Tierra no es el Everest.",
+  "desc": "La Tierra está abultada en el ecuador. Por eso la cima del Chimborazo (Ecuador), a 1,5° al sur del ecuador, está a unos 6.384,4 km del centro de la Tierra, unos 2 km más lejos que la del Everest (6.382,3 km).\nSobre el nivel del mar el Everest sigue siendo el más alto.\n\nFuentes: NOAA; Instituto Geofísico de la Escuela Politécnica Nacional (Ecuador).",
+  "tags": [
+   "chimborazo",
+   "ecuador",
+   "everest",
+   "geografía",
+   "tierra",
+   "montañas",
+   "mapas"
+  ],
+  "comment": "¿Lo sabías o te acabo de volar la cabeza? 👇"
+ },
+ "e005": {
+  "title": "El río más caudaloso del mundo no tiene ni un puente 🌊 #mapas",
+  "hook": "El río más caudaloso del mundo no tiene ni un solo puente.",
+  "desc": "Ningún puente cruza el cauce principal del Amazonas. Casi no hay carreteras que conectar en la selva, y las crecidas mueven las orillas cada año. El puente de Manaos cruza el río Negro, no el Amazonas.\nEl Amazonas aporta cerca del 20 % del agua que los ríos del mundo llevan al océano, más que los siete ríos siguientes juntos.\n\nFuentes: Encyclopaedia Britannica; ANA (Agência Nacional de Águas, Brasil).",
+  "tags": [
+   "amazonas",
+   "río",
+   "brasil",
+   "perú",
+   "colombia",
+   "geografía",
+   "mapas"
+  ],
+  "comment": "¿Cruzarías el Amazonas en barco? 🚤👇"
+ },
+ "e006": {
+  "title": "Este río mide 220 km de ancho 🌊 #mapas",
+  "hook": "Este río mide 220 km de ancho.",
+  "desc": "El Río de la Plata, entre Argentina y Uruguay, mide unos 220 km en su boca (de Punta del Este al cabo San Antonio). Desde Buenos Aires no se ve la costa uruguaya.\nLo forman el Paraná y el Uruguay, cuya cuenca abarca cinco países: Argentina, Brasil, Paraguay, Bolivia y Uruguay. Muchos geógrafos lo consideran un estuario.\n\nFuentes: Encyclopaedia Britannica; Comisión Administradora del Río de la Plata (CARP).",
+  "tags": [
+   "río de la plata",
+   "argentina",
+   "uruguay",
+   "buenos aires",
+   "montevideo",
+   "geografía",
+   "mapas"
+  ],
+  "comment": "¿Río o mar? Tú decides 👇"
+ },
+ "e007": {
+  "title": "Cuba encima de España es una locura 🇨🇺 #mapas",
+  "hook": "Cuba parece una isla pequeña.",
+  "desc": "Cuba mide unos 1.250 km de punta a punta (del cabo San Antonio a Punta Maisí). A tamaño real, cruza toda la península ibérica: de Lisboa a Barcelona hay unos 1.000 km.\nCon 109.884 km², es la isla más grande del Caribe.\n\nFuentes: CIA World Factbook; ONEI (Oficina Nacional de Estadística e Información, Cuba).",
+  "tags": [
+   "cuba",
+   "caribe",
+   "españa",
+   "tamaño real",
+   "geografía",
+   "mapas",
+   "islas"
+  ],
+  "comment": "¿Qué otra isla quieres ver a tamaño real? 👇"
+ },
+ "e008": {
+  "title": "Aquí cayó el asteroide de los dinosaurios ☄️🇲🇽 #mapas",
+  "hook": "Aquí cayó el asteroide que acabó con los dinosaurios.",
+  "desc": "El impacto de Chicxulub, hace unos 66 millones de años, dejó en la península de Yucatán (México) un cráter de unos 180 km de diámetro, hoy enterrado bajo tierra y mar. El anillo de cenotes de Yucatán sigue el borde del cráter.\nEl círculo del video es aproximado.\n\nFuentes: Hildebrand A. R. et al. (1991), Geology; UNAM; NASA.",
+  "tags": [
+   "chicxulub",
+   "dinosaurios",
+   "asteroide",
+   "yucatán",
+   "méxico",
+   "cenotes",
+   "mapas"
+  ],
+  "comment": "¿Sabías que fue en México? 🦖👇"
+ },
+ "e009": {
+  "title": "Esta ciudad está más cerca de la Antártida que de su capital 🧊 #mapas",
+  "hook": "Esta ciudad argentina está más cerca de la Antártida que de su propia capital.",
+  "desc": "Ushuaia (Tierra del Fuego, Argentina) está a unos 1.000 km de las islas Shetland del Sur, en la Antártida, cruzando el paso de Drake, y a unos 2.370 km de Buenos Aires.\nPor eso la gran mayoría de los cruceros antárticos salen de Ushuaia.\n\nFuentes: distancias geodésicas calculadas; IAATO (Asociación Internacional de Operadores Turísticos en la Antártida).",
+  "tags": [
+   "ushuaia",
+   "antártida",
+   "argentina",
+   "tierra del fuego",
+   "paso de drake",
+   "geografía",
+   "mapas"
+  ],
+  "comment": "¿Irías a la Antártida desde el fin del mundo? 🐧👇"
+ },
+ "e010": {
+  "title": "Hay tiburones en este lago de agua dulce 🦈 #mapas",
+  "hook": "En este lago de agua dulce viven tiburones.",
+  "desc": "En el lago de Nicaragua (8.264 km², el más grande de Centroamérica) viven tiburones toro. Llegan desde el mar Caribe remontando el río San Juan, incluso saltando sus rápidos.\nEl tiburón toro es una de las pocas especies de tiburón que toleran el agua dulce.\n\nFuentes: Thorson T. B. (1971), Copeia; INETER (Nicaragua).",
+  "tags": [
+   "nicaragua",
+   "tiburones",
+   "lago de nicaragua",
+   "río san juan",
+   "centroamérica",
+   "naturaleza",
+   "mapas"
+  ],
+  "comment": "¿Te bañarías en este lago? 🦈👇"
  }
 }

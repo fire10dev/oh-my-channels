@@ -1,0 +1,34 @@
+caption = "gentle bossa nova children's nursery rhyme, nylon guitar, soft flute, brushed shaker, upright bass, calm swaying, warm clear female vocal, slow articulate singing for babies, soft mix, smooth high end, no harsh cymbals, no heavy sub-bass"
+lyrics = """[Intro]
+
+[Verse 1]
+Row, row, row your boat,
+Gently down the stream.
+Merrily, merrily, merrily, merrily,
+Life is but a dream.
+
+[Verse 2]
+Row, row, row your boat,
+Gently down the stream.
+Merrily, merrily, merrily, merrily,
+Life is but a dream.
+
+[Verse 3]
+Row, row, row your boat,
+Gently down the stream.
+Merrily, merrily, merrily, merrily,
+Life is but a dream.
+
+[Instrumental]
+
+[Outro]
+"""
+duration = 170
+bpm = 92
+keyscale = "A major"
+timesignature = "4"
+vocal_language = "en"
+batch_size = 1
+audio_format = "wav"
+backend = "mlx"
+save_dir = "/Users/nino/Projects/FIRE10.DEV/REPO/oh-my-channels/channels/baby-sensory/out/music/ace-v05"

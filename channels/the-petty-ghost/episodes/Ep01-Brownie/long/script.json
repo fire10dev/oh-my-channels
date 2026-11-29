@@ -1,0 +1,135 @@
+{
+ "code": "PG-E01-LONG",
+ "title_working": "He Kept This House Lucky for 300 Years. Then the New Owner Gave Him Clothes.",
+ "source": "Thomas Keightley, The Fairy Mythology (revised ed. 1850; scan = 1892 reprint), section 'The Brownie' — long/keightley-1850.txt lines ~15024-15110",
+ "cast": {"MN": "Mano, host", "BR": "the brownie (rhymes only)", "L1": "first lass", "L2": "second lass"},
+ "beats": [
+  {"id": "cold1", "shot": {"img": "K01", "move": "push"}, "music": "drone", "sfx": ["wind"], "lines": [
+   ["MN", "Leithin Hall. Dumfriesshire, Scotland."],
+   ["MN", "For three hundred years, this house had the best luck in the valley."]]},
+  {"id": "cold2", "shot": {"img": "K02", "move": "pull"}, "lines": [
+   ["MN", "Then the new owner did one kind thing."]], "pause": 0.8},
+  {"id": "cold3", "shot": {"img": "K01", "move": "hold"}, "lines": [
+   ["MN", "This is the house now."]], "pause": 1.2},
+  {"id": "title", "shot": {"title": "THE BROWNIE"}, "music": "sting", "dur": 3.2},
+
+  {"id": "host1", "shot": {"host": "wide"}, "music": "bed", "sfx": ["roomtone"], "lines": [
+   ["MN", "Every house has rules. I've enforced mine for five hundred years."],
+   ["MN", "I'm Mano. House ghost. Vietnam. I live on top of the altar cabinet."],
+   ["MN", "And tonight, I'm reviewing a colleague."]]},
+  {"id": "host2", "shot": {"host": "close"}, "lines": [
+   ["MN", "Scottish. Small. Hairy. Works nights. Never asks for a raise."],
+   ["MN", "Which, honestly, is the problem."]], "pause": 0.6},
+
+  {"id": "file1", "shot": {"img": "K03", "move": "push"}, "card": {"kind": "file", "name": "THE BROWNIE", "region": "Lowland Scotland", "src": "Thomas Keightley · The Fairy Mythology · 1850"}, "lines": [
+   ["MN", "The brownie. Written down by Thomas Keightley, in The Fairy Mythology, eighteen fifty."],
+   ["MN", "Small. Wrinkled face. Covered in short, curly brown hair. Brown mantle. Brown hood."],
+   ["MN", "He lives in a hollow tree. Or a ruined castle. Or your house."],
+   ["MN", "Some families kept the same brownie for centuries."]]},
+
+  {"id": "job1", "shot": {"img": "K04", "move": "panR"}, "sfx": ["flail"], "lines": [
+   ["MN", "The job: thresh the corn. Clean the house. Everything, every night, while you sleep."]]},
+  {"id": "job2", "shot": {"img": "K05", "move": "push"}, "sfx": ["rooster"], "lines": [
+   ["MN", "You wake up. The work is done. Nobody saw a thing."]]},
+  {"id": "job3", "shot": {"host": "close"}, "lines": [
+   ["MN", "In my business, we call that a dream employee."]], "pause": 0.5},
+  {"id": "job4", "shot": {"host": "wide"}, "lines": [
+   ["MN", "Keightley says he's disinterested. Meaning: he will not take payment."],
+   ["MN", "Offer him bread, a drink, or a new coat, and he's insulted. He might leave forever."]]},
+  {"id": "job5", "shot": {"img": "K06", "move": "push"}, "sfx": ["fire"], "lines": [
+   ["MN", "But leave a bowl of cream and some honeycomb in a snug, private corner..."],
+   ["MN", "and it disappears."],
+   ["MN", "And the brownie, officially, knows nothing about it."]], "pause": 0.5},
+  {"id": "job6", "shot": {"host": "close"}, "lines": [
+   ["MN", "So he wants the cream. He just doesn't want to be seen wanting it."],
+   ["MN", "Every family has an uncle like this."]], "pause": 0.8},
+
+  {"id": "coat1", "shot": {"img": "K07", "move": "panL"}, "music": "warm", "sfx": ["fire"], "lines": [
+   ["MN", "Which brings us to a good woman, who did everything right. Almost."],
+   ["MN", "She wove some linsey-woolsey, and made her little brownie a snug mantle and hood."]]},
+  {"id": "coat2", "shot": {"img": "K08", "move": "push"}, "lines": [
+   ["MN", "She laid it in one of his favorite spots. Perfect."],
+   ["MN", "Then she called out, to tell him it was there."]], "pause": 1.0},
+  {"id": "coat3", "shot": {"host": "close"}, "music": "cut", "lines": [
+   ["MN", "Too direct."]], "pause": 0.6},
+  {"id": "coat4", "shot": {"img": "K09", "move": "push"}, "sfx": ["doorcreak", "wind"], "card": {"kind": "quote", "text": "A new mantle and a new hood;\nPoor Brownie! ye'll ne'er do mair gude!"}, "lines": [
+   ["BR", "A new mantle, and a new hood. Poor Brownie! You'll never do more good!"],
+   ["MN", "And he was gone."]], "pause": 0.6},
+  {"id": "coat5", "shot": {"host": "wide"}, "music": "bed", "lines": [
+   ["MN", "She didn't give a gift. She made an announcement."],
+   ["MN", "In another version, a farmer in Glendevon just left some clothes out at night."],
+   ["MN", "Same result."]]},
+  {"id": "coat6", "shot": {"img": "K09", "move": "pull"}, "card": {"kind": "quote", "text": "Gie Brownie coat, gie Brownie sark,\nYe'se get nae mair o' Brownie's wark!"}, "lines": [
+   ["BR", "Give Brownie coat, give Brownie shirt. You'll get no more of Brownie's work!"]], "pause": 0.8},
+
+  {"id": "brose1", "shot": {"img": "K10", "move": "push"}, "music": "sneak", "sfx": ["crickets"], "lines": [
+   ["MN", "Now. Don't think he's a saint."],
+   ["MN", "Two lasses made a fine bowl of buttered brose. Oatmeal and butter. Very good."],
+   ["MN", "They took it out to the byre to eat in the dark. In a hurry. With one spoon."],
+   ["MN", "So they set the bowl between them, and took turns."]]},
+  {"id": "brose2", "shot": {"img": "K10", "move": "hold"}, "lines": [
+   ["L1", "I've only had three sups, and it's all done!"],
+   ["L2", "All done, indeed!"]], "pause": 0.7},
+  {"id": "brose3", "shot": {"img": "K11", "move": "push"}, "music": "cut", "lines": [
+   ["BR", "Ha, ha, ha! Brownie has got the most of it!"],
+   ["MN", "He'd sat himself down right between them. Two sups for every one of theirs."]], "pause": 0.5},
+  {"id": "brose4", "shot": {"host": "close"}, "music": "bed", "lines": [
+   ["MN", "Unpaid, technically. He just paid himself."],
+   ["MN", "I respect that."]], "pause": 1.0},
+
+  {"id": "lh1", "shot": {"img": "K02", "move": "push"}, "music": "tense", "lines": [
+   ["MN", "Now. Leithin Hall."],
+   ["MN", "A brownie lived there for three hundred years. By his own account."]]},
+  {"id": "lh2", "shot": {"img": "K12", "move": "slowpush"}, "sfx": ["creak"], "lines": [
+   ["MN", "He showed himself only once to each master of the house."],
+   ["MN", "Everyone else saw only his hand."]], "pause": 1.8},
+  {"id": "lh3", "shot": {"img": "K13", "move": "pull"}, "music": "sad", "sfx": ["rain"], "lines": [
+   ["MN", "One master, the brownie truly loved."],
+   ["MN", "When that master died, the brownie mourned him. He stopped eating. For days and days."]], "pause": 0.6},
+  {"id": "lh4", "shot": {"host": "close"}, "lines": [
+   ["MN", "Three hundred years on the job, he finally had a favorite. And he outlived him."],
+   ["MN", "That's the job."]], "pause": 0.8},
+  {"id": "lh5", "shot": {"img": "K14", "move": "panR"}, "music": "tense", "sfx": ["wind"], "lines": [
+   ["MN", "Then the heir came home from abroad, to take over the estate."]]},
+  {"id": "lh6", "shot": {"img": "K15", "move": "push"}, "lines": [
+   ["MN", "And the brownie came out, to pay his respects. His one appearance."],
+   ["MN", "The new laird looked at him. Thin. Starved. Shabby."],
+   ["MN", "And he was offended."]], "pause": 0.5},
+  {"id": "lh7", "shot": {"img": "K16", "move": "push"}, "lines": [
+   ["MN", "So he ordered the little man some meat, some drink, and a new livery."],
+   ["MN", "A servant's uniform."]], "pause": 2.2, "music_after": "cut"},
+  {"id": "lh8", "shot": {"img": "K17", "move": "slowpush"}, "music": "swell", "sfx": ["wind"], "card": {"kind": "quote", "text": "Ca', cuttee, ca'!\nA' the luck of Leithin Ha'\nGangs wi' me to Bodsbeck Ha'."}, "lines": [
+   ["BR", "Caw, cuttee, caw! All the luck of Leithin Haw, goes with me, to Bodsbeck Haw!"]], "pause": 1.2},
+  {"id": "lh9", "shot": {"host": "wide"}, "music": "bed", "lines": [
+   ["MN", "He wasn't starving because nobody fed him. He was in mourning."],
+   ["MN", "The new boss saw a skinny little man, and thought: charity."],
+   ["MN", "A uniform. For a guy with three hundred years on the job."]], "pause": 0.6},
+  {"id": "lh10", "shot": {"img": "K18", "move": "pull"}, "sfx": ["wind"], "lines": [
+   ["MN", "In a few years, Leithin Hall was in ruins."]]},
+  {"id": "lh11", "shot": {"img": "K19", "move": "push"}, "music": "warm", "lines": [
+   ["MN", "And bonnie Bodsbeck was flourishing, under the care of a brownie."],
+   ["MN", "Notice what he took with him. Not the cream. Not the coat."],
+   ["MN", "The luck."]], "pause": 0.8},
+  {"id": "lh12", "shot": {"host": "wide"}, "music": "bed", "lines": [
+   ["MN", "To be fair, some say it went the other way. The man at Bodsbeck offended him with a bowl of bread and milk, and the luck went to Leithin instead."],
+   ["MN", "Either way, somebody tried to be nice. And somebody paid for it."]], "pause": 0.8},
+
+  {"id": "rule1", "shot": {"host": "close"}, "music": "ruling", "lines": [
+   ["MN", "Time for the ruling."],
+   ["MN", "Three hundred years. No days off. No complaints. Kept every rule, even the stupid ones."],
+   ["MN", "Took an entire family's luck, over a jacket."],
+   ["MN", "That's not a tantrum. That's a policy."],
+   ["MN", "Verdict."]], "pause": 0.4},
+  {"id": "rule2", "shot": {"img": "K20", "move": "hold", "stamp": "HIRED"}, "sfx": ["stamp"], "lines": [], "dur": 2.0},
+  {"id": "rule3", "shot": {"img": "K20", "move": "hold", "stamp": "HIRED"}, "lines": [
+   ["MN", "He already left."]], "pause": 1.0},
+  {"id": "rule4", "shot": {"host": "wide"}, "lines": [
+   ["MN", "In my house, they put fruit on the altar every month. I don't eat it. I count it."]], "pause": 1.6},
+  {"id": "rule5", "shot": {"host": "close"}, "lines": [
+   ["MN", "Someone took a banana."]], "pause": 1.2},
+
+  {"id": "cta", "shot": {"host": "wide"}, "music": "outro", "card": {"kind": "next", "text": "NEXT FILE: THE NISSE"}, "lines": [
+   ["MN", "Next file: a Danish house spirit who killed the best cow in the barn. Over butter."],
+   ["MN", "Subscribe. Or tonight, I start counting your fruit."]], "pause": 2.0}
+ ]
+}

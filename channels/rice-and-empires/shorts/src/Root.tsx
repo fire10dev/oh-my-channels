@@ -57,6 +57,8 @@ import l008 from './l008.json';
 import l008t from './l008.timeline.json';
 import l009 from './l009.json';
 import l009t from './l009.timeline.json';
+import l009vi from './l009vi.json';
+import l009vit from './l009vi.timeline.json';
 import s012 from './s012.json';
 import s012t from './s012.timeline.json';
 
@@ -221,6 +223,12 @@ export const RemotionRoot: React.FC = () => (
     <Still id="L009SH7Cover" component={Cover} width={1080} height={1920} defaultProps={{bg: 'l009/img-10.jpg', big: 'CHINESE OR VIETNAMESE?', tag: 'NANYUE'}} />
     <Still id="L009Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l009/thumb-a.jpg', big: 'WHOSE\nKINGDOM?', bigSize: 112, shift: 330, line: 'NANYUE', tag: 'China or Vietnam?'}} />
     <Still id="L009ThumbB" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l009/thumb-b.jpg', big: 'WHOSE\nKINGDOM?', bigSize: 128, line: 'NANYUE', tag: 'China or Vietnam?'}} />
+    <Still id="L009TestA" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l009/thumb-a.jpg', big: "CHINA'S OR\nVIETNAM'S?", bigSize: 112, shift: 330, line: '', tag: ''}} />
+    <Still id="L009TestB" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l009/img-03.jpg', big: 'FOUND IN\nCHINA', bigSize: 150, shift: 200, line: '', tag: ''}} />
+    <Still id="L009TestC" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l009/img-02.jpg', big: 'BURIED AS\nEMPEROR', bigSize: 130, shift: 330, line: '', tag: ''}} />
+    <Still id="L008ThumbA" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l008/img-26.jpg', big: '1,000 YEARS.\nTHEN GONE?', bigSize: 108, shift: 330, line: '', tag: 'Champa, until 1832'}} />
+    <Still id="L008ThumbB" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l008/img-32.jpg', big: 'NO STATE.\nSTILL HERE.', bigSize: 120, shift: 220, line: '', tag: 'The Cham of Vietnam'}} />
+    <Still id="L008ThumbC" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l008/clip-3.jpg', big: 'WHO BUILT\nTHESE?', bigSize: 130, shift: 220, line: 'A LOST KINGDOM', tag: 'Champa · Vietnam'}} />
     <Still id="L008Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l008/img-01.jpg', big: '1,000 YEARS', line: 'OF CHAMPA', tag: 'Where did it go?'}} />
     <Still id="L003Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l003/thumb-bg.jpg', big: '1,000 YEARS', line: 'OF CHINESE RULE?', tag: 'What the sources say'}} />
     <Composition id="PilotUprising" component={FxScene} defaultProps={{scene: pilotUprising}} fps={SC_FPS} width={1920} height={1080} durationInFrames={sceneFrames(pilotUprising)} />
@@ -245,6 +253,9 @@ export const RemotionRoot: React.FC = () => (
       fps={LFPS}
       durationInFrames={longTotalL003(l003 as any, l003t)}
     />
+    <Still id="L007ThumbA" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l007/thumb-v2.jpg', big: 'BEAT CHINA.', bigSize: 120, shift: 200, line: 'THEN BOWED?', tag: 'Vietnam & China, 939–1885'}} />
+    <Still id="L007ThumbB" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l007/thumb-v4.jpg', big: 'WON.\nTHEN PAID.', bigSize: 140, shift: 0, line: '', tag: 'Why?'}} />
+    <Still id="L007ThumbC" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l007/thumb-v5.jpg', big: 'WHY PAY\nTRIBUTE?', bigSize: 130, shift: 220, line: 'AFTER WINNING', tag: 'Vietnam vs China'}} />
     <Still id="L007Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l007/thumb-bg.jpg', big: 'EMPEROR', line: 'AT HOME. VASSAL ABROAD.', tag: 'Tribute diplomacy, 939–1885'}} />
     <Composition
       id="L007"
@@ -272,6 +283,15 @@ export const RemotionRoot: React.FC = () => (
       height={1080}
       fps={LFPS}
       durationInFrames={longTotal(l009 as any, l009t)}
+    />
+    <Composition
+      id="L009VI"
+      component={LongVideo}
+      defaultProps={{data: l009vi as any, timeline: l009vit, vid: 'l009'}}
+      width={1920}
+      height={1080}
+      fps={LFPS}
+      durationInFrames={longTotal(l009vi as any, l009vit)}
     />
     <Composition
       id="S012"

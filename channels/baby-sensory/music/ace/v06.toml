@@ -1,0 +1,40 @@
+caption = "bright gentle disco-pop children's song, soft four-on-the-floor kick, funky bass, string stabs, sparkle synth, warm clear female vocal, slow articulate singing for babies, soft mix, smooth high end, no harsh cymbals, no heavy sub-bass"
+lyrics = """[Intro]
+
+[Verse 1]
+Touch, touch, touch and glow,
+Little Drop says hello!
+Strawberry, Strawberry, red, red, red!
+Bounce, bounce, bounce your head!
+
+[Verse 2]
+Touch, touch, touch and glow,
+Little Drop says hello!
+Banana, Banana, yellow, yellow, yellow!
+Wiggle, wiggle, happy fellow!
+
+[Verse 3]
+Touch, touch, touch and glow,
+Little Drop says hello!
+Orange, Orange, orange so bright!
+Spin around, left and right!
+
+[Verse 4]
+Touch, touch, touch and glow,
+Little Drop says hello!
+Dragon Fruit, Dragon Fruit, pink, pink, pink!
+Blink, blink, blink, blink!
+
+[Instrumental]
+
+[Outro]
+"""
+duration = 180
+bpm = 116
+keyscale = "E major"
+timesignature = "4"
+vocal_language = "en"
+batch_size = 1
+audio_format = "wav"
+backend = "mlx"
+save_dir = "/Users/nino/Projects/FIRE10.DEV/REPO/oh-my-channels/channels/baby-sensory/out/music/ace-v06"

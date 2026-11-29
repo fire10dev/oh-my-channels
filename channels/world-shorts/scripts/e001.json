@@ -1,0 +1,135 @@
+{
+ "id": "e001",
+ "lang": "es",
+ "voice": "ef_dora",
+ "speed": 1.05,
+ "brand": "PARADOJAS DEL MAPA",
+ "theme": "atlas",
+ "accent": "#c2410c",
+ "cover_frame": 45,
+ "source": "Superficies: INEGI (México) · INE · INSEE · Destatis · ISTAT",
+ "music": "shared/library/music/yt-audio-library/Moonlight in Mexico - Jimena Contreras.mp3",
+ "beats": [
+  {
+   "say": "México parece pequeño en el mapa. No lo es.",
+   "title": "México es enorme",
+   "cam": {
+    "lon": -102,
+    "lat": 23,
+    "span": 38
+   },
+   "hl": [
+    {
+     "a3": "MEX",
+     "color": "#15803d"
+    }
+   ]
+  },
+  {
+   "say": "Mide casi dos millones de kilómetros cuadrados.",
+   "cam": {
+    "lon": -102,
+    "lat": 23,
+    "span": 32
+   },
+   "hl": [
+    {
+     "a3": "MEX",
+     "color": "#15803d"
+    }
+   ],
+   "big": {
+    "value": "1.964.375",
+    "label": "km² de superficie"
+   }
+  },
+  {
+   "say": "Ahora lo llevamos a Europa, a tamaño real.",
+   "cam": {
+    "lon": 8,
+    "lat": 47,
+    "span": 44
+   },
+   "ghost": {
+    "a3": "MEX",
+    "to": [
+     6,
+     46.5
+    ],
+    "color": "#15803d"
+   }
+  },
+  {
+   "say": "Tapa España, Francia, Alemania e Italia, y todavía sobra.",
+   "cam": {
+    "lon": 8,
+    "lat": 47,
+    "span": 44
+   },
+   "ghost": {
+    "a3": "MEX",
+    "to": [
+     6,
+     46.5
+    ],
+    "color": "#15803d"
+   }
+  },
+  {
+   "say": "Esos cuatro países juntos suman un millón setecientos mil kilómetros cuadrados. México, casi dos millones.",
+   "cam": {
+    "lon": 8,
+    "lat": 47,
+    "span": 44
+   },
+   "hl": [
+    {
+     "a3": "ESP",
+     "color": "#dc2626"
+    },
+    {
+     "a3": "FRA",
+     "color": "#2563eb"
+    },
+    {
+     "a3": "DEU",
+     "color": "#ca8a04"
+    },
+    {
+     "a3": "ITA",
+     "color": "#7c3aed"
+    }
+   ],
+   "bars": {
+    "items": [
+     {
+      "label": "México",
+      "value": 1964375,
+      "color": "#15803d"
+     },
+     {
+      "label": "España + Francia + Alemania + Italia",
+      "value": 1717341,
+      "color": "#2563eb"
+     }
+    ],
+    "unit": " km²"
+   }
+  },
+  {
+   "say": "La culpa es del mapa de Mercator, que agranda todo lo que está lejos del ecuador. Síguenos para más.",
+   "title": "El mapa te engaña",
+   "cam": {
+    "lon": -75,
+    "lat": 28,
+    "span": 75
+   },
+   "hl": [
+    {
+     "a3": "MEX",
+     "color": "#15803d"
+    }
+   ]
+  }
+ ]
+}

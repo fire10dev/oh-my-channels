@@ -2,11 +2,23 @@ import React from 'react';
 import {Composition, registerRoot} from 'remotion';
 import {SH6, FPS, DURATION_S} from './SH6';
 import {Story, Timeline} from './Story';
+import {StoryFX} from './StoryFX';
 import {EPISODES} from './episodes';
 import {Thumb} from './Thumb';
 import {ThumbX, ThumbXProps} from './ThumbX';
 import p02thumbs from './data/p02-thumbs.json';
 import p01long from './data/p01-long.json';
+import p01long916 from './data/p01-long-916.json';
+import p01long916s from './data/p01-long-916s.json';
+import p01v4long from './data/p01v4-long.json';
+import p01v45long from './data/p01v45-long.json';
+import p01v4sh1 from './data/p01v4-sh1.json';
+import p01v4sh2 from './data/p01v4-sh2.json';
+import p01v4sh3 from './data/p01v4-sh3.json';
+import p01v4sh4 from './data/p01v4-sh4.json';
+import p01v4sh5 from './data/p01v4-sh5.json';
+import p01v4sh6 from './data/p01v4-sh6.json';
+import p01v4sh7 from './data/p01v4-sh7.json';
 import p02long from './data/p02-long.json';
 import p03long from './data/p03-long.json';
 import p04long from './data/p04-long.json';
@@ -43,6 +55,10 @@ import sh5 from './data/p01-sh5.json';
 import sh7 from './data/p01-sh7.json';
 
 const L = p01long as unknown as Timeline;
+const LV4 = p01v4long as unknown as Timeline;
+const LV45 = p01v45long as unknown as Timeline;
+// P01V4 short dọc (tools/build_p01v4_shorts.py); thêm SH2…SH7 khi dựng tới
+const P01V4_SH: [string, Timeline][] = [['SH1', p01v4sh1 as unknown as Timeline], ['SH2', p01v4sh2 as unknown as Timeline], ['SH3', p01v4sh3 as unknown as Timeline], ['SH4', p01v4sh4 as unknown as Timeline], ['SH5', p01v4sh5 as unknown as Timeline], ['SH6', p01v4sh6 as unknown as Timeline], ['SH7', p01v4sh7 as unknown as Timeline]];
 const L2 = p02long as unknown as Timeline;
 const L3 = p03long as unknown as Timeline;
 const L4 = p04long as unknown as Timeline;
@@ -54,6 +70,11 @@ const Root: React.FC = () => (
   <>
     <Composition id="SH6" component={SH6} durationInFrames={DURATION_S * FPS} fps={FPS} width={1080} height={1920} />
     <Composition id="P01-LONG" component={Story} defaultProps={{tl: L}} durationInFrames={Math.ceil(L.duration * FPS)} fps={FPS} width={L.w} height={L.h} />
+    <Composition id="P01-LONG-916" component={Story} defaultProps={{tl: p01long916 as unknown as Timeline}} durationInFrames={Math.ceil((p01long916 as unknown as Timeline).duration * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="P01-LONG-916S" component={Story} defaultProps={{tl: p01long916s as unknown as Timeline}} durationInFrames={Math.ceil((p01long916s as unknown as Timeline).duration * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="P01V4-LONG" component={StoryFX} defaultProps={{tl: LV4}} durationInFrames={Math.ceil(LV4.duration * FPS)} fps={FPS} width={LV4.w} height={LV4.h} />
+    <Composition id="P01V45-LONG" component={Story} defaultProps={{tl: LV45}} durationInFrames={Math.ceil(LV45.duration * FPS)} fps={FPS} width={LV45.w} height={LV45.h} />
+    {P01V4_SH.map(([k, tl]) => <Composition key={k} id={`P01V4-${k}`} component={Story} defaultProps={{tl}} durationInFrames={Math.ceil(tl.duration * FPS)} fps={FPS} width={tl.w} height={tl.h} />)}
     <Composition id="P02-LONG" component={Story} defaultProps={{tl: L2}} durationInFrames={Math.ceil(L2.duration * FPS)} fps={FPS} width={L2.w} height={L2.h} />
     <Composition id="P03-LONG" component={Story} defaultProps={{tl: L3}} durationInFrames={Math.ceil(L3.duration * FPS)} fps={FPS} width={L3.w} height={L3.h} />
     <Composition id="P04-LONG" component={Story} defaultProps={{tl: L4}} durationInFrames={Math.ceil(L4.duration * FPS)} fps={FPS} width={L4.w} height={L4.h} />

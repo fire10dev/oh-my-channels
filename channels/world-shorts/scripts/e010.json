@@ -1,0 +1,196 @@
+{
+ "id": "e010",
+ "lang": "es",
+ "voice": "ef_dora",
+ "speed": 1.05,
+ "brand": "PARADOJAS DEL MAPA",
+ "theme": "atlas",
+ "accent": "#c2410c",
+ "cover_frame": 45,
+ "source": "Thorson T. B. (1971), Copeia · INETER (Nicaragua)",
+ "music": "shared/library/music/yt-audio-library/Desert Planet - Quincas Moreira.mp3",
+ "beats": [
+  {
+   "say": "En este lago de agua dulce viven tiburones.",
+   "title": "Tiburones en un lago",
+   "cam": {
+    "lon": -85.5,
+    "lat": 12,
+    "span": 8
+   },
+   "hl": [
+    {
+     "a3": "NIC",
+     "color": "#16a34a"
+    }
+   ],
+   "pins": [
+    {
+     "lon": -85.4,
+     "lat": 11.6,
+     "text": "Lago de Nicaragua"
+    }
+   ]
+  },
+  {
+   "say": "Es el lago de Nicaragua, el más grande de Centroamérica.",
+   "cam": {
+    "lon": -85.5,
+    "lat": 11.8,
+    "span": 5
+   },
+   "hl": [
+    {
+     "a3": "NIC",
+     "color": "#16a34a"
+    }
+   ],
+   "pins": [
+    {
+     "lon": -85.4,
+     "lat": 11.6,
+     "text": "Lago de Nicaragua"
+    }
+   ],
+   "big": {
+    "value": "8.264 km²",
+    "label": "de agua dulce"
+   }
+  },
+  {
+   "say": "Llegan desde el mar Caribe, subiendo por el río San Juan.",
+   "cam": {
+    "lon": -84.4,
+    "lat": 11,
+    "span": 3
+   },
+   "hl": [
+    {
+     "a3": "NIC",
+     "color": "#16a34a"
+    },
+    {
+     "a3": "CRI",
+     "color": "#f59e0b",
+     "label": "Costa Rica"
+    }
+   ],
+   "line": {
+    "pts": [
+     [
+      -83.7,
+      10.93
+     ],
+     [
+      -84.0,
+      10.85
+     ],
+     [
+      -84.35,
+      10.98
+     ],
+     [
+      -84.7,
+      11.1
+     ]
+    ],
+    "color": "#0369a1",
+    "arrow": true,
+    "label": "Río San Juan"
+   }
+  },
+  {
+   "say": "Son tiburones toro, una de las pocas especies que aguantan el agua dulce.",
+   "cam": {
+    "lon": -84.4,
+    "lat": 11,
+    "span": 3
+   },
+   "hl": [
+    {
+     "a3": "NIC",
+     "color": "#16a34a"
+    }
+   ],
+   "line": {
+    "pts": [
+     [
+      -83.7,
+      10.93
+     ],
+     [
+      -84.0,
+      10.85
+     ],
+     [
+      -84.35,
+      10.98
+     ],
+     [
+      -84.7,
+      11.1
+     ]
+    ],
+    "color": "#0369a1"
+   }
+  },
+  {
+   "say": "Para llegar, remontan los rápidos del río saltando, como los salmones.",
+   "cam": {
+    "lon": -84.2,
+    "lat": 10.95,
+    "span": 2
+   },
+   "hl": [
+    {
+     "a3": "NIC",
+     "color": "#16a34a"
+    }
+   ],
+   "line": {
+    "pts": [
+     [
+      -83.7,
+      10.93
+     ],
+     [
+      -84.0,
+      10.85
+     ],
+     [
+      -84.35,
+      10.98
+     ],
+     [
+      -84.7,
+      11.1
+     ]
+    ],
+    "color": "#0369a1",
+    "arrow": true
+   }
+  },
+  {
+   "say": "Un lago en medio de Centroamérica, con tiburones del Caribe. Síguenos para más.",
+   "title": "Del mar al lago",
+   "cam": {
+    "lon": -85.5,
+    "lat": 12,
+    "span": 8
+   },
+   "hl": [
+    {
+     "a3": "NIC",
+     "color": "#16a34a"
+    }
+   ],
+   "pins": [
+    {
+     "lon": -85.4,
+     "lat": 11.6,
+     "text": "Lago de Nicaragua"
+    }
+   ]
+  }
+ ]
+}

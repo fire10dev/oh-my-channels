@@ -1,0 +1,142 @@
+{
+ "id": "e007",
+ "lang": "es",
+ "voice": "ef_dora",
+ "speed": 1.05,
+ "brand": "PARADOJAS DEL MAPA",
+ "theme": "atlas",
+ "accent": "#c2410c",
+ "cover_frame": 45,
+ "source": "Longitud de Cuba: CIA World Factbook · ONEI (Cuba)",
+ "music": "shared/library/music/yt-audio-library/Caribbean Hide & Seek - Carmen María and Edu Espinal.mp3",
+ "beats": [
+  {
+   "say": "Cuba parece una isla pequeña. Mira esto.",
+   "title": "Cuba es larguísima",
+   "cam": {
+    "lon": -79,
+    "lat": 21.5,
+    "span": 24
+   },
+   "hl": [
+    {
+     "a3": "CUB",
+     "color": "#2563eb"
+    }
+   ]
+  },
+  {
+   "say": "Mide unos mil doscientos cincuenta kilómetros de punta a punta.",
+   "cam": {
+    "lon": -79.5,
+    "lat": 21.5,
+    "span": 16
+   },
+   "hl": [
+    {
+     "a3": "CUB",
+     "color": "#2563eb"
+    }
+   ],
+   "line": {
+    "pts": [
+     [
+      -84.95,
+      21.86
+     ],
+     [
+      -79.5,
+      22.8
+     ],
+     [
+      -74.13,
+      20.24
+     ]
+    ],
+    "color": "#c2410c"
+   },
+   "big": {
+    "value": "1.250 km",
+    "label": "de punta a punta"
+   }
+  },
+  {
+   "say": "Llevada a Europa, a tamaño real, cruza toda la península ibérica.",
+   "cam": {
+    "lon": -3,
+    "lat": 40,
+    "span": 22
+   },
+   "ghost": {
+    "a3": "CUB",
+    "to": [
+     -3.5,
+     40.2
+    ],
+    "color": "#2563eb"
+   }
+  },
+  {
+   "say": "De Lisboa a Barcelona hay mil kilómetros. Cuba es todavía más larga.",
+   "cam": {
+    "lon": -3,
+    "lat": 40,
+    "span": 22
+   },
+   "ghost": {
+    "a3": "CUB",
+    "to": [
+     -3.5,
+     40.2
+    ],
+    "color": "#2563eb"
+   },
+   "pins": [
+    {
+     "lon": -9.14,
+     "lat": 38.72,
+     "text": "Lisboa"
+    },
+    {
+     "lon": 2.17,
+     "lat": 41.39,
+     "text": "Barcelona"
+    }
+   ]
+  },
+  {
+   "say": "Es la isla más grande del Caribe, con más de cien mil kilómetros cuadrados.",
+   "cam": {
+    "lon": -76,
+    "lat": 19,
+    "span": 30
+   },
+   "hl": [
+    {
+     "a3": "CUB",
+     "color": "#2563eb",
+     "label": "Cuba"
+    }
+   ],
+   "big": {
+    "value": "109.884",
+    "label": "km² de superficie"
+   }
+  },
+  {
+   "say": "Una isla larga como un país entero de Europa. Síguenos para más.",
+   "title": "Nada de pequeña",
+   "cam": {
+    "lon": -79,
+    "lat": 21.5,
+    "span": 24
+   },
+   "hl": [
+    {
+     "a3": "CUB",
+     "color": "#2563eb"
+    }
+   ]
+  }
+ ]
+}

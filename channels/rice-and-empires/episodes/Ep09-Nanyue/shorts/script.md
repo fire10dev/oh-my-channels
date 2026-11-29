@@ -21,7 +21,7 @@ Sources: <per short>. Illustrations and narration are AI-assisted. Music: made w
 ---
 
 ## SH1 — FULL — the emperor in the tomb (≈ 97 words)
-Title: **A King in the Books, an Emperor in His Tomb #shorts** · Cover: "KING OR EMPEROR?" · Music: mystery · Sources: Nanyue King Museum, Guangzhou; Sima Qian, Shiji 113; Ban Gu, Hanshu 95.
+Title: **Found in China: A King in the Books, an Emperor in His Tomb #shorts** · Cover: "KING OR EMPEROR?" · Music: mystery · Sources: Nanyue King Museum, Guangzhou; Sima Qian, Shiji 113; Ban Gu, Hanshu 95.
 
 | # | EN | Claims | src | img | title | VI (để duyệt) |
 |---|---|---|---|---|---|---|
@@ -79,7 +79,7 @@ Title: **A Magic Crossbow Legend — and What Archaeologists Actually Found #sho
 Twist: the citadel is real, the magic is not proven (C20, grade A for the dig; C18 legend labelled).
 
 ## SH5 — FULL — the queen mother and the fall (≈ 114 words)
-Title: **The Queen Who Tried to Hand Her Kingdom to Han #shorts** · Cover: "111 BC" · Music: legend · Sources: Sima Qian, Shiji 113; Ban Gu, Hanshu 6 & 95.
+Title: **The Queen Who Tried to Hand Her Kingdom to Han China #shorts** · Cover: "111 BC" · Music: legend · Sources: Sima Qian, Shiji 113; Ban Gu, Hanshu 6 & 95.
 
 | # | EN | Claims | src | img | title | VI (để duyệt) |
 |---|---|---|---|---|---|---|
@@ -94,11 +94,11 @@ Title: **The Queen Who Tried to Hand Her Kingdom to Han #shorts** · Cover: "111
 Twist: the pro-Han queen vs the Yue-trusted minister; the coup triggered the conquest (C24–C26, grade A as Han record).
 
 ## SH6 — TRAILER — hero or invader? (≈ 82 words)
-Title: **Vietnam's First History Began With a Qin General #shorts** · Cover: "HERO OR INVADER?" · Music: reflect · Sources: Đại Việt sử ký toàn thư (Lê Văn Hưu's comments); Ngô Thì Sĩ, Việt sử tiêu án; K. W. Taylor (1983).
+Title: **Vietnam's Oldest Official History Began With a Qin Officer #shorts** · Cover: "HERO OR INVADER?" · Music: reflect · Sources: Đại Việt sử ký toàn thư (Lê Văn Hưu's comments); Ngô Thì Sĩ, Việt sử tiêu án; K. W. Taylor (1983).
 
 | # | EN | Claims | src | img | title | VI (để duyệt) |
 |---|---|---|---|---|---|---|
-| 1 | Vietnam's first national chronicle begins with a Qin officer from the north. | C6 C28 | new | i38 | 1272 | Bộ quốc sử đầu tiên của Việt Nam mở đầu bằng một viên quan nhà Tần từ phương Bắc. |
+| 1 | The oldest official Vietnamese history we know of began with a Qin officer from the north. | C6 C28 | new | i38 | 1272 | Bộ sử chính thức xưa nhất của Việt Nam mà ta biết mở đầu bằng một viên quan nhà Tần từ phương Bắc. |
 | 2 | In 1272, Lê Văn Hưu began it with Zhao Tuo, as Triệu Vũ Đế. | C28 | L58* | i38 | TRIỆU VŨ ĐẾ | Năm 1272, Lê Văn Hưu mở đầu bộ sử bằng Triệu Đà, gọi là Triệu Vũ Đế. |
 | 3 | He praised him for opening up our Việt land and standing up to the Han. | C28 | L59 | i38 | A HERO? | Ông khen Triệu Vũ Đế đã mở mang nước Việt ta và chống chọi với nhà Hán. |
 | 4 | In the eighteenth century, the scholar Ngô Thì Sĩ disagreed. Zhao Tuo ruled from Panyu, he argued, as a foreign king. | C29 | L60 | i39 | NGÔ THÌ SĨ | Đến thế kỷ mười tám, học giả Ngô Thì Sĩ không đồng ý. Ông lập luận rằng Triệu Đà cai trị từ Phiên Ngung, là một vua nước ngoài. |

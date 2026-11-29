@@ -1,405 +1,206 @@
 # Paradojas del Mapa — upload sheet (es)
 
-Channel: https://www.youtube.com/@ParadojasdelMapa (UCwEBetHNaSD9S8N-7pKvOUQ)
+Handle (try in order): @ParadojasDelMapa, @ParadojasMapa, @MapaParadoja
 
 Studio for every video: Made for kids = No · Altered or synthetic content = No (animated maps + narration, nothing that looks real) · Category: Education · cover = `<id>-cover.jpg` (if the account can use custom Shorts covers; otherwise pick the first frame).
 
-## w001es · 43s · 2026-11-25 01:00 UTC (25/11 08:00 +07)
+## e001 · 25s · 2026-11-29 01:00 UTC (29/11 08:00 +07)
 
-**Title:** Londres está más al norte que Canadá 🤯 #mapas
+**Title:** México es más grande que España, Francia, Alemania e Italia juntas 🇲🇽 #mapas
 
 **Description:**
 
 ```
-Londres (51,5°N) está más al norte que Calgary, Vancouver, Toronto y Montreal. París está más al norte que Seattle, y Roma más arriba que Nueva York.
-¿Por qué Europa es templada? La corriente del Golfo ayuda, pero la investigación (Seager et al., 2002) muestra que pesan más los vientos del oeste sobre un océano cálido.
+México mide 1.964.375 km². España, Francia, Alemania e Italia juntas suman 1.717.341 km². Si llevas México a Europa a tamaño real, las tapa a las cuatro y sobra espacio.
+El mapa de Mercator agranda lo que está lejos del ecuador, por eso México parece más pequeño de lo que es.
 
-Fuentes: coordenadas de Natural Earth; Seager R. et al. (2002), Quarterly Journal of the Royal Meteorological Society.
+Fuentes: INEGI (México), INE (España), INSEE (Francia metropolitana), Destatis (Alemania), ISTAT (Italia).
 
 Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
 #mapas #geografia #shorts
 ```
 
-**Tags:** geografía, mapas, latitud, europa, canadá, corriente del golfo, datos curiosos
+**Tags:** méxico, geografía, mapas, mercator, tamaño real, europa, datos curiosos
 
-**Pinned comment:** ¿Qué ciudad te sorprendió más? 👇
+**Pinned comment:** ¿Qué país de Latinoamérica crees que también está 'encogido' en el mapa? 👇
 
-## w002es · 38s · 2026-11-26 01:00 UTC (26/11 08:00 +07)
+## e002 · 28s · 2026-11-30 01:00 UTC (30/11 08:00 +07)
 
-**Title:** África es 14 veces más grande que Groenlandia 🌍 #mapas
+**Title:** Brasil tiene 10 vecinos… menos estos 2 🇧🇷 #mapas
 
 **Description:**
 
 ```
-En el mapa de Mercator, Groenlandia parece tan grande como África. En realidad África (30,4 millones de km²) es unas 14 veces más grande que Groenlandia (2,2 millones). Estados Unidos, China e India juntos caben dentro de África.
+Brasil limita con 10 territorios: Argentina, Bolivia, Colombia, Guyana, Paraguay, Perú, Surinam, Uruguay, Venezuela y la Guayana Francesa. Solo Chile y Ecuador no tocan Brasil.
+Únicamente China y Rusia (14 vecinos cada uno) tienen más. Brasil ocupa cerca del 47 % de Sudamérica.
 
-Fuentes: CIA World Factbook; proyección de Mercator (Gerardus Mercator, 1569).
+Fuentes: CIA World Factbook, IBGE.
 
 Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
 #mapas #geografia #shorts
 ```
 
-**Tags:** mercator, tamaño real, áfrica, groenlandia, proyección, mapas, geografía
+**Tags:** brasil, sudamérica, fronteras, geografía, mapas, chile, ecuador
 
-**Pinned comment:** ¿Qué país crees que está más deformado en los mapas?
+**Pinned comment:** ¿Sabías que Chile y Ecuador no tienen frontera con Brasil? 👇
 
-## w003es · 36s · 2026-11-27 01:00 UTC (27/11 08:00 +07)
+## e003 · 31s · 2026-12-01 01:00 UTC (01/12 08:00 +07)
 
-**Title:** 2 de cada 3 canadienses viven en esta franja 🇨🇦 #mapas
+**Title:** Bolivia no tiene mar… pero sí armada ⚓ #mapas
 
 **Description:**
 
 ```
-Cerca de dos tercios de los canadienses viven a menos de 100 km de la frontera con EE. UU. Canadá tiene unos 41,5 millones de habitantes, casi igual que California (39,4 millones).
+Bolivia tenía costa en el Pacífico (el Litoral) y la perdió frente a Chile en la Guerra del Pacífico (1879–1884); el Tratado de 1904 fijó la frontera. Aun así mantiene su Armada, que opera en ríos y en el lago Titicaca.
+Cada 23 de marzo se celebra el Día del Mar. En 2018 la Corte Internacional de Justicia resolvió que Chile no está obligado a negociar una salida al mar.
+El área del Litoral en el mapa es aproximada.
 
-Fuentes: Statistics Canada (análisis 2017; estimación 2025); US Census Bureau (2024).
+Fuentes: Tratado de Paz y Amistad de 1904; CIJ, fallo del 1 de octubre de 2018; Armada Boliviana.
 
 Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
 #mapas #geografia #shorts
 ```
 
-**Tags:** canadá, población, geografía, mapas, california, datos curiosos
+**Tags:** bolivia, chile, guerra del pacífico, día del mar, titicaca, historia, mapas
 
-**Pinned comment:** ¿Vivirías en el norte de Canadá? 🥶
+**Pinned comment:** ¿Debería Bolivia recuperar una salida al mar? Respeto en los comentarios 🙏
 
-## w004es · 36s · 2026-11-28 01:00 UTC (28/11 08:00 +07)
+## e004 · 27s · 2026-12-02 01:00 UTC (02/12 08:00 +07)
 
-**Title:** Rusia es más grande que Plutón 🪐 #mapas
+**Title:** La cima más lejos del centro de la Tierra no es el Everest 🏔️ #mapas
 
 **Description:**
 
 ```
-Rusia mide 17,1 millones de km²; la superficie de Plutón, unos 16,7 millones. Tiene 11 husos horarios: las 8:00 en Kaliningrado son las 18:00 en Kamchatka. Unos tres de cada cuatro rusos viven al oeste de los Urales.
+La Tierra está abultada en el ecuador. Por eso la cima del Chimborazo (Ecuador), a 1,5° al sur del ecuador, está a unos 6.384,4 km del centro de la Tierra, unos 2 km más lejos que la del Everest (6.382,3 km).
+Sobre el nivel del mar el Everest sigue siendo el más alto.
 
-Fuentes: CIA World Factbook; NASA; base de datos de husos horarios IANA.
+Fuentes: NOAA; Instituto Geofísico de la Escuela Politécnica Nacional (Ecuador).
 
 Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
 #mapas #geografia #shorts
 ```
 
-**Tags:** rusia, plutón, husos horarios, siberia, geografía, mapas, espacio
+**Tags:** chimborazo, ecuador, everest, geografía, tierra, montañas, mapas
 
-**Pinned comment:** ¿Cuál es el país más grande que has visitado?
+**Pinned comment:** ¿Lo sabías o te acabo de volar la cabeza? 👇
 
-## w005es · 39s · 2026-11-29 01:00 UTC (29/11 08:00 +07)
+## e005 · 24s · 2026-12-03 01:00 UTC (03/12 08:00 +07)
 
-**Title:** El 20 % del petróleo del mundo pasa por aquí ⛽ #mapas
+**Title:** El río más caudaloso del mundo no tiene ni un puente 🌊 #mapas
 
 **Description:**
 
 ```
-Unos 20 millones de barriles diarios, cerca del 20 % del consumo mundial, cruzan el estrecho de Ormuz (2024). En su punto más estrecho mide unos 33 km, con carriles de navegación de unos 3 km por sentido. Los oleoductos alternativos solo llevan una pequeña parte.
+Ningún puente cruza el cauce principal del Amazonas. Casi no hay carreteras que conectar en la selva, y las crecidas mueven las orillas cada año. El puente de Manaos cruza el río Negro, no el Amazonas.
+El Amazonas aporta cerca del 20 % del agua que los ríos del mundo llevan al océano, más que los siete ríos siguientes juntos.
 
-Fuente: Administración de Información Energética de EE. UU. (EIA), 2024–2025.
+Fuentes: Encyclopaedia Britannica; ANA (Agência Nacional de Águas, Brasil).
 
 Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
 #mapas #geografia #shorts
 ```
 
-**Tags:** estrecho de ormuz, petróleo, geopolítica, economía, mapas, medio oriente
+**Tags:** amazonas, río, brasil, perú, colombia, geografía, mapas
 
-**Pinned comment:** ¿Qué paso estratégico mapeamos después?
+**Pinned comment:** ¿Cruzarías el Amazonas en barco? 🚤👇
 
-## w006es · 32s · 2026-11-30 01:00 UTC (30/11 08:00 +07)
+## e006 · 26s · 2026-12-04 01:00 UTC (04/12 08:00 +07)
 
-**Title:** La frontera más larga de Francia es con… Brasil 🇫🇷🇧🇷 #mapas
+**Title:** Este río mide 220 km de ancho 🌊 #mapas
 
 **Description:**
 
 ```
-La Guayana Francesa es parte de Francia (y de la UE), así que Francia comparte 649 km de frontera con Brasil, apenas más que con España (646 km), según el CIA World Factbook. Con sus territorios de ultramar, Francia tiene 12 husos horarios, más que ningún otro país.
+El Río de la Plata, entre Argentina y Uruguay, mide unos 220 km en su boca (de Punta del Este al cabo San Antonio). Desde Buenos Aires no se ve la costa uruguaya.
+Lo forman el Paraná y el Uruguay, cuya cuenca abarca cinco países: Argentina, Brasil, Paraguay, Bolivia y Uruguay. Muchos geógrafos lo consideran un estuario.
 
-Fuentes: CIA World Factbook; Gobierno de Francia.
+Fuentes: Encyclopaedia Britannica; Comisión Administradora del Río de la Plata (CARP).
 
 Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
 #mapas #geografia #shorts
 ```
 
-**Tags:** francia, brasil, guayana francesa, fronteras, husos horarios, geografía, mapas
+**Tags:** río de la plata, argentina, uruguay, buenos aires, montevideo, geografía, mapas
 
-**Pinned comment:** ¿Sabías que en la Guayana Francesa se paga en euros? 💶
+**Pinned comment:** ¿Río o mar? Tú decides 👇
 
-## w007es · 26s · 2026-12-01 01:00 UTC (01/12 08:00 +07)
+## e007 · 23s · 2026-12-05 01:00 UTC (05/12 08:00 +07)
 
-**Title:** Chile encima de Europa es una locura 🇨🇱 #mapas
+**Title:** Cuba encima de España es una locura 🇨🇺 #mapas
 
 **Description:**
 
 ```
-Chile mide unos 4300 km de largo, pero en promedio solo unos 180 km de ancho. Puesto sobre Europa a tamaño real, iría desde el Ártico noruego hasta casi el norte de África. Del desierto de Atacama a los glaciares del sur.
+Cuba mide unos 1.250 km de punta a punta (del cabo San Antonio a Punta Maisí). A tamaño real, cruza toda la península ibérica: de Lisboa a Barcelona hay unos 1.000 km.
+Con 109.884 km², es la isla más grande del Caribe.
 
-Fuentes: CIA World Factbook; Encyclopaedia Britannica.
+Fuentes: CIA World Factbook; ONEI (Oficina Nacional de Estadística e Información, Cuba).
 
 Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
 #mapas #geografia #shorts
 ```
 
-**Tags:** chile, tamaño real, europa, atacama, geografía, mapas
+**Tags:** cuba, caribe, españa, tamaño real, geografía, mapas, islas
 
-**Pinned comment:** ¿Qué país ponemos sobre Europa la próxima vez?
+**Pinned comment:** ¿Qué otra isla quieres ver a tamaño real? 👇
 
-## w008es · 26s · 2026-12-02 01:00 UTC (02/12 08:00 +07)
+## e008 · 23s · 2026-12-06 01:00 UTC (06/12 08:00 +07)
 
-**Title:** Indonesia es más ancha que Estados Unidos 🇮🇩 #mapas
+**Title:** Aquí cayó el asteroide de los dinosaurios ☄️🇲🇽 #mapas
 
 **Description:**
 
 ```
-Indonesia mide más de 5000 km de oeste a este, más que el territorio continental de EE. UU. Tiene más de 17 000 islas y unos 280 millones de habitantes, la cuarta población del mundo.
+El impacto de Chicxulub, hace unos 66 millones de años, dejó en la península de Yucatán (México) un cráter de unos 180 km de diámetro, hoy enterrado bajo tierra y mar. El anillo de cenotes de Yucatán sigue el borde del cráter.
+El círculo del video es aproximado.
 
-Fuentes: Agencia de Información Geoespacial de Indonesia (BIG); CIA World Factbook.
+Fuentes: Hildebrand A. R. et al. (1991), Geology; UNAM; NASA.
 
 Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
 #mapas #geografia #shorts
 ```
 
-**Tags:** indonesia, tamaño real, estados unidos, islas, geografía, mapas
+**Tags:** chicxulub, dinosaurios, asteroide, yucatán, méxico, cenotes, mapas
 
-**Pinned comment:** ¿Has estado en Indonesia? 🏝️
+**Pinned comment:** ¿Sabías que fue en México? 🦖👇
 
-## w009es · 34s · 2026-12-03 01:00 UTC (03/12 08:00 +07)
+## e009 · 23s · 2026-12-07 01:00 UTC (07/12 08:00 +07)
 
-**Title:** El 95 % de Egipto vive en esta línea 🇪🇬 #mapas
+**Title:** Esta ciudad está más cerca de la Antártida que de su capital 🧊 #mapas
 
 **Description:**
 
 ```
-Cerca del 95 % de los egipcios vive a menos de 20 km del Nilo y su delta; el resto del país es el Sahara. El Nilo corre más de 6000 km hacia el norte y Egipto es el último país al que llega.
+Ushuaia (Tierra del Fuego, Argentina) está a unos 1.000 km de las islas Shetland del Sur, en la Antártida, cruzando el paso de Drake, y a unos 2.370 km de Buenos Aires.
+Por eso la gran mayoría de los cruceros antárticos salen de Ushuaia.
 
-Fuentes: CIA World Factbook; CAPMAS (2024).
+Fuentes: distancias geodésicas calculadas; IAATO (Asociación Internacional de Operadores Turísticos en la Antártida).
 
 Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
 #mapas #geografia #shorts
 ```
 
-**Tags:** egipto, nilo, sahara, población, geografía, mapas
+**Tags:** ushuaia, antártida, argentina, tierra del fuego, paso de drake, geografía, mapas
 
-**Pinned comment:** ¿Vivirías en el desierto o junto al río? 🏜️
+**Pinned comment:** ¿Irías a la Antártida desde el fin del mundo? 🐧👇
 
-## w010es · 40s · 2026-12-04 01:00 UTC (04/12 08:00 +07)
+## e010 · 23s · 2026-12-08 01:00 UTC (08/12 08:00 +07)
 
-**Title:** Esta zanja de 82 km ahorra 12 600 km 🚢 #mapas
+**Title:** Hay tiburones en este lago de agua dulce 🦈 #mapas
 
 **Description:**
 
 ```
-El canal de Panamá recorta 12 668 km el viaje Nueva York–San Francisco. Las esclusas suben los barcos 26 m hasta el lago Gatún; cada tránsito usa unos 200 millones de litros de agua dulce, por eso la sequía de 2023 obligó a reducir el tráfico. Cerca del 5 % del comercio marítimo mundial pasa por aquí.
+En el lago de Nicaragua (8.264 km², el más grande de Centroamérica) viven tiburones toro. Llegan desde el mar Caribe remontando el río San Juan, incluso saltando sus rápidos.
+El tiburón toro es una de las pocas especies de tiburón que toleran el agua dulce.
 
-Fuentes: Autoridad del Canal de Panamá; Encyclopaedia Britannica.
+Fuentes: Thorson T. B. (1971), Copeia; INETER (Nicaragua).
 
 Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
 #mapas #geografia #shorts
 ```
 
-**Tags:** canal de panamá, comercio, barcos, geografía, mapas, economía
+**Tags:** nicaragua, tiburones, lago de nicaragua, río san juan, centroamérica, naturaleza, mapas
 
-**Pinned comment:** ¿Suez o Panamá, cuál es más importante? 🤔
-
-## w011es · 29s · 2026-12-05 01:00 UTC (05/12 08:00 +07)
-
-**Title:** El país más vacío del mundo 🇲🇳 #mapas
-
-**Description:**
-
-```
-Mongolia (1,56 millones de km²) es más grande que Francia, Alemania, Italia y el Reino Unido juntos, pero tiene solo unos 3,5 millones de habitantes, unas 2 personas por km². Casi la mitad vive en Ulán Bator, la capital más fría del mundo.
-
-Fuentes: Oficina Nacional de Estadística de Mongolia; CIA World Factbook.
-
-Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
-#mapas #geografia #shorts
-```
-
-**Tags:** mongolia, ulán bator, densidad, geografía, mapas
-
-**Pinned comment:** ¿Aguantarías un invierno en Ulán Bator? 🥶
-
-## w012es · 32s · 2026-12-06 01:00 UTC (06/12 08:00 +07)
-
-**Title:** Australia vs Estados Unidos a tamaño real 🇦🇺 #mapas
-
-**Description:**
-
-```
-Australia (7,7 millones de km²) es casi tan grande como EE. UU. continental (8,1 millones), pero tiene unos 27 millones de habitantes frente a 340 millones. Cerca del 85 % vive a menos de 50 km de la costa.
-
-Fuentes: Oficina de Estadística de Australia; Geoscience Australia; US Census Bureau.
-
-Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
-#mapas #geografia #shorts
-```
-
-**Tags:** australia, estados unidos, tamaño real, población, geografía, mapas
-
-**Pinned comment:** ¿Qué ciudad australiana elegirías? 🦘
-
-## w013es · 34s · 2026-12-07 01:00 UTC (07/12 08:00 +07)
-
-**Title:** La ruta de petróleo más transitada mide 2,8 km ⛽ #mapas
-
-**Description:**
-
-```
-Unos 23,7 millones de barriles diarios cruzaron el estrecho de Malaca en 2023, más que Ormuz, sobre todo hacia China, Japón y Corea del Sur. Cerca de Singapur, el canal Phillips se estrecha a unos 2,8 km.
-
-Fuente: Administración de Información Energética de EE. UU. (EIA).
-
-Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
-#mapas #geografia #shorts
-```
-
-**Tags:** estrecho de malaca, singapur, petróleo, geopolítica, mapas, economía
-
-**Pinned comment:** ¿Malaca u Ormuz, cuál importa más?
-
-## w014es · 37s · 2026-12-08 01:00 UTC (08/12 08:00 +07)
-
-**Title:** Este lago tiene más agua que los 5 Grandes Lagos 💧 #mapas
-
-**Description:**
-
-```
-El lago Baikal guarda unos 23 600 km³ de agua, más que los cinco Grandes Lagos juntos (unos 22 700 km³), cerca del 20 % del agua dulce superficial no congelada. Es el más profundo (1642 m) y el más antiguo (unos 25 millones de años).
-
-Fuentes: UNESCO; USGS; EPA de EE. UU.
-
-Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
-#mapas #geografia #shorts
-```
-
-**Tags:** lago baikal, grandes lagos, siberia, agua dulce, geografía, mapas
-
-**Pinned comment:** ¿Te bañarías en el Baikal? 🥶
-
-## w015es · 34s · 2026-12-09 01:00 UTC (09/12 08:00 +07)
-
-**Title:** EE. UU. compró Alaska a 2 centavos el acre 🇺🇸 #mapas
-
-**Description:**
-
-```
-En 1867 Estados Unidos compró Alaska a Rusia por 7,2 millones de dólares, unos 2 centavos por acre. Alaska (1,72 millones de km²) es más grande que Texas, California y Montana juntos. Las islas Diómedes están a menos de 4 km.
-
-Fuentes: Archivos Nacionales de EE. UU.; US Census Bureau.
-
-Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
-#mapas #geografia #shorts
-```
-
-**Tags:** alaska, rusia, historia, geografía, mapas, estados unidos
-
-**Pinned comment:** ¿El mejor o el peor negocio de la historia?
-
-## w016es · 28s · 2026-12-10 01:00 UTC (10/12 08:00 +07)
-
-**Title:** Brasil es más grande que Estados Unidos 🇧🇷 #mapas
-
-**Description:**
-
-```
-Brasil (8,5 millones de km²) es más grande que los 48 estados continentales de EE. UU. (8,1 millones). Tiene frontera con 10 países —todos los de Sudamérica menos Chile y Ecuador— y alberga cerca del 60 % de la Amazonía.
-
-Fuentes: CIA World Factbook; IBGE.
-
-Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
-#mapas #geografia #shorts
-```
-
-**Tags:** brasil, tamaño real, estados unidos, amazonía, sudamérica, geografía, mapas
-
-**Pinned comment:** Nombra a los 10 vecinos 👇
-
-## w017es · 35s · 2026-12-11 01:00 UTC (11/12 08:00 +07)
-
-**Title:** Un barco frenó 9600 millones al día 🚢 #mapas
-
-**Description:**
-
-```
-En marzo de 2021, el Ever Given bloqueó el canal de Suez seis días y frenó unos 9600 millones de dólares en comercio diario (Lloyd's List). El canal de 193 km mueve cerca del 12 % del comercio mundial; rodear África suma unos 10 días.
-
-Fuentes: Autoridad del Canal de Suez; Lloyd's List (2021).
-
-Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
-#mapas #geografia #shorts
-```
-
-**Tags:** canal de suez, ever given, comercio, egipto, mapas, economía
-
-**Pinned comment:** ¿Te acuerdas de los memes del Ever Given? 😅
-
-## w018es · 37s · 2026-12-12 01:00 UTC (12/12 08:00 +07)
-
-**Title:** Un país atrapado dentro de otro país 🇱🇸 #mapas
-
-**Description:**
-
-```
-Lesoto está totalmente rodeado por Sudáfrica, uno de los tres únicos países enclavados (con San Marino y el Vaticano). Su punto más bajo está a unos 1400 m, el más alto de cualquier país, y vende agua a Sudáfrica.
-
-Fuentes: CIA World Factbook; Gobierno de Lesoto.
-
-Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
-#mapas #geografia #shorts
-```
-
-**Tags:** lesoto, sudáfrica, enclave, fronteras, geografía, mapas
-
-**Pinned comment:** ¿Sabías que nieva en África? ❄️
-
-## w019es · 38s · 2026-12-13 01:00 UTC (13/12 08:00 +07)
-
-**Title:** El lago más grande del mundo se llama mar 🌊 #mapas
-
-**Description:**
-
-```
-El mar Caspio (unos 371 000 km²) no tiene salida al océano y es más grande que Alemania. Lo comparten cinco países y, por su petróleo y gas, importa si es mar o lago: la convención de 2018 le dio un estatus especial.
-
-Fuentes: Encyclopaedia Britannica; Convención sobre el estatus jurídico del mar Caspio (2018).
-
-Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
-#mapas #geografia #shorts
-```
-
-**Tags:** mar caspio, lago, petróleo, kazajistán, irán, geografía, mapas
-
-**Pinned comment:** ¿Mar o lago? Vota 👇
-
-## w020es · 31s · 2026-12-14 01:00 UTC (14/12 08:00 +07)
-
-**Title:** España tiene frontera con África 🇪🇸🇲🇦 #mapas
-
-**Description:**
-
-```
-Ceuta y Melilla son ciudades españolas en la costa africana, parte de España y de la UE: las únicas fronteras terrestres de la Unión en el continente africano. Europa y África están a unos 14 km en el estrecho de Gibraltar, y Gibraltar es británico.
-
-Fuentes: CIA World Factbook; Encyclopaedia Britannica.
-
-Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
-#mapas #geografia #shorts
-```
-
-**Tags:** españa, marruecos, ceuta, melilla, gibraltar, fronteras, mapas
-
-**Pinned comment:** ¿Has cruzado el estrecho de Gibraltar? ⛴️
-
-## w021es · 32s · 2026-12-15 01:00 UTC (15/12 08:00 +07)
-
-**Title:** Japón es más grande que Alemania 🇯🇵 #mapas
-
-**Description:**
-
-```
-Japón (unos 378 000 km²) es más grande que Alemania (357 600 km²), Italia o el Reino Unido. Puesto sobre Europa a tamaño real se extiende unos 3000 km. Cerca de tres cuartas partes son montañas, por eso la gente vive en las costas.
-
-Fuentes: CIA World Factbook; Oficina de Estadística de Japón.
-
-Datos de mapa: Natural Earth (dominio público). Narración: voz de IA (Kokoro). Música: Biblioteca de audio de YouTube.
-#mapas #geografia #shorts
-```
-
-**Tags:** japón, alemania, tamaño real, europa, geografía, mapas
-
-**Pinned comment:** ¿Qué país comparamos después?
+**Pinned comment:** ¿Te bañarías en este lago? 🦈👇

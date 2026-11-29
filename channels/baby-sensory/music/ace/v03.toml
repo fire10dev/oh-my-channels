@@ -1,0 +1,34 @@
+caption = "light gentle reggae children's song, ukulele skank, soft marimba, warm bass, rim clicks, playful, warm clear female vocal, slow articulate singing for babies, soft mix, smooth high end, no harsh cymbals, no heavy sub-bass"
+lyrics = """[Intro]
+
+[Verse 1]
+Where is Banana? Where can he be?
+Hiding, hiding, behind the tree!
+One, two, three... Peek-a-boo!
+Hello, Banana! I see you!
+
+[Verse 2]
+Where is Banana? Over here?
+Hiding, hiding, peek and peer!
+One, two, three... Peek-a-boo!
+Hello, Banana! I see you!
+
+[Verse 3]
+Where is Dragon Fruit? Where can she be?
+Hiding, hiding, behind the tree!
+One, two, three... Peek-a-boo!
+Hello, friends! I see you!
+
+[Instrumental]
+
+[Outro]
+"""
+duration = 160
+bpm = 96
+keyscale = "G major"
+timesignature = "4"
+vocal_language = "en"
+batch_size = 1
+audio_format = "wav"
+backend = "mlx"
+save_dir = "/Users/nino/Projects/FIRE10.DEV/REPO/oh-my-channels/channels/baby-sensory/out/music/ace-v03"

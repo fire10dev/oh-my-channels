@@ -14,7 +14,7 @@ export const Thumb: React.FC<{bg: string; big: string; line: string; tag: string
     <div style={{position: 'absolute', left: 56, top: 150}}>
       <div style={{fontFamily: body, fontWeight: 800, fontSize: bigSize, lineHeight: 0.95, whiteSpace: 'pre-line', color: BRAND.goldLight, textShadow: '0 6px 24px rgba(0,0,0,0.9)'}}>{big}</div>
       <div style={{fontFamily: cinzel, fontWeight: 900, fontSize: 64, color: '#fff3d6', marginTop: 10, textShadow: '0 4px 16px rgba(0,0,0,0.9)'}}>{line}</div>
-      <div style={{display: 'inline-block', marginTop: 28, padding: '10px 22px', background: BRAND.vermilion, color: '#fff', fontFamily: body, fontWeight: 800, fontSize: 38, borderRadius: 6}}>{tag}</div>
+      {tag ? <div style={{display: 'inline-block', marginTop: 28, padding: '10px 22px', background: BRAND.vermilion, color: '#fff', fontFamily: body, fontWeight: 800, fontSize: 38, borderRadius: 6}}>{tag}</div> : null}
     </div>
   </AbsoluteFill>
 );

@@ -24,3 +24,6 @@ Chốt 2026-11-20 23:50 +07 theo bản Codex user khen "hay hơn" (mẫu gốc: 
 ## Vẫn giữ (kiểm chứng)
 - Chỉ viết như sự thật những gì có nguồn; chi tiết kênh tự thêm phải gọi là "nhà mình sáng tạo thêm".
 - Không nêu tên dân tộc cụ thể khi nói chuyện vu oan.
+
+## Mô tả video YouTube (user 2026-11-28)
+- **Không hứa lịch đăng** ("Short mỗi ngày", "Long mỗi tuần", "Tập mới tối thứ…"): sai thực tế, user cấm. CTA chỉ còn: "Đăng ký @MaNoKeChuyen để nghe con ma tiếp theo kể."

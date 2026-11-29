@@ -8,7 +8,7 @@ Chung cho mọi video:
 
 Cuối mỗi mô tả:
 > Truyện hư cấu lấy cảm hứng từ truyện dân gian về "ma xó giữ của". Nhân vật, căn nhà phố cổ và sự việc đều là hư cấu. Giọng đọc và hình ảnh tạo bằng AI.
-> 📅 Tập mới tối thứ Hai & thứ Năm · Short mỗi ngày. Đăng ký @MaNoKeChuyen để nghe con ma tiếp theo kể.
+> Đăng ký @MaNoKeChuyen để nghe con ma tiếp theo kể.
 
 | Giờ công chiếu (+07) | Mã | Tiêu đề | Mô tả (dòng đầu) |
 |---|---|---|---|

@@ -66,18 +66,18 @@
   "w005": {
     "videoId": "AYBRhxbiwf0",
     "url": "https://youtube.com/shorts/AYBRhxbiwf0",
-    "publishAt": "2026-11-29T00:00:00Z",
+    "publishAt": null,
     "at": "2026-11-24T10:45:28.335Z",
     "status": {
-      "uploadStatus": "uploaded",
+      "uploadStatus": "processed",
       "privacyStatus": "private",
-      "publishAt": "2026-11-27T14:00:00Z",
       "license": "youtube",
-      "embeddable": true,
-      "publicStatsViewable": true,
+      "embeddable": false,
+      "publicStatsViewable": false,
       "selfDeclaredMadeForKids": false,
       "containsSyntheticMedia": false
-    }
+    },
+    "privatizedAt": "2026-11-28T16:13:07.551Z"
   },
   "w006": {
     "videoId": "BPIXxVGRIdM",
@@ -152,6 +152,182 @@
       "uploadStatus": "uploaded",
       "privacyStatus": "private",
       "publishAt": "2026-11-29T20:00:00Z",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "w011": {
+    "videoId": "ShE4f5nh05A",
+    "url": "https://youtube.com/shorts/ShE4f5nh05A",
+    "publishAt": "2026-12-05T00:00:00.000Z",
+    "at": "2026-11-26T14:35:19.476Z",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-05T00:00:00Z",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "w012": {
+    "videoId": "r74V4JqYQFo",
+    "url": "https://youtube.com/shorts/r74V4JqYQFo",
+    "publishAt": "2026-12-06T00:00:00.000Z",
+    "at": "2026-11-26T14:35:23.064Z",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-06T00:00:00Z",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "w013": {
+    "videoId": "mI4mjOs0jxI",
+    "url": "https://youtube.com/shorts/mI4mjOs0jxI",
+    "publishAt": "2026-12-07T00:00:00.000Z",
+    "at": "2026-11-26T14:35:26.805Z",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-07T00:00:00Z",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "w014": {
+    "videoId": "_2AEAbKocuQ",
+    "url": "https://youtube.com/shorts/_2AEAbKocuQ",
+    "publishAt": "2026-12-08T00:00:00.000Z",
+    "at": "2026-11-26T14:35:30.125Z",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-08T00:00:00Z",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "w015": {
+    "videoId": "Y0TeLD_eBV0",
+    "url": "https://youtube.com/shorts/Y0TeLD_eBV0",
+    "publishAt": "2026-12-09T00:00:00.000Z",
+    "at": "2026-11-26T14:35:34.399Z",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-09T00:00:00Z",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "w016": {
+    "videoId": "bLXjYymUrYE",
+    "url": "https://youtube.com/shorts/bLXjYymUrYE",
+    "publishAt": "2026-12-10T00:00:00.000Z",
+    "at": "2026-11-26T14:35:37.688Z",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-10T00:00:00Z",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "w017": {
+    "videoId": "mFL4Nd4KPyY",
+    "url": "https://youtube.com/shorts/mFL4Nd4KPyY",
+    "publishAt": "2026-12-11T00:00:00.000Z",
+    "at": "2026-11-26T14:35:41.691Z",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-11T00:00:00Z",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "w018": {
+    "videoId": "odEIsJyP8Eg",
+    "url": "https://youtube.com/shorts/odEIsJyP8Eg",
+    "publishAt": "2026-12-12T00:00:00.000Z",
+    "at": "2026-11-26T14:35:45.108Z",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-12T00:00:00Z",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "w019": {
+    "videoId": "Zwa6nBUkdVo",
+    "url": "https://youtube.com/shorts/Zwa6nBUkdVo",
+    "publishAt": "2026-12-13T00:00:00.000Z",
+    "at": "2026-11-26T14:35:48.710Z",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-13T00:00:00Z",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "w020": {
+    "videoId": "Dt7xxHtTYxM",
+    "url": "https://youtube.com/shorts/Dt7xxHtTYxM",
+    "publishAt": "2026-12-14T00:00:00.000Z",
+    "at": "2026-11-26T14:35:52.214Z",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-14T00:00:00Z",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": false
+    }
+  },
+  "w005h": {
+    "videoId": "fTEQk1PEobo",
+    "url": "https://youtube.com/shorts/fTEQk1PEobo",
+    "publishAt": "2026-11-29T00:00:00.000Z",
+    "at": "2026-11-28T16:13:11.577Z",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "private",
+      "publishAt": "2026-11-29T00:00:00Z",
       "license": "youtube",
       "embeddable": true,
       "publicStatsViewable": true,

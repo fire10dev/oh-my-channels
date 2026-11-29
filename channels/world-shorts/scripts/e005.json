@@ -1,0 +1,132 @@
+{
+ "id": "e005",
+ "lang": "es",
+ "voice": "ef_dora",
+ "speed": 1.05,
+ "brand": "PARADOJAS DEL MAPA",
+ "theme": "atlas",
+ "accent": "#c2410c",
+ "cover_frame": 45,
+ "source": "Encyclopaedia Britannica · ANA (Brasil)",
+ "music": "shared/library/music/yt-audio-library/Crystaline - Quincas Moreira.mp3",
+ "rivers": true,
+ "beats": [
+  {
+   "say": "El río más caudaloso del mundo no tiene ni un solo puente.",
+   "title": "Cero puentes",
+   "cam": {
+    "lon": -62,
+    "lat": -4,
+    "span": 34
+   },
+   "river": {
+    "name": "Amazonas",
+    "color": "#0369a1"
+   }
+  },
+  {
+   "say": "El Amazonas cruza Perú, Colombia y Brasil hasta el Atlántico.",
+   "cam": {
+    "lon": -62,
+    "lat": -4,
+    "span": 34
+   },
+   "hl": [
+    {
+     "a3": "PER",
+     "color": "#f59e0b"
+    },
+    {
+     "a3": "COL",
+     "color": "#ca8a04"
+    },
+    {
+     "a3": "BRA",
+     "color": "#16a34a"
+    }
+   ],
+   "river": {
+    "name": "Amazonas",
+    "color": "#0369a1"
+   }
+  },
+  {
+   "say": "Lleva más agua que los siete ríos que le siguen, juntos.",
+   "cam": {
+    "lon": -55,
+    "lat": -2,
+    "span": 28
+   },
+   "river": {
+    "name": "Amazonas",
+    "color": "#0369a1"
+   },
+   "big": {
+    "value": "20 %",
+    "label": "del agua de ríos que llega al mar"
+   },
+   "hl": [
+    {
+     "a3": "BRA",
+     "color": "#16a34a"
+    }
+   ]
+  },
+  {
+   "say": "No hay puentes porque casi no hay carreteras que unir, y las crecidas mueven las orillas cada año.",
+   "cam": {
+    "lon": -60,
+    "lat": -3.3,
+    "span": 12
+   },
+   "river": {
+    "name": "Amazonas",
+    "color": "#0369a1"
+   },
+   "hl": [
+    {
+     "a3": "BRA",
+     "color": "#16a34a"
+    }
+   ]
+  },
+  {
+   "say": "El famoso puente de Manaos cruza el río Negro, no el Amazonas.",
+   "cam": {
+    "lon": -60.1,
+    "lat": -3.1,
+    "span": 3
+   },
+   "river": {
+    "name": "Negro",
+    "color": "#334155"
+   },
+   "pins": [
+    {
+     "lon": -60.02,
+     "lat": -3.12,
+     "text": "Manaos"
+    }
+   ]
+  },
+  {
+   "say": "Aquí, para cruzar el río, se toma un barco. Síguenos para más.",
+   "title": "Solo en barco",
+   "cam": {
+    "lon": -62,
+    "lat": -4,
+    "span": 34
+   },
+   "river": {
+    "name": "Amazonas",
+    "color": "#0369a1"
+   },
+   "hl": [
+    {
+     "a3": "BRA",
+     "color": "#16a34a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+caption = "gentle Celtic jig children's nursery rhyme in 6/8, tin whistle, fiddle, acoustic guitar, bodhran, soft and bouncy, warm clear female vocal, slow articulate singing for babies, soft mix, smooth high end, no harsh cymbals, no heavy sub-bass"
+lyrics = """[Intro]
+
+[Verse 1]
+Here we go round the mulberry bush,
+The mulberry bush, the mulberry bush.
+Here we go round the mulberry bush
+On a cold and frosty morning.
+
+[Verse 2]
+Here we go round the mulberry bush,
+The mulberry bush, the mulberry bush.
+Here we go round the mulberry bush
+On a cold and frosty morning.
+
+[Verse 3]
+Here we go round the mulberry bush,
+The mulberry bush, the mulberry bush.
+Here we go round the mulberry bush
+On a cold and frosty morning.
+
+[Instrumental]
+
+[Outro]
+"""
+duration = 180
+bpm = 100
+keyscale = "D major"
+timesignature = "6"
+vocal_language = "en"
+batch_size = 1
+audio_format = "wav"
+backend = "mlx"
+save_dir = "/Users/nino/Projects/FIRE10.DEV/REPO/oh-my-channels/channels/baby-sensory/out/music/ace-v07"

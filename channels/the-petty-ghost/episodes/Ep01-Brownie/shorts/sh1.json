@@ -1,0 +1,120 @@
+{
+ "code": "PG-E01-SH1",
+ "beats": [
+  {
+   "id": "h",
+   "shot": {
+    "img": "V1",
+    "move": "push"
+   },
+   "music": "bed",
+   "lead": 0.05,
+   "lines": [
+    [
+     "MN",
+     "Never give a brownie clothes."
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "id": "a",
+   "shot": {
+    "img": "K07",
+    "move": "panL"
+   },
+   "sfx": [
+    "fire"
+   ],
+   "lines": [
+    [
+     "MN",
+     "A Scottish woman sewed her house spirit a snug little mantle and hood."
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "shot": {
+    "img": "K08",
+    "move": "push",
+    "focus": 22
+   },
+   "lines": [
+    [
+     "MN",
+     "She left it in his favorite spot. Then she called out, to tell him it was there."
+    ]
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "c",
+   "shot": {
+    "host": "close"
+   },
+   "music": "cut",
+   "lines": [
+    [
+     "MN",
+     "Too direct."
+    ]
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "d",
+   "shot": {
+    "img": "K09",
+    "move": "push",
+    "focus": 80
+   },
+   "sfx": [
+    "doorcreak",
+    "wind"
+   ],
+   "card": {
+    "kind": "quote",
+    "text": "A new mantle and a new hood;\nPoor Brownie! ye'll ne'er do mair gude!"
+   },
+   "lines": [
+    [
+     "BR",
+     "A new mantle, and a new hood. Poor Brownie! You'll never do more good!"
+    ]
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "e",
+   "shot": {
+    "host": "close"
+   },
+   "music": "bed",
+   "lines": [
+    [
+     "MN",
+     "Leave him cream in a quiet corner, fine. Hand it to him, and he's gone forever."
+    ],
+    [
+     "MN",
+     "She didn't give a gift. She made an announcement."
+    ]
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "f",
+   "shot": {
+    "host": "wide"
+   },
+   "lines": [
+    [
+     "MN",
+     "Full file on the channel. Subscribe, or I start reviewing your house."
+    ]
+   ],
+   "pause": 1.0
+  }
+ ]
+}

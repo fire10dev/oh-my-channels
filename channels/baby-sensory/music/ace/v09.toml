@@ -1,0 +1,34 @@
+caption = "light gentle ska children's nursery rhyme, offbeat guitar skank, soft muted trumpet, walking bass, playful, warm clear female vocal, slow articulate singing for babies, soft mix, smooth high end, no harsh cymbals, no heavy sub-bass"
+lyrics = """[Intro]
+
+[Verse 1]
+Ring-a-ring o' roses,
+A pocket full of posies,
+A-tishoo! A-tishoo!
+We all fall down.
+
+[Verse 2]
+Ring-a-ring o' roses,
+A pocket full of posies,
+A-tishoo! A-tishoo!
+We all fall down.
+
+[Verse 3]
+Ring-a-ring o' roses,
+A pocket full of posies,
+A-tishoo! A-tishoo!
+We all fall down.
+
+[Instrumental]
+
+[Outro]
+"""
+duration = 160
+bpm = 110
+keyscale = "G major"
+timesignature = "4"
+vocal_language = "en"
+batch_size = 1
+audio_format = "wav"
+backend = "mlx"
+save_dir = "/Users/nino/Projects/FIRE10.DEV/REPO/oh-my-channels/channels/baby-sensory/out/music/ace-v09"

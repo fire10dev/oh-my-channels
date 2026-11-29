@@ -5,22 +5,32 @@ Giờ +07. Nguồn: YT Hub (`published_at` = giờ đã đăng hoặc giờ hẹ
 
 | Video | Loại | Trạng thái | Lịch / đăng (+07) | YouTube | Related |
 |---|---|---|---|---|---|
-| L009 — Nanyue: The Lost Kingdom Both China and Vietnam Claim | long | ready | — | — | — |
-| L009-SH1 — A King in the Books, an Emperor in His Tomb #shorts | short | ready | — | — | — |
-| L009-SH2 — The General Who Told the Han Emperor: I Am King Here #shorts | short | ready | — | — | — |
-| L009-SH3 — He Called Himself Emperor "Only for Fun" — Then Kept the Tit | short | ready | — | — | — |
+| L009 — China's Histories Call Him a King. His Tomb Says Emperor | N | long | ready | 2026-12-02 07:00 | https://youtu.be/MenxtFG1YZ4 | — |
+| L009-SH1 — Found in China: A King in the Books, an Emperor in His Tomb  | short | ready | 2026-12-04 07:00 | https://youtu.be/bquy10eGKCM | — |
+| L009-SH2 — The General Who Told the Han Emperor: I Am King Here #shorts | short | ready | 2026-12-06 07:00 | https://youtu.be/bS71q1JMrZQ | — |
+| L009-SH5 — The Queen Who Tried to Hand Her Kingdom to Han China #shorts | short | ready | 2026-12-08 07:00 | https://youtu.be/7BOpCoQaGlo | — |
+| L009-SH3 — He Called Himself Emperor "Only for Fun" — Then Kept the Tit | short | ready | 2026-12-10 07:00 | https://youtu.be/HZM-Qyu8bQc | — |
 | L009-SH4 — A Magic Crossbow Legend — and What Archaeologists Actually F | short | ready | — | — | — |
-| L009-SH5 — The Queen Who Tried to Hand Her Kingdom to Han #shorts | short | ready | — | — | — |
-| L009-SH6 — Vietnam's First History Began With a Qin General #shorts | short | ready | — | — | — |
+| L009-SH6 — Vietnam's Oldest Official History Began With a Qin Officer # | short | ready | — | — | — |
 | L009-SH7 — How a Qin Officer Built His Own Kingdom in the South #shorts | short | ready | — | — | — |
 
 ## Ghi chú
 
-Đề xuất 2026-11-24 (chưa duyệt, chưa upload). L008-SH chiếm khung 07:00 +07 mỗi ngày tới 30/11.
+**Đề xuất mới 29/11** (thay đề xuất 24/11). Áp luật 19:00 giờ New York. Codex + agy đã kiểm. **Chưa duyệt, chưa upload.**
 
-| Video | Đề xuất (+07) | = giờ Mỹ (EST) |
-|---|---|---|
-| L009 (long) | 01/12 09:00 | 30/11 21:00 |
-| L009-SH1 → SH7 | 02/12 → 08/12, 07:00 mỗi ngày | 19:00 hôm trước |
+| Video | Hẹn (+07) | = giờ NY (EST) | Ghi chú |
+|---|---|---|---|
+| L009 (long) | 02/12 07:00 | 01/12 19:00 | Cách L008-SH7 (30/11) 48 giờ |
+| L009-SH1 | 04/12 07:00 | 03/12 19:00 | 2 ngày 1 short; 4 short trục Trung Quốc trước |
+| L009-SH2 | 06/12 07:00 | 05/12 19:00 | |
+| L009-SH5 | 08/12 07:00 | 07/12 19:00 | |
+| L009-SH3 | 10/12 07:00 | 09/12 19:00 | |
+| SH4, SH6, SH7 | giữ lại | — | Xem số liệu của 4 short đầu rồi quyết. SH6 đã sửa câu 1 + title ngày 29/11 |
 
-Sau khi đăng: điền link L009 vào mô tả + pinned của 7 short; gắn Related = L009 trong Studio.
+Mỗi short: mô tả có dòng "Full story (10 min): <link L009>", Related video = L009, pinned comment kèm link.
+
+**Chuẩn bị đăng 29/11 20:55** (owner OK nội dung EN):
+- Dòng 04 thêm câu giải thích vì sao xưng đế là thách thức nhà Hán (claim C35, Hán thư 95). claude-b render v3 (tab terminal "claude-b L009 render v3").
+- Thumbnail chính: `l009-thumb-A.jpg`; Test & Compare A/B/C.
+- Title dự phòng (góc "viên quan Tần tự lập nước", claim C6 C8): "A Qin Officer Built His Own Kingdom in South China | Nanyue". Dùng nếu YouTube cho test title, hoặc đổi sau 7 ngày nếu CTR < 2%.
+- Checklist upload (chỉ làm khi owner OK upload): file v3 → hẹn 02/12 07:00 (+07) → thumb A + Test & Compare B, C → playlist "Vietnam & China" (L009 → L003 → L007) → end screen → L003 → pinned comment.

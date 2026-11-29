@@ -1,0 +1,40 @@
+caption = "warm ukulele folk-pop children's goodbye song, ukulele, soft acoustic guitar, glockenspiel, gentle shaker, ends sleepy and soft, warm clear female vocal, slow articulate singing for babies, soft mix, smooth high end, no harsh cymbals, no heavy sub-bass"
+lyrics = """[Intro]
+
+[Verse 1]
+Wave bye-bye, wave bye-bye,
+Strawberry, Banana, wave bye-bye!
+See you soon, see you soon,
+Under the sun and under the moon!
+
+[Verse 2]
+Wave bye-bye, wave bye-bye,
+Dragon Fruit, Orange, wave bye-bye!
+See you soon, see you soon,
+Under the sun and under the moon!
+
+[Verse 3]
+Wave bye-bye, wave bye-bye,
+Blueberries, Melon, wave bye-bye!
+See you soon, see you soon,
+Under the sun and under the moon!
+
+[Verse 4]
+Wave bye-bye, little Drop,
+Yawn and stretch... and stop.
+Sleepy time, sleepy time,
+Bye-bye, friends, sleep fine.
+
+[Instrumental]
+
+[Outro]
+"""
+duration = 170
+bpm = 98
+keyscale = "C major"
+timesignature = "4"
+vocal_language = "en"
+batch_size = 1
+audio_format = "wav"
+backend = "mlx"
+save_dir = "/Users/nino/Projects/FIRE10.DEV/REPO/oh-my-channels/channels/baby-sensory/out/music/ace-v10"

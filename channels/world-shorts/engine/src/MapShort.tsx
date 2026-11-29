@@ -3,7 +3,9 @@ import {AbsoluteFill, Audio, Easing, interpolate, Sequence, spring, staticFile, 
 import {loadFont} from '@remotion/google-fonts/Montserrat';
 import {Cam, H, lerpCam, linePath, moveRing, Pt, projector, ringPath, W} from './geo';
 
-const {fontFamily} = loadFont('normal', {weights: ['600', '800', '900'], subsets: ['latin', 'latin-ext']});
+import {loadFont as loadOswald} from '@remotion/google-fonts/Oswald';
+const {fontFamily: montserrat} = loadFont('normal', {weights: ['600', '800', '900'], subsets: ['latin', 'latin-ext']});
+const {fontFamily: oswald} = loadOswald('normal', {weights: ['500', '600', '700'], subsets: ['latin', 'latin-ext']});
 
 export type Word = {w: string; t0: number; t1: number};
 export type Beat = {
@@ -21,7 +23,7 @@ export type Beat = {
 };
 export type Video = {
   id: string; fps: number; frames: number; brand: string; source: string; accent: string;
-  beats: Beat[]; vo: string; locale?: string; music?: {file: string; vol: number}; sfx?: {file: string; at: number; vol?: number}[];
+  beats: Beat[]; vo: string; locale?: string; theme?: 'night' | 'atlas'; music?: {file: string; vol: number}; sfx?: {file: string; at: number; vol?: number}[];
 };
 type Geo = {
   countries: Record<string, {name: string; cont?: string; rings: Pt[][]}>;
@@ -29,7 +31,14 @@ type Geo = {
   rivers?: {name: string; pts: Pt[]}[];
 };
 
-const C = {ocean: '#0a1424', ocean2: '#0f1d33', land: '#1d2a3d', border: '#33475f', text: '#f4f6fb', sub: '#9fb0c8', yellow: '#ffd23f'};
+// Two looks: 'night' (Map Paradox EN) and 'atlas' (Paradojas del Mapa ES: light paper map, Oswald, boxed captions).
+const THEMES = {
+  night: {ocean: '#0a1424', ocean2: '#0f1d33', land: '#2b3d56', border: '#557090', grid: '#13233b', text: '#f4f6fb', sub: '#9fb0c8', yellow: '#ffd23f',
+    ink: '#000', panel: 'rgba(5,10,20,.82)', panelText: '#f4f6fb', track: '#16233a', hlStroke: '#fff', font: montserrat},
+  atlas: {ocean: '#a9cbdb', ocean2: '#c7dfe9', land: '#f4ecd8', border: '#8c7b5c', grid: '#98bccd', text: '#1b2230', sub: '#3d4859', yellow: '#d9480f',
+    ink: '#fff', panel: 'rgba(255,252,244,.94)', panelText: '#1b2230', track: '#e4dccb', hlStroke: '#1b2230', font: oswald},
+};
+let C = THEMES.night;
 const ease = Easing.bezier(0.65, 0, 0.35, 1);
 
 const centroid = (rings: Pt[][]): Pt => {
@@ -102,8 +111,15 @@ const BigCard: React.FC<{b: NonNullable<Beat['big']>; local: number; fps: number
   }
   return (
     <div style={{position: 'absolute', top: 330, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${0.6 + 0.4 * s})`, opacity: s}}>
+      {C === THEMES.atlas ? (
+        <div style={{background: C.panel, borderRadius: 8, padding: '18px 40px 22px', borderTop: `14px solid ${b.color || accent}`, boxShadow: '0 12px 40px rgba(0,0,0,.25)', textAlign: 'center', maxWidth: 940}}>
+          <div style={{fontSize: 170, fontWeight: 700, color: b.color || accent, lineHeight: 1}}>{val}</div>
+          <div style={{fontSize: 46, fontWeight: 600, color: C.panelText, marginTop: 6, textTransform: 'uppercase', letterSpacing: 1}}>{b.label}</div>
+        </div>
+      ) : (<>
       <div style={{fontSize: 190, fontWeight: 900, color: b.color || accent, lineHeight: 1, textShadow: '0 8px 40px rgba(0,0,0,.75)', letterSpacing: -4}}>{val}</div>
       <div style={{marginTop: 14, fontSize: 46, fontWeight: 800, color: C.text, background: 'rgba(5,10,20,.72)', padding: '10px 26px', borderRadius: 16, maxWidth: 900, textAlign: 'center'}}>{b.label}</div>
+      </>)}
     </div>
   );
 };
@@ -111,17 +127,17 @@ const BigCard: React.FC<{b: NonNullable<Beat['big']>; local: number; fps: number
 const Bars: React.FC<{b: NonNullable<Beat['bars']>; local: number; accent: string; locale: string}> = ({b, local, accent, locale}) => {
   const max = Math.max(...b.items.map((i) => i.value));
   return (
-    <div style={{position: 'absolute', top: 300, left: 70, right: 70, background: 'rgba(5,10,20,.82)', borderRadius: 28, padding: '34px 36px', border: `2px solid ${C.border}`}}>
+    <div style={{position: 'absolute', top: 300, left: 70, right: 70, background: C.panel, borderRadius: C === THEMES.atlas ? 10 : 28, padding: '34px 36px', border: `2px solid ${C.border}`}}>
       {b.items.map((it, i) => {
         const k = Easing.out(Easing.cubic)(Math.min(1, Math.max(0, (local - 0.15 - i * 0.18) / 0.8)));
         const v = it.value * k;
         return (
           <div key={i} style={{marginBottom: i < b.items.length - 1 ? 22 : 0}}>
-            <div style={{display: 'flex', justifyContent: 'space-between', fontSize: 38, fontWeight: 800, color: C.text}}>
+            <div style={{display: 'flex', justifyContent: 'space-between', fontSize: 38, fontWeight: 800, color: C.panelText}}>
               <span>{it.label}</span>
               <span style={{color: it.color || accent}}>{it.note ?? (v >= 100 ? Math.round(v).toLocaleString(locale) : v.toLocaleString(locale, {minimumFractionDigits: 1, maximumFractionDigits: 1})) + (b.unit || '')}</span>
             </div>
-            <div style={{height: 34, marginTop: 8, background: '#16233a', borderRadius: 10}}>
+            <div style={{height: 34, marginTop: 8, background: C.track, borderRadius: 10}}>
               <div style={{height: '100%', width: `${(v / max) * 100}%`, background: it.color || accent, borderRadius: 10}} />
             </div>
           </div>
@@ -131,7 +147,7 @@ const Bars: React.FC<{b: NonNullable<Beat['bars']>; local: number; accent: strin
   );
 };
 
-const Captions: React.FC<{beat: Beat; t: number; accent: string}> = ({beat, t}) => {
+const Captions: React.FC<{beat: Beat; t: number; accent: string}> = ({beat, t, accent}) => {
   // groups of up to 3 words; show the group containing the current word
   const ws = beat.words;
   if (!ws.length) return null;
@@ -141,6 +157,16 @@ const Captions: React.FC<{beat: Beat; t: number; accent: string}> = ({beat, t}) 
   if (g < 0) g = groups.length - 1;
   const gr = groups[g];
   const pop = Math.min(1, Math.max(0, (t - gr[0].t0) / 0.12));
+  if (C === THEMES.atlas) return (
+    <div style={{position: 'absolute', top: 1390, left: 60, right: 60, display: 'flex', justifyContent: 'center', transform: `translateY(${(1 - pop) * 14}px)`}}>
+      <div style={{background: C.panel, borderRadius: 10, padding: '10px 28px', boxShadow: '0 10px 30px rgba(0,0,0,.28)', textAlign: 'center'}}>
+        {gr.map((w, i) => {
+          const on = t >= w.t0 && t < w.t1 + 0.04;
+          return <span key={i} style={{fontSize: 80, fontWeight: 700, color: on ? accent : C.panelText, margin: '0 10px', display: 'inline-block', lineHeight: 1.2}}>{w.w}</span>;
+        })}
+      </div>
+    </div>
+  );
   return (
     <div style={{position: 'absolute', top: 1330, left: 50, right: 50, textAlign: 'center', transform: `scale(${0.9 + 0.1 * pop})`}}>
       {gr.map((w, i) => {
@@ -157,6 +183,9 @@ const Captions: React.FC<{beat: Beat; t: number; accent: string}> = ({beat, t}) 
 export const MapShort: React.FC<{video: Video; geo: Geo}> = ({video, geo}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
+  C = THEMES[video.theme || 'night'];
+  const atlas = video.theme === 'atlas';
+  const fontFamily = C.font;
   const t = frame / fps;
   const beats = React.useMemo(() => video.beats.map((b) => ({...b, hl: (b.hl || []).flatMap((h) => h.cont
     ? Object.entries(geo.countries).filter(([, c]) => c.cont === h.cont).map(([a3]) => ({a3, color: h.color}))
@@ -199,17 +228,17 @@ export const MapShort: React.FC<{video: Video; geo: Geo}> = ({video, geo}) => {
       <svg width={W} height={H} style={{position: 'absolute'}}>
         {/* graticule */}
         {Array.from({length: 37}, (_, i) => -180 + i * 10).map((lon) => (
-          <path key={'g' + lon} d={linePath([[lon, -80], [lon, 80]], proj)} stroke="#13233b" strokeWidth={1} fill="none" />
+          <path key={'g' + lon} d={linePath([[lon, -80], [lon, 80]], proj)} stroke={C.grid} strokeWidth={1} fill="none" />
         ))}
         {Array.from({length: 17}, (_, i) => -80 + i * 10).map((lat) => (
-          <path key={'h' + lat} d={linePath(Array.from({length: 73}, (_, j) => [-180 + j * 5, lat] as Pt), proj)} stroke="#13233b" strokeWidth={1} fill="none" />
+          <path key={'h' + lat} d={linePath(Array.from({length: 73}, (_, j) => [-180 + j * 5, lat] as Pt), proj)} stroke={C.grid} strokeWidth={1} fill="none" />
         ))}
         {Object.entries(geo.countries).map(([a3, c]) => {
           const h = hlColor[a3];
           return (
             <g key={a3}>
               <path d={c.rings.map((r) => ringPath(r, proj)).join('')} fill={C.land} stroke={C.border} strokeWidth={strokeW} strokeLinejoin="round" />
-              {h ? <path d={c.rings.map((r) => ringPath(r, proj)).join('')} fill={h.color} fillOpacity={0.72 * h.o} stroke="#fff" strokeOpacity={0.6 * h.o} strokeWidth={strokeW * 1.3} /> : null}
+              {h ? <path d={c.rings.map((r) => ringPath(r, proj)).join('')} fill={h.color} fillOpacity={0.72 * h.o} stroke={C.hlStroke} strokeOpacity={0.6 * h.o} strokeWidth={strokeW * 1.3} /> : null}
             </g>
           );
         })}
@@ -252,14 +281,14 @@ export const MapShort: React.FC<{video: Video; geo: Geo}> = ({video, geo}) => {
           const st: Pt = far ? [g.to[0], g.to[1] + cam.span * 0.55] : from; // far away: drop in from above
           const at: Pt = [st[0] + (g.to[0] - st[0]) * k, st[1] + (g.to[1] - st[1]) * k];
           const d = c.rings.map((r) => ringPath(moveRing(r, from, at), proj)).join('');
-          return <path d={d} fill={g.color || accent} fillOpacity={0.85} stroke="#fff" strokeWidth={3} />;
+          return <path d={d} fill={g.color || accent} fillOpacity={0.85} stroke={C.hlStroke} strokeWidth={3} />;
         })() : null}
         {(beat.pins || []).map((p, i) => {
           const [x, y] = proj([p.lon, p.lat]);
           const s = spring({frame: (local - 0.25 - i * 0.2) * fps, fps, config: {damping: 12}});
           return (
             <g key={i} transform={`translate(${x},${y}) scale(${s})`}>
-              <circle r={16} fill={p.color || C.yellow} stroke="#000" strokeWidth={4} />
+              <circle r={16} fill={p.color || C.yellow} stroke={atlas ? '#fff' : '#000'} strokeWidth={4} />
             </g>
           );
         })}
@@ -268,7 +297,7 @@ export const MapShort: React.FC<{video: Video; geo: Geo}> = ({video, geo}) => {
         const [x, y] = proj([p.lon, p.lat]);
         const s = spring({frame: (local - 0.35 - i * 0.2) * fps, fps, config: {damping: 14}});
         return (
-          <div key={i} style={{position: 'absolute', left: Math.min(Math.max(x, p.text.length * 11 + 40), W - p.text.length * 11 - 40), top: y - 92, transform: `translateX(-50%) scale(${s})`, background: 'rgba(5,10,20,.85)', color: C.text,
+          <div key={i} style={{position: 'absolute', left: Math.min(Math.max(x, p.text.length * 11 + 40), W - p.text.length * 11 - 40), top: y - 92, transform: `translateX(-50%) scale(${s})`, background: atlas ? C.panel : 'rgba(5,10,20,.85)', color: atlas ? C.panelText : C.text,
             fontSize: 38, fontWeight: 800, padding: '8px 18px', borderRadius: 12, whiteSpace: 'nowrap', border: `2px solid ${p.color || C.yellow}`}}>{p.text}</div>
         );
       })}
@@ -277,8 +306,8 @@ export const MapShort: React.FC<{video: Video; geo: Geo}> = ({video, geo}) => {
         if (!lab) return null;
         const [x, y] = proj(centroid(geo.countries[a3].rings));
         return (
-          <div key={a3} style={{position: 'absolute', left: x, top: y, transform: 'translate(-50%,-50%)', opacity: h.o, fontSize: 44, fontWeight: 900, color: '#fff',
-            WebkitTextStroke: '2px #000', paintOrder: 'stroke', textShadow: '0 4px 14px rgba(0,0,0,.9)', whiteSpace: 'nowrap'}}>{lab}</div>
+          <div key={a3} style={{position: 'absolute', left: x, top: y, transform: 'translate(-50%,-50%)', opacity: h.o, fontSize: 44, fontWeight: 900, color: atlas ? C.text : '#fff',
+            WebkitTextStroke: atlas ? '6px #fff' : '2px #000', paintOrder: 'stroke', textShadow: '0 4px 14px rgba(0,0,0,.9)', whiteSpace: 'nowrap'}}>{lab}</div>
         );
       })}
       {beat.line?.label ? (() => {
@@ -286,11 +315,16 @@ export const MapShort: React.FC<{video: Video; geo: Geo}> = ({video, geo}) => {
         const [x, y] = proj(m);
         const o = Math.min(1, Math.max(0, (local - 0.9) / 0.4));
         return <div style={{position: 'absolute', left: Math.min(Math.max(x, 200), W - 200), top: y + 26, transform: 'translateX(-50%)', opacity: o, fontSize: 40, fontWeight: 900,
-          color: beat.line!.color || accent, WebkitTextStroke: '2px #000', paintOrder: 'stroke', whiteSpace: 'nowrap'}}>{beat.line!.label}</div>;
+          color: beat.line!.color || accent, WebkitTextStroke: atlas ? '6px #fff' : '2px #000', paintOrder: 'stroke', whiteSpace: 'nowrap'}}>{beat.line!.label}</div>;
       })() : null}
       {beat.big ? <BigCard b={beat.big} local={local} fps={fps} accent={accent} /> : null}
       {beat.bars ? <Bars b={beat.bars} local={local} accent={accent} locale={video.locale || 'en-US'} /> : null}
-      {beat.title ? (
+      {beat.title && atlas ? (
+        <div style={{position: 'absolute', top: 150, left: 60, right: 60, opacity: titleIn, transform: `translateX(${(1 - titleIn) * -60}px)`}}>
+          <span style={{fontSize: 76, fontWeight: 700, color: '#fff', background: C.text, padding: '6px 24px', lineHeight: 1.3, borderLeft: `16px solid ${accent}`,
+            boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone', textTransform: 'uppercase'}}>{beat.title}</span>
+        </div>
+      ) : beat.title ? (
         <div style={{position: 'absolute', top: 150, left: 60, right: 60, textAlign: 'center', opacity: titleIn, transform: `translateY(${(1 - titleIn) * -30}px)`}}>
           <span style={{fontSize: 70, fontWeight: 900, color: '#fff', background: accent, padding: '8px 22px', borderRadius: 14, lineHeight: 1.35,
             boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone'}}>{beat.title}</span>
@@ -298,9 +332,15 @@ export const MapShort: React.FC<{video: Video; geo: Geo}> = ({video, geo}) => {
       ) : null}
       <Captions beat={beat} t={t} accent={accent} />
       {/* top progress + brand, bottom source */}
+      {atlas ? (<>
+        <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, height: 12, background: C.track}}><div style={{height: '100%', width: `${progress * 100}%`, background: accent}} /></div>
+        <div style={{position: 'absolute', top: 56, left: 60, fontSize: 32, fontWeight: 700, color: '#fff', background: accent, padding: '4px 18px', borderRadius: 6, letterSpacing: 3}}>{video.brand}</div>
+        <div style={{position: 'absolute', bottom: 240, left: 60, right: 60, textAlign: 'center'}}><span style={{fontSize: 26, fontWeight: 500, color: C.sub, background: 'rgba(255,252,244,.8)', padding: '4px 14px', borderRadius: 6}}>{video.source}</span></div>
+      </>) : (<>
       <div style={{position: 'absolute', top: 0, left: 0, height: 10, width: `${progress * 100}%`, background: accent}} />
       <div style={{position: 'absolute', top: 60, left: 0, right: 0, textAlign: 'center', fontSize: 30, fontWeight: 800, color: C.sub, letterSpacing: 6}}>{video.brand}</div>
       <div style={{position: 'absolute', bottom: 250, left: 60, right: 60, textAlign: 'center', fontSize: 26, fontWeight: 600, color: C.sub, opacity: 0.85}}>{video.source}</div>
+      </>)}
       <Audio src={staticFile(`${video.id}/${video.vo}`)} />
       {video.music ? <Audio src={staticFile(video.music.file)} volume={(f) => video.music!.vol * interpolate(f, [video.frames - fps, video.frames], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} /> : null}
       {(video.sfx || []).map((s, i) => (

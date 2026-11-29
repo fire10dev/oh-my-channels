@@ -1,0 +1,34 @@
+caption = "light funk children's nursery rhyme, clean funky guitar, soft clavinet, bass guitar, hand claps, gentle groove, warm clear female vocal, slow articulate singing for babies, soft mix, smooth high end, no harsh cymbals, no heavy sub-bass"
+lyrics = """[Intro]
+
+[Verse 1]
+Pat-a-cake, pat-a-cake, baker's man,
+Bake me a cake as fast as you can;
+Pat it and prick it, and mark it with B,
+Put it in the oven for baby and me.
+
+[Verse 2]
+Pat-a-cake, pat-a-cake, baker's man,
+Bake me a cake as fast as you can;
+Pat it and prick it, and mark it with B,
+Put it in the oven for baby and me.
+
+[Verse 3]
+Pat-a-cake, pat-a-cake, baker's man,
+Bake me a cake as fast as you can;
+Pat it and prick it, and mark it with B,
+Put it in the oven for baby and me.
+
+[Instrumental]
+
+[Outro]
+"""
+duration = 160
+bpm = 108
+keyscale = "D major"
+timesignature = "4"
+vocal_language = "en"
+batch_size = 1
+audio_format = "wav"
+backend = "mlx"
+save_dir = "/Users/nino/Projects/FIRE10.DEV/REPO/oh-my-channels/channels/baby-sensory/out/music/ace-v04"

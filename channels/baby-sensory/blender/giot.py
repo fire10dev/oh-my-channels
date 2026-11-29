@@ -4,7 +4,8 @@ import bpy, bmesh, math, sys
 from mathutils import Vector
 
 MODE = sys.argv[sys.argv.index("--") + 1] if "--" in sys.argv else "lineup"
-OUT = "/Users/nino/Projects/FIRE10.DEV/REPO/baby-sensory-style/out/mascot/"
+import os
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "out", "mascot") + "/"
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
@@ -272,9 +273,68 @@ def make_chuoi(x0, expr="open", rot=0.0, scale=1.0):
     root.location = (x0, 0, 0); root.rotation_euler = (0, 0, rot); root.scale = (scale,) * 3
     return root
 
+def make_round(name, color, rough, scale_xyz, cheek, expr, k=1.0, ez=0.1, mz=-0.25, cx=0.56, cz=-0.1, body_mat=None):
+    root = bpy.data.objects.new(name, None); bpy.context.collection.objects.link(root)
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=64, ring_count=32)
+    body = bpy.context.object; body.name = name + "_body"
+    for v in body.data.vertices:
+        v.co = Vector((v.co.x * scale_xyz[0], v.co.y * scale_xyz[1], v.co.z * scale_xyz[2]))
+    smooth(body, 2); body.data.materials.append(body_mat or mat(name + "_body", color, rough=rough, sss=0.25)); body.parent = root
+    surf, _ = make_surf(body)
+    face(root, surf, expr, cheek, ez=ez, ex=0.34 * k, mz=mz, cx=cx, cz=cz, k=k)
+    return root, scale_xyz
+
+def make_cam(expr="open"):
+    root, (sx, sy, sz) = make_round("cam", "#FF8A1F", 0.32, (1.0, 0.98, 0.94), "#FFC2A0", expr)
+    curve("stem", [(0, 0, sz - 0.08), (0.02, 0, sz + 0.08), (0.06, 0, sz + 0.16)], LEAF, 0.045, root)
+    leaf("leaf", Vector((0.06, 0, sz + 0.12)), Vector((1, 0, 0.35)), LEAF, 0.32, 0.14, root)
+    return root
+
+def make_vietquat(expr="open"):
+    root, (sx, sy, sz) = make_round("vietquat", "#4B5BDB", 0.3, (1.0, 0.98, 0.92), "#C8CCFF", expr)
+    crown = mat("vq_crown", "#2E3A9E", rough=0.4, coat=0.5, sss=0)
+    top = Vector((0, 0, sz * 0.97))
+    for i in range(5):
+        phi = 2 * math.pi * i / 5
+        d = Vector((math.cos(phi), math.sin(phi), 1.6))
+        leaf("crown", top + Vector((math.cos(phi), math.sin(phi), 0)) * 0.1, d, crown, 0.16, 0.08, root)
+    return root
+
+def make_duahau(expr="open"):
+    m = bpy.data.materials.new("dh_body"); m.use_nodes = True; nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = 0.2; b.inputs["Coat Weight"].default_value = 1.0
+    tc = nt.nodes.new("ShaderNodeTexCoord"); wv = nt.nodes.new("ShaderNodeTexWave")
+    wv.wave_type = "BANDS"; wv.bands_direction = "X"; wv.inputs["Scale"].default_value = 1.6
+    wv.inputs["Distortion"].default_value = 3.0; wv.inputs["Detail"].default_value = 1.5
+    cr = nt.nodes.new("ShaderNodeValToRGB")
+    cr.color_ramp.elements[0].position = 0.45; cr.color_ramp.elements[0].color = hexc("#1F7A35")
+    cr.color_ramp.elements[1].position = 0.6; cr.color_ramp.elements[1].color = hexc("#8CD65E")
+    nt.links.new(tc.outputs["Object"], wv.inputs["Vector"]); nt.links.new(wv.outputs["Fac"], cr.inputs["Fac"])
+    nt.links.new(cr.outputs["Color"], b.inputs["Base Color"])
+    root, (sx, sy, sz) = make_round("duahau", "#3FA34D", 0.2, (1.18, 1.05, 1.0), "#FF8FA3", expr, body_mat=m)
+    curve("stem", [(0, 0, sz - 0.05), (0.04, 0, sz + 0.12), (0.14, 0, sz + 0.2)], LEAF, 0.04, root)
+    return root
+
+SPRITE = {
+    "giot-pink": lambda e: make_giot(0, "#FF4F9A", "#FFD1E4", e),
+    "giot-yellow": lambda e: make_giot(0, "#FFC52E", "#FF8A5C", e),
+    "giot-blue": lambda e: make_giot(0, "#36A8FF", "#9ED6FF", e),
+    "giot-purple": lambda e: make_giot(0, "#A35CFF", "#E2C8FF", e),
+    "thanhlong": lambda e: make_thanhlong(0, e, scale=0.9),
+    "dau": lambda e: make_dau(0, e),
+    "chuoi": lambda e: make_chuoi(-0.45, e, scale=0.85),
+    "cam": make_cam, "vietquat": make_vietquat, "duahau": make_duahau,
+}
+
 # ---------- cảnh ----------
 shared()
-if MODE == "hero":
+if MODE.startswith("sprite:"):
+    _, who, ex_ = MODE.split(":")
+    SPRITE[who](ex_)
+    sc.render.resolution_x, sc.render.resolution_y = 1080, 1080
+    cam_loc, cam_lens, cam_z = (0, -9.0, 0.9), 95, 0.3
+elif MODE == "hero":
     make_giot(0, "#FF4F9A", "#FFD1E4", "open")
     sc.render.resolution_x, sc.render.resolution_y = 1080, 1080
     cam_loc, cam_lens, cam_z = (0, -7.2, 0.9), 62, 0.3
@@ -365,7 +425,7 @@ def area(name, loc, power, size, color="#FFFFFF"):
     l = bpy.data.lights.new(name, "AREA"); l.energy = power; l.size = size; l.color = hexc(color)[:3]
     o = bpy.data.objects.new(name, l); sc.collection.objects.link(o); o.location = loc
     d = Vector((0, 0, 0.3)) - o.location; o.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
-k = 1 if MODE in ("hero", "thanhlong", "dau", "chuoi") else 2.2
+k = 1 if MODE.startswith("sprite:") or MODE in ("hero", "thanhlong", "dau", "chuoi") else 2.2
 area("key", (-4 * k, -6 * k, 5 * k), 1400 * k * k, 5 * k)
 area("fill", (5 * k, -5 * k, 0.5), 450 * k * k, 6 * k, "#DDE8FF")
 area("rim", (0, 5 * k, 2.5 * k), 450 * k * k, 5 * k, "#FFE8D0")
@@ -384,7 +444,7 @@ except Exception as ex:
 sc.cycles.samples = 64; sc.cycles.use_denoising = True
 sc.view_settings.view_transform = "Standard"
 sc.view_settings.look = "None"
-sc.render.film_transparent = False
-sc.render.filepath = OUT + {"hero": "giot-hero.png", "lineup": "giot-lineup.png", "thanhlong": "thanhlong-hero.png", "cast": "cast-giot-thanhlong.png", "dau": "dau-hero.png", "chuoi": "chuoi-hero.png", "fruits": "cast-trai-cay.png", "brand-logo": "../brand/beebubeebo-logo.png", "brand-banner": "../brand/beebubeebo-banner.png"}[MODE]
+sc.render.film_transparent = MODE.startswith("sprite:")
+sc.render.filepath = OUT + ("sprites/%s-%s.png" % tuple(MODE.split(":")[1:]) if MODE.startswith("sprite:") else {"hero": "giot-hero.png", "lineup": "giot-lineup.png", "thanhlong": "thanhlong-hero.png", "cast": "cast-giot-thanhlong.png", "dau": "dau-hero.png", "chuoi": "chuoi-hero.png", "fruits": "cast-trai-cay.png", "brand-logo": "../brand/beebubeebo-logo.png", "brand-banner": "../brand/beebubeebo-banner.png"}[MODE])
 bpy.ops.render.render(write_still=True)
 print("WROTE", sc.render.filepath)

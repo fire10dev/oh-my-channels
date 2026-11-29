@@ -65,7 +65,7 @@ for i, b in enumerate(beats):
     if b.get("big") or b.get("pins"):
         sfx.append({"file": "sfx/pop.wav", "at": b["start"] + 0.3, "vol": 0.3})
 
-video = {"id": vid, "fps": FPS, "frames": int(round(t * FPS)), "brand": spec["brand"], "source": spec["source"], "accent": spec.get("accent", "#ff4d4d"),
+video = {"id": vid, "fps": FPS, "frames": int(round(t * FPS)), "brand": spec["brand"], "source": spec["source"], "accent": spec.get("accent", "#ff4d4d"), "theme": spec.get("theme", "night"),
          "beats": beats, "vo": "vo.wav", "locale": {"en": "en-US", "es": "es-ES", "fr": "fr-FR", "pt": "pt-BR"}[spec.get("lang", "en")], "music": music, "sfx": sfx}
 (pub / "video.json").write_text(json.dumps(video, ensure_ascii=False, indent=1))
 

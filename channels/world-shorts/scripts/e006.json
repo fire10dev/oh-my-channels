@@ -1,0 +1,172 @@
+{
+ "id": "e006",
+ "lang": "es",
+ "voice": "ef_dora",
+ "speed": 1.05,
+ "brand": "PARADOJAS DEL MAPA",
+ "theme": "atlas",
+ "accent": "#c2410c",
+ "cover_frame": 45,
+ "source": "Ancho del estuario: Encyclopaedia Britannica · CARP (Comisión del Río de la Plata)",
+ "music": "shared/library/music/yt-audio-library/El Pesaj y el Moro - Cumbia Deli.mp3",
+ "rivers": true,
+ "beats": [
+  {
+   "say": "Este río mide doscientos veinte kilómetros de ancho.",
+   "title": "¿Río o mar?",
+   "cam": {
+    "lon": -57,
+    "lat": -35,
+    "span": 9
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#d97706"
+    },
+    {
+     "a3": "URY",
+     "color": "#16a34a"
+    }
+   ]
+  },
+  {
+   "say": "Es el Río de la Plata, entre Argentina y Uruguay.",
+   "cam": {
+    "lon": -57,
+    "lat": -35,
+    "span": 8
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#d97706",
+     "label": "Argentina"
+    },
+    {
+     "a3": "URY",
+     "color": "#16a34a",
+     "label": "Uruguay"
+    }
+   ]
+  },
+  {
+   "say": "En su boca, de Punta del Este al cabo San Antonio, hay unos doscientos veinte kilómetros.",
+   "cam": {
+    "lon": -56,
+    "lat": -35.6,
+    "span": 6
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#d97706"
+    },
+    {
+     "a3": "URY",
+     "color": "#16a34a"
+    }
+   ],
+   "line": {
+    "pts": [
+     [
+      -54.95,
+      -34.96
+     ],
+     [
+      -56.68,
+      -36.32
+     ]
+    ],
+    "color": "#c2410c"
+   },
+   "big": {
+    "value": "220 km",
+    "label": "de orilla a orilla"
+   }
+  },
+  {
+   "say": "Desde Buenos Aires no se ve Uruguay. El agua parece mar, pero en su parte interior es dulce.",
+   "cam": {
+    "lon": -57.6,
+    "lat": -34.7,
+    "span": 4
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#d97706"
+    },
+    {
+     "a3": "URY",
+     "color": "#16a34a"
+    }
+   ],
+   "pins": [
+    {
+     "lon": -58.38,
+     "lat": -34.6,
+     "text": "Buenos Aires"
+    },
+    {
+     "lon": -56.16,
+     "lat": -34.9,
+     "text": "Montevideo"
+    }
+   ]
+  },
+  {
+   "say": "Lo forman el Paraná y el Uruguay, que traen agua de cinco países.",
+   "cam": {
+    "lon": -57,
+    "lat": -24,
+    "span": 34
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#d97706"
+    },
+    {
+     "a3": "BRA",
+     "color": "#d97706"
+    },
+    {
+     "a3": "PRY",
+     "color": "#d97706"
+    },
+    {
+     "a3": "BOL",
+     "color": "#d97706"
+    },
+    {
+     "a3": "URY",
+     "color": "#d97706"
+    }
+   ],
+   "river": {
+    "name": "Paraná",
+    "color": "#0c4a6e"
+   }
+  },
+  {
+   "say": "Para muchos geógrafos no es un río, sino un estuario. Síguenos para más.",
+   "title": "Un río con mareas",
+   "cam": {
+    "lon": -57,
+    "lat": -35,
+    "span": 9
+   },
+   "hl": [
+    {
+     "a3": "ARG",
+     "color": "#d97706"
+    },
+    {
+     "a3": "URY",
+     "color": "#16a34a"
+    }
+   ]
+  }
+ ]
+}
