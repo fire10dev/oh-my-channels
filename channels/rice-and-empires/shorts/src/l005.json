@@ -1,0 +1,974 @@
+{
+ "chapters": [
+  "Back Again",
+  "The Usurper",
+  "The Pretext",
+  "Jiaozhi Province",
+  "Lam Sơn",
+  "The Turn",
+  "Letting Them Go",
+  "What It Left"
+ ],
+ "rows": [
+  {
+   "id": "01",
+   "ch": 0,
+   "sub": "In 1407, the Ming set up a Chinese province here, reviving an old name from the Han era: Jiaozhi.",
+   "say": "In fourteen oh seven, the Ming set up a Chinese province here, reviving an old name from the Han era: Jyow-jir.",
+   "shots": [
+    {
+     "k": "tall",
+     "src": "s006/img-00.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-01.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "02",
+   "ch": 0,
+   "sub": "Chinese rule here had ended back in the 900s. This time, Ming rule would last until 1427.",
+   "say": "Chinese rule here had ended back in the nine hundreds. This time, Ming rule would last until fourteen twenty-seven.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "ming_1407"
+    },
+    {
+     "k": "tl",
+     "year": "1407"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "03",
+   "ch": 0,
+   "sub": "How did it happen? What did the Ming try to change? And how did a landowner from the hills end it? Ming records, Vietnamese chronicles and modern historians tell it differently.",
+   "say": "How did it happen? What did the Ming try to change? And how did a landowner from the hills end it? Ming records, Vietnamese chronicles and modern historians tell it differently.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-02.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": "0"
+  },
+  {
+   "id": "04",
+   "ch": 1,
+   "sub": "The late thirteen hundreds were hard years for Đại Việt. Armies from Champa, to the south, sacked the capital more than once, and in 1377 a Trần king died in battle.",
+   "say": "The late thirteen hundreds were hard years for Dye Vee-et. Armies from Chahm-pah, to the south, sacked the capital more than once, and in thirteen seventy-seven a Chun king died in battle.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-03.jpg"
+    },
+    {
+     "k": "tl",
+     "year": "1377"
+    }
+   ],
+   "src": null,
+   "cardBefore": "1",
+   "cardAfter": null
+  },
+  {
+   "id": "05",
+   "ch": 1,
+   "sub": "In the crisis, a court official named Hồ Quý Ly rose to the top. In 1400, he pushed the Trần aside, took the throne, and renamed the country Đại Ngu.",
+   "say": "In the crisis, a court official named Hoh Kwee Lee rose to the top. In fourteen hundred, he pushed the Chun aside, took the throne, and renamed the country Dye Ngoo.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-04.jpg"
+    },
+    {
+     "k": "tl",
+     "year": "1400"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "06",
+   "ch": 1,
+   "sub": "Vietnamese chronicles say that after a failed plot against him, about three hundred and seventy opponents were put to death.",
+   "say": "Vietnamese chronicles say that after a failed plot against him, about three hundred and seventy opponents were put to death.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-05.jpg"
+    }
+   ],
+   "src": "Đại Việt sử ký toàn thư",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "07",
+   "ch": 1,
+   "sub": "He was also a reformer. His government issued paper money and limited how much land a family could hold, reforms aimed at powerful landholders.",
+   "say": "He was also a reformer. His government issued paper money and limited how much land a family could hold, reforms aimed at powerful landholders.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-06.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-07.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "08",
+   "ch": 1,
+   "sub": "In Thanh Hóa, his government built a citadel of huge cut limestone blocks. It is now a UNESCO World Heritage Site.",
+   "say": "In Tahn Hwah, his government built a citadel of huge cut limestone blocks. It is now a UNESCO World Heritage Site.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-08.jpg"
+    },
+    {
+     "k": "tl",
+     "year": "1397"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "09",
+   "ch": 1,
+   "sub": "Historians still argue about him. Some see a bold reformer. Others see a usurper who made enemies at home just when he needed friends.",
+   "say": "Historians still argue about him. Some see a bold reformer. Others see a usurper who made enemies at home just when he needed friends.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-09.jpg"
+    }
+   ],
+   "src": "Whitmore 1985",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "10",
+   "ch": 2,
+   "sub": "In 1404, a man named Trần Thiêm Bình reached the Ming court, claiming to be a Trần prince. He asked the Yongle Emperor to restore his family.",
+   "say": "In fourteen oh four, a man named Chun Tee-em Bing reached the Ming court, claiming to be a Chun prince. He asked the Yong-luh Emperor to restore his family.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-10.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-07.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "2",
+   "cardAfter": null
+  },
+  {
+   "id": "11",
+   "ch": 2,
+   "sub": "The Hồ doubted his claim, but agreed to take him back. In 1406, a Ming escort brought him back. Soon after it crossed the border, the party was ambushed, and the claimant was killed.",
+   "say": "The Hoh doubted his claim, but agreed to take him back. In fourteen oh six, a Ming escort brought him back. Soon after it crossed the border, the party was ambushed, and the claimant was killed.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-11.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-12.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "12",
+   "ch": 2,
+   "sub": "Ming records report the emperor's answer: \"If we do not destroy them, what are armies for?\"",
+   "say": "Ming records report the emperor's answer: \"If we do not destroy them, what are armies for?\"",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-13.jpg"
+    }
+   ],
+   "src": "Ming records",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "13",
+   "ch": 2,
+   "sub": "His war announcement accused the Hồ of killing rulers, stealing the throne and taxing the people harshly. The army, it said, would console the people and punish the offenders.",
+   "say": "His war announcement accused the Hoh of killing rulers, stealing the throne and taxing the people harshly. The army, it said, would console the people and punish the offenders.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-14.jpg"
+    }
+   ],
+   "src": "Ming Shilu, 1406",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "14",
+   "ch": 2,
+   "sub": "In late 1406, Ming armies crossed from Guangxi and Yunnan, under Zhang Fu and Mu Sheng. Modern estimates vary; some put the Ming force at roughly two hundred thousand.",
+   "say": "In late fourteen oh six, Ming armies crossed from Gwahng-shee and Yoon-nahn, under Jahng Foo and Moo Shung. Modern estimates vary; some put the Ming force at roughly two hundred thousand.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "ming_invasion"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-15.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "15",
+   "ch": 2,
+   "sub": "Gunpowder weapons mattered in this war. Historian Sun Laichen has studied how firearm technology moved between the two sides.",
+   "say": "Gunpowder weapons mattered in this war. Historian Soon Lye-chen has studied how firearm technology moved between the two sides.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-16.jpg"
+    }
+   ],
+   "src": "Sun Laichen 2003",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "16",
+   "ch": 2,
+   "sub": "The great Hồ fortress at Đa Bang fell in January 1407, and both capitals followed. Hồ Quý Ly fled south. In June, he and his son were captured and sent to the Ming capital.",
+   "say": "The great Hoh fortress at Dah Bahng fell in January fourteen oh seven, and both capitals followed. Hoh Kwee Lee fled south. In June, he and his son were captured and sent to the Ming capital.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-17.jpg"
+    },
+    {
+     "k": "tl",
+     "year": "1407"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-03.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "17",
+   "ch": 2,
+   "sub": "A Ming victory report claimed seven million, a figure whose meaning is unclear. It is not a reliable casualty count.",
+   "say": "A Ming victory report claimed seven million, a figure whose meaning is unclear. It is not a reliable casualty count.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-18.jpg"
+    }
+   ],
+   "src": "Ming victory reports",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "18",
+   "ch": 2,
+   "sub": "One of Hồ Quý Ly's sons, Hồ Nguyên Trừng, ended up making firearms for the Ming.",
+   "say": "One of Hoh Kwee Lee's sons, Hoh Nwen Chung, ended up making firearms for the Ming.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-19.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "19",
+   "ch": 3,
+   "sub": "In 1407, the country became the Ming province of Jiaozhi. Thăng Long was renamed Đông Quan, and, by one account, the land was divided into fifteen prefectures and two hundred and ten counties.",
+   "say": "In fourteen oh seven, the country became the Ming province of Jyow-jir. Tahng Long was renamed Dong Kwahn, and, by one account, the land was divided into fifteen prefectures and two hundred and ten counties.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "ming_1407"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-20.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "3",
+   "cardAfter": null
+  },
+  {
+   "id": "20",
+   "ch": 3,
+   "sub": "The commander Zhang Fu wrote to the court: \"We have recovered our ancient territory.\" He reported that about eleven hundred local notables had asked to join the empire.",
+   "say": "The commander Jahng Foo wrote to the court: \"We have recovered our ancient territory.\" He reported that about eleven hundred local notables had asked to join the empire.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-21.jpg"
+    }
+   ],
+   "src": "Zhang Fu's memorial",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "21",
+   "ch": 3,
+   "sub": "Some local families did serve the Ming. Historian Keith Taylor argues that some delta elites cooperated with the Ming, while resistance was stronger in the uplands.",
+   "say": "Some local families did serve the Ming. Historian Keith Taylor argues that some delta elites cooperated with the Ming, while resistance was stronger in the uplands.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-22.jpg"
+    }
+   ],
+   "src": "Taylor 2013",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "22",
+   "ch": 3,
+   "sub": "Modern historians report that the Ming opened Confucian schools. Ming orders also called for changes in customs, from hairstyles to dress, to conform with the north.",
+   "say": "Modern historians report that the Ming opened Confucian schools. Ming orders also called for changes in customs, from hairstyles to dress, to conform with the north.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-23.jpg"
+    },
+    {
+     "k": "tl",
+     "year": "1416"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-24.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "23",
+   "ch": 3,
+   "sub": "What happened to Vietnamese books is disputed. A Chinese text written about two centuries later quotes orders to burn local books and inscriptions.",
+   "say": "What happened to Vietnamese books is disputed. A Chinese text written about two centuries later quotes orders to burn local books and inscriptions.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-25.jpg"
+    }
+   ],
+   "src": "Yueqiaoshu (later text)",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "24",
+   "ch": 3,
+   "sub": "Yet a Ming court record from 1406 gives a different instruction: keep documents and maps. Historian Liam Kelley argues the Ming wanted to carry knowledge north, along with the people who held it.",
+   "say": "Yet a Ming court record from fourteen oh six gives a different instruction: keep documents and maps. Historian Liam Kelley argues the Ming wanted to carry knowledge north, along with the people who held it.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-26.jpg"
+    }
+   ],
+   "src": "Ming Shilu · Kelley",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "25",
+   "ch": 3,
+   "sub": "Many pre-fifteenth-century Vietnamese texts are now lost. Records also say about seven thousand seven hundred artisans and traders were sent to China.",
+   "say": "Many pre-fifteenth-century Vietnamese texts are now lost. Records also say about seven thousand seven hundred artisans and traders were sent to China.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-27.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s006/img-05.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "26",
+   "ch": 3,
+   "sub": "Nguyễn An, a eunuch from Đại Việt taken to China, later helped build the Ming palaces in Beijing.",
+   "say": "Nwen Ahn, a eunuch from Dye Vee-et taken to China, later helped build the Ming palaces in Beijing.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-28.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "27",
+   "ch": 3,
+   "sub": "The Ming set up offices to tax salt, gold and trade. Some historians argue that Jiaozhi was still a net financial drain.",
+   "say": "The Ming set up offices to tax salt, gold and trade. Some historians argue that Jyow-jir was still a net financial drain.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-29.jpg"
+    },
+    {
+     "k": "map",
+     "state": "ming_1407"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "28",
+   "ch": 4,
+   "sub": "Resistance began at once. Members of the Trần family led revolts, but by 1414 they had been crushed.",
+   "say": "Resistance began at once. Members of the Chun family led revolts, but by fourteen fourteen they had been crushed.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-30.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "4",
+   "cardAfter": null
+  },
+  {
+   "id": "29",
+   "ch": 4,
+   "sub": "Then, in early 1418, a new leader rose in the hills of Thanh Hóa: Lê Lợi, from a wealthy landowning family at Lam Sơn.",
+   "say": "Then, in early fourteen eighteen, a new leader rose in the hills of Tahn Hwah: Lay Loy, from a wealthy landowning family at Lahm Sun.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "lamson"
+    },
+    {
+     "k": "tl",
+     "year": "1418"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-31.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "30",
+   "ch": 4,
+   "sub": "Lam Sơn tradition says he had sworn an oath with eighteen companions at Lũng Nhai two years before.",
+   "say": "Lahm Sun tradition says he had sworn an oath with eighteen companions at Loong Nyai two years before.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-32.jpg"
+    }
+   ],
+   "src": "Lam Sơn tradition",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "31",
+   "ch": 4,
+   "sub": "The first years went badly. Ming forces hunted the rebels through the hills, and Lê Lợi barely escaped more than once.",
+   "say": "The first years went badly. Ming forces hunted the rebels through the hills, and Lay Loy barely escaped more than once.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-33.jpg"
+    },
+    {
+     "k": "map",
+     "state": "lamson"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "32",
+   "ch": 4,
+   "sub": "In 1421, the kingdom of Lan Xang, in today's Laos, sided with the Ming. By 1423, Lê Lợi had to accept a truce.",
+   "say": "In fourteen twenty-one, the kingdom of Lahn Sahng, in today's Laos, sided with the Ming. By fourteen twenty-three, Lay Loy had to accept a truce.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-34.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "33",
+   "ch": 4,
+   "sub": "Beside him was Nguyễn Trãi, a Confucian scholar who wrote his letters and helped shape his strategy.",
+   "say": "Beside him was Nwen Chai, a Confucian scholar who wrote his letters and helped shape his strategy.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-35.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "34",
+   "ch": 4,
+   "sub": "In the Ming court records, Lê Lợi and his men are simply bandits.",
+   "say": "In the Ming court records, Lay Loy and his men are simply bandits.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-36.jpg"
+    }
+   ],
+   "src": "Ming Shilu",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "35",
+   "ch": 5,
+   "sub": "In 1424, the Yongle Emperor died. Ming policy shifted, and the court was divided over how to handle the war.",
+   "say": "In fourteen twenty-four, the Yong-luh Emperor died. Ming policy shifted, and the court was divided over how to handle the war.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-37.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "5",
+   "cardAfter": null
+  },
+  {
+   "id": "36",
+   "ch": 5,
+   "sub": "That same year, Lê Lợi followed a plan by his general Nguyễn Chích and marched south to Nghệ An. By the end of 1425, the rebels held most of the land from Thanh Hóa southward.",
+   "say": "That same year, Lay Loy followed a plan by his general Nwen Chick and marched south to Ngay Ahn. By the end of fourteen twenty-five, the rebels held most of the land from Tahn Hwah southward.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "lamson"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-38.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "37",
+   "ch": 5,
+   "sub": "In 1426, they pushed north toward the delta. In November, at Tốt Động and Chúc Động, south of Đông Quan, they ambushed a large Ming army under Wang Tong.",
+   "say": "In fourteen twenty-six, they pushed north toward the delta. In November, at Tote Dong and Chook Dong, south of Dong Kwahn, they ambushed a large Ming army under Wahng Tong.",
+   "shots": [
+    {
+     "k": "tl",
+     "year": "1426"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-39.jpg"
+    },
+    {
+     "k": "map",
+     "state": "dongquan_siege"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "38",
+   "ch": 5,
+   "sub": "Vietnamese accounts claim around fifty thousand Ming dead and ten thousand captured. The Ming's own records give roughly twenty to thirty thousand. The numbers are uncertain, but either way it was a heavy defeat for the Ming.",
+   "say": "Vietnamese accounts claim around fifty thousand Ming dead and ten thousand captured. The Ming's own records give roughly twenty to thirty thousand. The numbers are uncertain, but either way it was a heavy defeat for the Ming.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-40.jpg"
+    }
+   ],
+   "src": "Numbers differ by side",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "39",
+   "ch": 5,
+   "sub": "Wang Tong was now besieged in Đông Quan. By 1427, Ming records show him pulling in his troops and thinking about peace.",
+   "say": "Wahng Tong was now besieged in Dong Kwahn. By fourteen twenty-seven, Ming records show him pulling in his troops and thinking about peace.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "dongquan_siege"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-41.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "40",
+   "ch": 5,
+   "sub": "The Ming court sent two relief armies, under Liu Sheng and Mu Sheng. Accounts give different totals, roughly a hundred to a hundred and twenty thousand men.",
+   "say": "The Ming court sent two relief armies, under Lyoh Shung and Moo Shung. Accounts give different totals, roughly a hundred to a hundred and twenty thousand men.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-42.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-06.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "41",
+   "ch": 5,
+   "sub": "In the autumn of 1427, Liu Sheng reached the passes near Chi Lăng. His own officers, the Ming record says, warned that he was haughty.",
+   "say": "In the autumn of fourteen twenty-seven, Lyoh Shung reached the passes near Chee Lahng. His own officers, the Ming record says, warned that he was haughty.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "chilang_1427"
+    },
+    {
+     "k": "tl",
+     "year": "1427"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "42",
+   "ch": 5,
+   "sub": "He crossed a bridge with about a hundred horsemen, and then the bridge was destroyed. His men bogged down in the mud, an ambush closed in, and he was killed.",
+   "say": "He crossed a bridge with about a hundred horsemen, and then the bridge was destroyed. His men bogged down in the mud, an ambush closed in, and he was killed.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l003/flow-han.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-43.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "43",
+   "ch": 5,
+   "sub": "Vietnamese accounts tell a similar story of an ambush near Chi Lăng. Ming records say the rest of the army was routed at the Xương Giang river and its commander captured. Vietnamese accounts add that Mu Sheng's column turned back.",
+   "say": "Vietnamese accounts tell a similar story of an ambush near Chee Lahng. Ming records say the rest of the army was routed at the Suhng Zahng river and its commander captured. Vietnamese accounts add that Moo Shung's column turned back.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-44.jpg"
+    }
+   ],
+   "src": "Ming Shilu · Toàn thư",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "44",
+   "ch": 6,
+   "sub": "Wang Tong was trapped, with no help coming. In December 1427, the two sides swore an oath outside Đông Quan.",
+   "say": "Wahng Tong was trapped, with no help coming. In December fourteen twenty-seven, the two sides swore an oath outside Dong Kwahn.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-45.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "6",
+   "cardAfter": null
+  },
+  {
+   "id": "45",
+   "ch": 6,
+   "sub": "The Ming army would go home. According to Vietnamese accounts, Lê Lợi supplied boats, horses and food for the journey.",
+   "say": "The Ming army would go home. According to Vietnamese accounts, Lay Loy supplied boats, horses and food for the journey.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-46.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-47.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "46",
+   "ch": 6,
+   "sub": "One count, reported as coming from Ming records, puts the soldiers and officials released at more than eighty thousand.",
+   "say": "One count, reported as coming from Ming records, puts the soldiers and officials released at more than eighty thousand.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-48.jpg"
+    }
+   ],
+   "src": "Ming records",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "47",
+   "ch": 6,
+   "sub": "Lê Lợi had also put forward a Trần heir, Trần Cảo, which matched the Ming's stated war aim. Trần Cảo died early in 1428. Some historians suspect Lê Lợi arranged it.",
+   "say": "Lay Loy had also put forward a Chun heir, Chun Cow, which matched the Ming's stated war aim. Chun Cow died early in fourteen twenty-eight. Some historians suspect Lay Loy arranged it.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-49.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "48",
+   "ch": 6,
+   "sub": "In 1428, Lê Lợi took the throne himself, founding the Later Lê dynasty.",
+   "say": "In fourteen twenty-eight, Lay Loy took the throne himself, founding the Later Lay dynasty.",
+   "shots": [
+    {
+     "k": "tl",
+     "year": "1428"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-50.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "49",
+   "ch": 7,
+   "sub": "Nguyễn Trãi wrote a victory proclamation, the Bình Ngô đại cáo. Written in Classical Chinese, it presents North and South as having their own lands, customs and dynasties.",
+   "say": "Nwen Chai wrote a victory proclamation, the Bing Ngo Dye Cow. Written in Classical Chinese, it presents North and South as having their own lands, customs and dynasties.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-51.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "7",
+   "cardAfter": null
+  },
+  {
+   "id": "50",
+   "ch": 7,
+   "sub": "It is often taught in Vietnam as a declaration of independence. Historian Liam Kelley argues that its \"north\" and \"south\" may not mean what modern readers assume.",
+   "say": "It is often taught in Vietnam as a declaration of independence. Historian Liam Kelley argues that its \"north\" and \"south\" may not mean what modern readers assume.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-52.jpg"
+    }
+   ],
+   "src": "Kelley",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "51",
+   "ch": 7,
+   "sub": "Independence did not end the tribute system. The Ming later gave Lê Lợi a title, and envoys carried tribute north again.",
+   "say": "Independence did not end the tribute system. The Ming later gave Lay Loy a title, and envoys carried tribute north again.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-53.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-07.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "52",
+   "ch": 7,
+   "sub": "Historian Ben Kiernan calls the war the greatest policy disaster of the early Ming.",
+   "say": "Historian Ben Kiernan calls the war the greatest policy disaster of the early Ming.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "full"
+    }
+   ],
+   "src": "Kiernan 2019",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "53",
+   "ch": 7,
+   "sub": "And then there is the legend. A golden turtle rose from a lake in the capital and took back a magic sword that Lê Lợi had been lent.",
+   "say": "And then there is the legend. A golden turtle rose from a lake in the capital and took back a magic sword that Lay Loy had been lent.",
+   "shots": [
+    {
+     "k": "tall",
+     "src": "s006/img-04.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l005/img-54.jpg"
+    }
+   ],
+   "src": "Legend",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "54",
+   "ch": 7,
+   "sub": "It is a legend, but it named Hanoi's Hoàn Kiếm Lake: the Lake of the Returned Sword.",
+   "say": "It is a legend, but it named Hanoi's Hwahn Kee-em Lake: the Lake of the Returned Sword.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-55.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "55",
+   "ch": 7,
+   "sub": "Which source convinced you most? Tell us in the comments, and subscribe to Rice and Empires for more.",
+   "say": "Which source convinced you most? Tell us in the comments, and subscribe to Rice and Empires for more.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l005/img-02.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": "end"
+  }
+ ],
+ "music": [
+  {
+   "src": "bgm/l003-bed-a.mp3",
+   "fromCh": 0
+  },
+  {
+   "src": "bgm/l003-bed-b.mp3",
+   "fromCh": 5,
+   "gain": 1.1
+  },
+  {
+   "src": "bgm/l003-bed-a.mp3",
+   "fromCh": 6
+  }
+ ]
+}

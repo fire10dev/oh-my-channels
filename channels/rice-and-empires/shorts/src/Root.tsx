@@ -109,6 +109,7 @@ import l009sh6t from './l009sh6.timeline.json';
 
 import l009sh7 from './l009sh7.json';
 import l009sh7t from './l009sh7.timeline.json';
+// L005: no l005.timeline.json yet (TTS not run) — add import + <Composition id="L005"> back once it exists.
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -445,5 +446,6 @@ export const RemotionRoot: React.FC = () => (
       fps={FPS}
       durationInFrames={totalFrames(l009sh7t)}
     />
+    <Still id="L005Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l005/thumb-bg.jpg', big: '20 YEARS', line: 'WHEN CHINA CAME BACK', tag: 'The Ming occupation, 1407–1427'}} />
   </>
 );
