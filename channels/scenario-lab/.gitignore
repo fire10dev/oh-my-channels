@@ -1,0 +1,10 @@
+node_modules/
+out/
+# media stays local (repo rule)
+public/**/*.mp4
+public/**/*.wav
+public/**/*.mp3
+public/**/*.png
+public/**/*.jpg
+public/**/*.webp
+public/**/*.mov
