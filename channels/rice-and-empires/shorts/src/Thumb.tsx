@@ -5,7 +5,7 @@ import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {BRAND} from './Brand';
 
 const {fontFamily: cinzel} = loadCinzel('normal', {weights: ['900'], subsets: ['latin']});
-const {fontFamily: body} = loadBVP('normal', {weights: ['800'], subsets: ['latin']});
+const {fontFamily: body} = loadBVP('normal', {weights: ['800'], subsets: ['latin', 'vietnamese']});
 
 export const Thumb: React.FC<{bg: string; big: string; line: string; tag: string; bigSize?: number; shift?: number}> = ({bg, big, line, tag, bigSize = 176, shift = 120}) => (
   <AbsoluteFill style={{backgroundColor: BRAND.lacquer}}>

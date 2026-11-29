@@ -4,6 +4,7 @@ Usage: python3 tools/long_build.py scripts/L003-*.md l003 tools/say_l003.json
 Table rows: | NN | ch | EN narration | claims | shots | VI |
 Shots: iNN (new image <vid>/img-NN.jpg) · sN:NN (reused 9:16 image from Short N) · MAP:<state> · TL:<year|full> · CLIP:<n>
        CARD:<n|end> (chapter card, own segment before/after the row) · SRC:<text> (lower-third over the row, not a shot).
+Ribbon: optional shorts/src/<vid>.ribbon.json = {y0,y1,start,end,marks,caption,chYear,lead?}.
 Music: optional shorts/src/<vid>.music.json = [{src, fromCh, gain?}] (paths under shorts/public).
 Clips: <vid>/clip-<n>.mp4 if present, else <vid>/clip-<n>.jpg, else the fallback image in CLIP_FALLBACK.
 """
@@ -13,6 +14,9 @@ md, vid = pathlib.Path(sys.argv[1]), sys.argv[2]
 subs = json.loads(pathlib.Path(sys.argv[3]).read_text()) if len(sys.argv) > 3 else []
 pub = pathlib.Path('shorts/public')
 CLIP_FALLBACK = {'1': ('tall', 's006/img-00.jpg'), '2': ('img', 'l003/flow-han.jpg'), '3': ('tall', 's006/img-04.jpg')}
+_cf = pathlib.Path(f'shorts/src/{vid}.clipfallback.json')  # optional per-video override: {"1": ["tall", "s008/img-00.jpg"], ...}
+if _cf.exists():
+    CLIP_FALLBACK = {k: tuple(v) for k, v in json.loads(_cf.read_text()).items()}
 
 text = md.read_text()
 m = re.search(r'^Chapter cards: (.+)$', text, re.M)

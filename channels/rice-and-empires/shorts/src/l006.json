@@ -1,0 +1,1072 @@
+{
+ "chapters": [
+  "Tết 1789",
+  "A Divided Country",
+  "Three Brothers",
+  "The North Falls",
+  "The Qing Come",
+  "The March North",
+  "Ngọc Hồi and Đống Đa",
+  "Peace with the Emperor"
+ ],
+ "rows": [
+  {
+   "id": "01",
+   "ch": 0,
+   "sub": "Lunar New Year, 1789. In Thăng Long, today's Hanoi, a Qing army from China was settling in for the holiday.",
+   "say": "Lunar New Year, seventeen eighty-nine. In Tahng Long, today's Hanoi, a Ching army from China was settling in for the holiday.",
+   "shots": [
+    {
+     "k": "tall",
+     "src": "s008/img-00.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-01.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "02",
+   "ch": 0,
+   "sub": "Within days, that army was broken, and its commander was fleeing north across the Red River.",
+   "say": "Within days, that army was broken, and its commander was fleeing north across the Red River.",
+   "shots": [
+    {
+     "k": "tall",
+     "src": "s008/img-00.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-02.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "03",
+   "ch": 0,
+   "sub": "The man behind the attack had proclaimed himself emperor only weeks earlier. And then he did something surprising. He asked the Qing emperor to recognize him.",
+   "say": "The man behind the attack had proclaimed himself emperor only weeks earlier. And then he did something surprising. He asked the Ching emperor to recognize him.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-03.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-07.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "04",
+   "ch": 0,
+   "sub": "How did three brothers from a village called Tây Sơn rise this far? And why do Chinese and Vietnamese records remember it so differently? Let's look at the sources.",
+   "say": "How did three brothers from a village called Tay Sun rise this far? And why do Chinese and Vietnamese records remember it so differently? Let's look at the sources.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-04.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": "0"
+  },
+  {
+   "id": "05",
+   "ch": 1,
+   "sub": "In the 1700s, Vietnam still had emperors of the Lê dynasty. But real power lay elsewhere.",
+   "say": "In the seventeen hundreds, Vietnam still had emperors of the Lay dynasty. But real power lay elsewhere.",
+   "shots": [
+    {
+     "k": "tl",
+     "year": "1771"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-05.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "1",
+   "cardAfter": null
+  },
+  {
+   "id": "06",
+   "ch": 1,
+   "sub": "In the north, the Trịnh lords ruled in the emperor's name. In the south, the Nguyễn lords ran a state of their own.",
+   "say": "In the north, the Chin lords ruled in the emperor's name. In the south, the Nwin lords ran a state of their own.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "divided_1770"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-06.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "07",
+   "ch": 1,
+   "sub": "In the 1600s the two houses fought a long war, and the line between them settled near the Gianh River.",
+   "say": "In the sixteen hundreds the two houses fought a long war, and the line between them settled near the Zahn River.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-07.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-02.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "08",
+   "ch": 1,
+   "sub": "By the 1760s, the southern state was in trouble. After the lord Nguyễn Phúc Khoát died in 1765, a regent, Trương Phúc Loan, took control.",
+   "say": "By the seventeen sixties, the southern state was in trouble. After the lord Nwin Fook Kwaht died in seventeen sixty-five, a regent, Chuong Fook Lwahn, took control.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-08.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s002/img-05.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "09",
+   "ch": 1,
+   "sub": "Sources describe heavy taxes and corrupt officials. That was the ground the next story grew from.",
+   "say": "Sources describe heavy taxes and corrupt officials. That was the ground the next story grew from.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-09.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "10",
+   "ch": 2,
+   "sub": "In 1771, three brothers, Nguyễn Nhạc, Nguyễn Huệ and Nguyễn Lữ, rose in revolt.",
+   "say": "In seventeen seventy-one, three brothers, Nwin Nyahk, Nwin Hweh and Nwin Loo, rose in revolt.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-10.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-01.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "2",
+   "cardAfter": null
+  },
+  {
+   "id": "11",
+   "ch": 2,
+   "sub": "They came from Tây Sơn, in today's Bình Định province, and the movement took the village's name.",
+   "say": "They came from Tay Sun, in today's Bin Din province, and the movement took the village's name.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "tayson_1771"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-11.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "12",
+   "ch": 2,
+   "sub": "They promised to punish corrupt officials. Poor farmers joined them, along with some highland groups, and merchants who had suffered under the lords' trade rules.",
+   "say": "They promised to punish corrupt officials. Poor farmers joined them, along with some highland groups, and merchants who had suffered under the lords' trade rules.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-12.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-13.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "13",
+   "ch": 2,
+   "sub": "By the late 1770s, they had taken Gia Định, near today's Ho Chi Minh City. Almost the whole Nguyễn ruling family was killed.",
+   "say": "By the late seventeen seventies, they had taken Zah Din, near today's Ho Chi Minh City. Almost the whole Nwin ruling family was killed.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-14.jpg"
+    },
+    {
+     "k": "map",
+     "state": "divided_1770"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "14",
+   "ch": 2,
+   "sub": "One young prince escaped. His name was Nguyễn Ánh. Remember him.",
+   "say": "One young prince escaped. His name was Nwin Ahn. Remember him.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-15.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "15",
+   "ch": 2,
+   "sub": "In 1778, the eldest brother, Nhạc, proclaimed himself emperor. But the brothers' most successful general was Huệ.",
+   "say": "In seventeen seventy-eight, the eldest brother, Nyahk, proclaimed himself emperor. But the brothers' most successful general was Hweh.",
+   "shots": [
+    {
+     "k": "tl",
+     "year": "1778"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-16.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "16",
+   "ch": 3,
+   "sub": "In 1786, Huệ marched north. His army entered Thăng Long, and Trịnh power collapsed.",
+   "say": "In seventeen eighty-six, Hweh marched north. His army entered Tahng Long, and Chin power collapsed.",
+   "shots": [
+    {
+     "k": "tl",
+     "year": "1786"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-17.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "3",
+   "cardAfter": null
+  },
+  {
+   "id": "17",
+   "ch": 3,
+   "sub": "He did not remove the Lê emperor. Instead, he married the emperor's daughter, Princess Lê Ngọc Hân.",
+   "say": "He did not remove the Lay emperor. Instead, he married the emperor's daughter, Princess Lay Ngok Hun.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-18.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "18",
+   "ch": 3,
+   "sub": "The old emperor soon died, and his grandson, Lê Chiêu Thống, took the throne. Huệ took his army back south.",
+   "say": "The old emperor soon died, and his grandson, Lay Chew Tong, took the throne. Hweh took his army back south.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-19.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "19",
+   "ch": 3,
+   "sub": "The north fell into chaos. A former ally, Nguyễn Hữu Chỉnh, seized power in the capital. Huệ sent another general, Vũ Văn Nhậm, who killed him.",
+   "say": "The north fell into chaos. A former ally, Nwin Hoo Chin, seized power in the capital. Hweh sent another general, Voo Vahn Nyum, who killed him.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-20.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-05.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "20",
+   "ch": 3,
+   "sub": "Then Huệ had Nhậm executed too. The young Lê emperor fled into the mountains.",
+   "say": "Then Hweh had Nyum executed too. The young Lay emperor fled into the mountains.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-21.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-03.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "21",
+   "ch": 3,
+   "sub": "His mother and loyal officials crossed into Guangxi, in southern China. They had one request for the Qing: help us take back the throne.",
+   "say": "His mother and loyal officials crossed into Gwahng-shee, in southern China. They had one request for the Ching: help us take back the throne.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-22.jpg"
+    }
+   ],
+   "src": "Lê loyalists seek Qing help, 1788",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "22",
+   "ch": 4,
+   "sub": "The Qianlong emperor agreed. Why is debated. Some Chinese historians argue the Qing only meant to restore the Lê. Some Vietnamese historians argue the court wanted a dependent ruler.",
+   "say": "The Chyen-long emperor agreed. Why is debated. Some Chinese historians argue the Ching only meant to restore the Lay. Some Vietnamese historians argue the court wanted a dependent ruler.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-23.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-08.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "4",
+   "cardAfter": null
+  },
+  {
+   "id": "23",
+   "ch": 4,
+   "sub": "In late 1788, the governor-general Sun Shiyi led an army south through the border pass. A second column came from Yunnan.",
+   "say": "In late seventeen eighty-eight, the governor-general Soon Shir-yee led an army south through the border pass. A second column came from Yoon-nahn.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "qing_1788"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-24.jpg"
+    },
+    {
+     "k": "tl",
+     "year": "1788"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "24",
+   "ch": 4,
+   "sub": "How big was this army? Estimates differ sharply. Qing records give about twenty thousand. A French missionary wrote of roughly thirty-six thousand.",
+   "say": "How big was this army? Estimates differ sharply. Ching records give about twenty thousand. A French missionary wrote of roughly thirty-six thousand.",
+   "shots": [
+    {
+     "k": "tall",
+     "src": "s002/img-04.jpg"
+    }
+   ],
+   "src": "Qing Shilu · missionary letter, 1789",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "25",
+   "ch": 4,
+   "sub": "Later Vietnamese sources give much larger figures: two hundred thousand in a Nguyễn court chronicle, and a boast of five hundred thousand in a historical novel. Historian Peter Perdue estimates about ten thousand Qing troops, alongside Lê loyalist militia.",
+   "say": "Later Vietnamese sources give much larger figures: two hundred thousand in a Nwin court chronicle, and a boast of five hundred thousand in a historical novel. Historian Peter Perdue estimates about ten thousand Ching troops, alongside Lay loyalist militia.",
+   "shots": [
+    {
+     "k": "tall",
+     "src": "s008/img-06.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-25.jpg"
+    }
+   ],
+   "src": "Đại Nam thực lục · Hoàng Lê nhất thống chí · Perdue 2011",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "26",
+   "ch": 4,
+   "sub": "The Tây Sơn garrison pulled back. In December 1788, Sun entered Thăng Long and named Lê Chiêu Thống king of Annam.",
+   "say": "The Tay Sun garrison pulled back. In December seventeen eighty-eight, Sun entered Tahng Long and named Lay Chew Tong king of Ah-nahm.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-26.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-27.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "27",
+   "ch": 4,
+   "sub": "Vietnamese accounts say the restored king took revenge on Tây Sơn supporters. The Qing commanders decided to wait: celebrate the New Year first, then move south.",
+   "say": "Vietnamese accounts say the restored king took revenge on Tay Sun supporters. The Ching commanders decided to wait: celebrate the New Year first, then move south.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-28.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-29.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "28",
+   "ch": 5,
+   "sub": "The news reached Huệ at Phú Xuân, today's Huế. He declared Lê Chiêu Thống a traitor.",
+   "say": "The news reached Hweh at Foo Swun, today's Hway. He declared Lay Chew Tong a traitor.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "tayson_march"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-30.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "5",
+   "cardAfter": null
+  },
+  {
+   "id": "29",
+   "ch": 5,
+   "sub": "In December 1788, on an altar on a hill south of the city, he proclaimed himself emperor, with the reign name Quang Trung.",
+   "say": "In December seventeen eighty-eight, on an altar on a hill south of the city, he proclaimed himself emperor, with the reign name Kwahng Chung.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-31.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-04.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "30",
+   "ch": 5,
+   "sub": "Then he marched north. In Nghệ An, he raised more troops. Vietnamese accounts say his army grew to around one hundred thousand. Like every number in this story, treat it with care.",
+   "say": "Then he marched north. In Ngeh Ahn, he raised more troops. Vietnamese accounts say his army grew to around one hundred thousand. Like every number in this story, treat it with care.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-32.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-06.jpg"
+    }
+   ],
+   "src": "Vietnamese accounts",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "31",
+   "ch": 5,
+   "sub": "At Thọ Hạc, in Thanh Hóa, he addressed his soldiers. In mid-January 1789, they reached Tam Điệp, where the northern garrison had regrouped.",
+   "say": "At Toh Hahk, in Tahn Hwah, he addressed his soldiers. In mid-January seventeen eighty-nine, they reached Tahm Dee-ep, where the northern garrison had regrouped.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-33.jpg"
+    },
+    {
+     "k": "map",
+     "state": "tayson_march"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "32",
+   "ch": 5,
+   "sub": "There he split his forces into five columns.",
+   "say": "There he split his forces into five columns.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "tayson_march"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "33",
+   "ch": 5,
+   "sub": "From his proclamation in December to the attack around Tết, his army moved north in a rapid campaign.",
+   "say": "From his proclamation in December to the attack around Tet, his army moved north in a rapid campaign.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-34.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-06.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "34",
+   "ch": 5,
+   "sub": "You may have heard that his soldiers marched in hammocks, carrying each other in turns. We could not find a solid source for that story, so we leave it as a legend.",
+   "say": "You may have heard that his soldiers marched in hammocks, carrying each other in turns. We could not find a solid source for that story, so we leave it as a legend.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-35.jpg"
+    }
+   ],
+   "src": "Unverified legend",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "35",
+   "ch": 6,
+   "sub": "The Qing commanders did not expect an attack during the holiday. On New Year's Eve, the Tây Sơn columns crossed the river toward the capital.",
+   "say": "The Ching commanders did not expect an attack during the holiday. On New Year's Eve, the Tay Sun columns crossed the river toward the capital.",
+   "shots": [
+    {
+     "k": "tl",
+     "year": "1789"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-36.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "6",
+   "cardAfter": null
+  },
+  {
+   "id": "36",
+   "ch": 6,
+   "sub": "At night, they surrounded the Qing outpost at Hà Hồi. Its garrison gave up.",
+   "say": "At night, they surrounded the Ching outpost at Hah Hoy. Its garrison gave up.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "dongda_1789"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-37.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "37",
+   "ch": 6,
+   "sub": "At dawn, they struck the fort at Ngọc Hồi, south of the city. Vietnamese accounts say soldiers advanced behind shields of wet wood and straw, against Qing gunfire.",
+   "say": "At dawn, they struck the fort at Ngok Hoy, south of the city. Vietnamese accounts say soldiers advanced behind shields of wet wood and straw, against Ching gunfire.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-38.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-05.jpg"
+    }
+   ],
+   "src": "Vietnamese accounts",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "38",
+   "ch": 6,
+   "sub": "The same accounts describe war elephants breaking into the fort, with Quang Trung himself on an elephant.",
+   "say": "The same accounts describe war elephants breaking into the fort, with Kwahng Chung himself on an elephant.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-39.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-05.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "39",
+   "ch": 6,
+   "sub": "Another Tây Sơn column attacked the Qing camp near Đống Đa. The official Qing history records that Xu Shiheng and other commanders fell in the fighting.",
+   "say": "Another Tay Sun column attacked the Ching camp near Dong Dah. The official Ching history records that Shoo Shir-hung and other commanders fell in the fighting.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-40.jpg"
+    },
+    {
+     "k": "map",
+     "state": "dongda_1789"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "40",
+   "ch": 6,
+   "sub": "Sun Shiyi fled north with a handful of men. The Qing history says the pontoon bridge over the Red River broke, and Vietnamese accounts say many soldiers drowned trying to cross.",
+   "say": "Soon Shir-yee fled north with a handful of men. The Ching history says the pontoon bridge over the Red River broke, and Vietnamese accounts say many soldiers drowned trying to cross.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-41.jpg"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-02.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "41",
+   "ch": 6,
+   "sub": "When the Yunnan column heard the news, it turned back too.",
+   "say": "When the Yoon-nahn column heard the news, it turned back too.",
+   "shots": [
+    {
+     "k": "map",
+     "state": "qing_1788"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "42",
+   "ch": 6,
+   "sub": "How many Qing troops were killed or captured? Estimates differ widely, and we could not check the figures against their original sources, so we leave them out.",
+   "say": "How many Ching troops were killed or captured? Estimates differ widely, and we could not check the figures against their original sources, so we leave them out.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-42.jpg"
+    }
+   ],
+   "src": "Estimates differ",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "43",
+   "ch": 6,
+   "sub": "Lê Chiêu Thống fled to China with the Qing. In early 1789, Quang Trung's army held Thăng Long.",
+   "say": "Lay Chew Tong fled to China with the Ching. In early seventeen eighty-nine, Kwahng Chung's army held Tahng Long.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-43.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-09.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "44",
+   "ch": 7,
+   "sub": "Now comes the second half of the story. Quang Trung did not celebrate for long. He wrote to the Qing court, in humble terms, asking for peace.",
+   "say": "Now comes the second half of the story. Kwahng Chung did not celebrate for long. He wrote to the Ching court, in humble terms, asking for peace.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-44.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": "7",
+   "cardAfter": null
+  },
+  {
+   "id": "45",
+   "ch": 7,
+   "sub": "Another war with the Qing empire was the last thing a new dynasty needed. Qianlong replaced the beaten Sun Shiyi with a new commander, Fuk'anggan, and talks began.",
+   "say": "Another war with the Ching empire was the last thing a new dynasty needed. Chyen-long replaced the beaten Soon Shir-yee with a new commander, Foo-kahng-ahn, and talks began.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-45.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s002/img-02.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "46",
+   "ch": 7,
+   "sub": "Later in 1789, the emperor recognized Quang Trung as King of Annam. The Qing stopped backing the Lê.",
+   "say": "Later in seventeen eighty-nine, the emperor recognized Kwahng Chung as King of Ah-nahm. The Ching stopped backing the Lay.",
+   "shots": [
+    {
+     "k": "tl",
+     "year": "1790"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-46.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "47",
+   "ch": 7,
+   "sub": "There was one condition: Quang Trung was to lead a delegation to Beijing in person, for the emperor's eightieth birthday in 1790.",
+   "say": "There was one condition: Kwahng Chung was to lead a delegation to Beijing in person, for the emperor's eightieth birthday in seventeen ninety.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-47.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-07.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "48",
+   "ch": 7,
+   "sub": "Accounts, including a French missionary letter quoted by historian George Dutton, say Quang Trung sent a stand-in. The delegation was received with great honors.",
+   "say": "Accounts, including a French missionary letter quoted by historian George Dutton, say Kwahng Chung sent a stand-in. The delegation was received with great honors.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-48.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s002/img-09.jpg"
+    }
+   ],
+   "src": "Chinese and Vietnamese sources",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "49",
+   "ch": 7,
+   "sub": "In Beijing, the war was remembered differently. Qianlong later included the Annam campaign among the victories he celebrated as his Ten Great Campaigns, and called himself the Old Man of the Ten Completions.",
+   "say": "In Beijing, the war was remembered differently. Chyen-long later included the Ah-nahm campaign among the victories he celebrated as his Ten Great Campaigns, and called himself the Old Man of the Ten Completions.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-49.jpg"
+    },
+    {
+     "k": "map",
+     "state": "qing_1788"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "50",
+   "ch": 7,
+   "sub": "Historian Peter Perdue has written about how Qing records reframed frontier wars like this one. Historian Spencer Tucker, meanwhile, notes that the Vietnamese celebrate the battle as one of their greatest military achievements.",
+   "say": "Historian Peter Perdue has written about how Ching records reframed frontier wars like this one. Historian Spencer Tucker, meanwhile, notes that the Vietnamese celebrate the battle as one of their greatest military achievements.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-50.jpg"
+    }
+   ],
+   "src": "Perdue 2011 · Tucker 1999",
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "51",
+   "ch": 7,
+   "sub": "Lê Chiêu Thống stayed in Beijing, as a minor Qing official. He died there in 1793.",
+   "say": "Lay Chew Tong stayed in Beijing, as a minor Ching official. He died there in seventeen ninety-three.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-51.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "52",
+   "ch": 7,
+   "sub": "Quang Trung had even less time. He is said to have promoted chữ Nôm, the Vietnamese script, for official use. Then, in 1792, he died at Phú Xuân, aged about forty.",
+   "say": "Kwahng Chung had even less time. He is said to have promoted chuh Nome, the Vietnamese script, for official use. Then, in seventeen ninety-two, he died at Foo Swun, aged about forty.",
+   "shots": [
+    {
+     "k": "tl",
+     "year": "1792"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-52.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "53",
+   "ch": 7,
+   "sub": "Some accounts say Qianlong honored him after his death. His young son took the throne.",
+   "say": "Some accounts say Chyen-long honored him after his death. His young son took the throne.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-53.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "54",
+   "ch": 7,
+   "sub": "Ten years later, the prince who escaped, Nguyễn Ánh, took Thăng Long. In 1802 the Tây Sơn were gone, and the new Nguyễn court wrote them into history as usurpers.",
+   "say": "Ten years later, the prince who escaped, Nwin Ahn, took Tahng Long. In eighteen oh two the Tay Sun were gone, and the new Nwin court wrote them into history as usurpers.",
+   "shots": [
+    {
+     "k": "tl",
+     "year": "1802"
+    },
+    {
+     "k": "img",
+     "src": "l006/img-54.jpg"
+    },
+    {
+     "k": "tall",
+     "src": "s008/img-08.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "55",
+   "ch": 7,
+   "sub": "So who won in 1789? On the battlefield, Quang Trung. On paper, both emperors. That may be the real lesson of Tết 1789.",
+   "say": "So who won in seventeen eighty-nine? On the battlefield, Kwahng Chung. On paper, both emperors. That may be the real lesson of Tet seventeen eighty-nine.",
+   "shots": [
+    {
+     "k": "img",
+     "src": "l006/img-55.jpg"
+    },
+    {
+     "k": "map",
+     "state": "tayson_march"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": null
+  },
+  {
+   "id": "56",
+   "ch": 7,
+   "sub": "Which side's story do you find more convincing? Tell us in the comments, and subscribe to Rice and Empires for more.",
+   "say": "Which side's story do you find more convincing? Tell us in the comments, and subscribe to Rice and Empires for more.",
+   "shots": [
+    {
+     "k": "tall",
+     "src": "s008/img-09.jpg"
+    }
+   ],
+   "src": null,
+   "cardBefore": null,
+   "cardAfter": "end"
+  }
+ ],
+ "music": [
+  {
+   "src": "bgm/l003-bed-a.mp3",
+   "fromCh": 0
+  },
+  {
+   "src": "bgm/l003-bed-b.mp3",
+   "fromCh": 5,
+   "gain": 1.1
+  },
+  {
+   "src": "bgm/l003-bed-a.mp3",
+   "fromCh": 7
+  }
+ ],
+ "tl": {
+  "y0": 1762,
+  "y1": 1806,
+  "from": 1771,
+  "to": 1802,
+  "lead": 12,
+  "bars": [
+   [
+    1771,
+    1788.8
+   ],
+   [
+    1789.4,
+    1802
+   ]
+  ],
+  "gaps": [
+   [
+    1788.8,
+    1789.4,
+    "Tết 1789"
+   ]
+  ],
+  "caption": "The Tây Sơn, from the 1771 rising to 1802",
+  "chYear": [
+   1789,
+   1771,
+   1771,
+   1786,
+   1788,
+   1788,
+   1789,
+   1790
+  ]
+ }
+}

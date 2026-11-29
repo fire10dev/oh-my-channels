@@ -110,6 +110,8 @@ import l009sh6t from './l009sh6.timeline.json';
 import l009sh7 from './l009sh7.json';
 import l009sh7t from './l009sh7.timeline.json';
 // L005: no l005.timeline.json yet (TTS not run) — add import + <Composition id="L005"> back once it exists.
+import l006 from './l006.json';
+import l006t from './l006.timeline.json';
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -447,5 +449,15 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={totalFrames(l009sh7t)}
     />
     <Still id="L005Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l005/thumb-bg.jpg', big: '20 YEARS', line: 'WHEN CHINA CAME BACK', tag: 'The Ming occupation, 1407–1427'}} />
+    <Still id="L006Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: 'l006/thumb-bg.jpg', big: 'TẾT 1789', line: 'THEN HE ASKED FOR PEACE', tag: 'Quang Trung vs the Qing'}} />
+    <Composition
+      id="L006"
+      component={LongVideo}
+      defaultProps={{data: l006 as any, timeline: l006t, vid: 'l006'}}
+      width={1920}
+      height={1080}
+      fps={LFPS}
+      durationInFrames={longTotal(l006 as any, l006t)}
+    />
   </>
 );

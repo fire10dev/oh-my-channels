@@ -33,7 +33,7 @@ export type Shot =
   | {k: 'tl'; year: string};
 export type Row = {id: string; ch: number; sub: string; say: string; shots: Shot[]; src: string | null; cardBefore: string | null; cardAfter: string | null};
 // Timeline ribbon config (optional per video, `tl` in <vid>.json; default = L003 "Chinese rule" ribbon).
-export type TLCfg = {y0: number; y1: number; from: number; to: number; bars: [number, number][]; gaps: [number, number, string][]; caption: string; chYear: number[]};
+export type TLCfg = {y0: number; y1: number; from: number; to: number; bars: [number, number][]; gaps: [number, number, string][]; caption: string; chYear: number[]; lead?: number};
 const L003_TL: TLCfg = {y0: -260, y1: 1000, from: -111, to: 939, bars: [[-111, 40], [43, 544], [602, 939]], gaps: [[40, 43, 'Trưng 40–43'], [544, 602, 'Vạn Xuân 544–602']],
   caption: 'Chinese rule over the Red River region, as traditionally dated', chYear: [-111, -300, -111, 40, 187, 679, 905, 939]};
 const TLCtx = React.createContext<TLCfg>(L003_TL);
@@ -227,7 +227,7 @@ const TimelineShot: React.FC<{year: string; frames: number}> = ({year, frames}) 
   const full = year === 'full';
   const y = full ? C.to : Number(year);
   const p = interpolate(f, [6, Math.min(frames - 6, full ? 110 : 45)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
-  const shown = full ? interpolate(p, [0, 1], [C.from, C.to]) : interpolate(p, [0, 1], [y - 60, y]);
+  const shown = full ? interpolate(p, [0, 1], [C.from, C.to]) : interpolate(p, [0, 1], [y - (C.lead ?? 60), y]);
   return (
     <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 40%, #2a1c10 0%, ${BRAND.lacquer} 75%)`}}>
       <div style={{position: 'absolute', top: 250, width: '100%', textAlign: 'center', fontFamily: body, fontWeight: 600, fontSize: 150, color: BRAND.goldLight, letterSpacing: 2}}>
@@ -237,7 +237,7 @@ const TimelineShot: React.FC<{year: string; frames: number}> = ({year, frames}) 
         {C.caption}
       </div>
       <div style={{position: 'absolute', left: 160, top: 620}}>
-        <Ribbon width={1600} year={full ? C.to : y} from={full ? C.from : y - 60} progress={p} draw={full} big />
+        <Ribbon width={1600} year={full ? C.to : y} from={full ? C.from : y - (C.lead ?? 60)} progress={p} draw={full} big />
       </div>
     </AbsoluteFill>
   );
