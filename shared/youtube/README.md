@@ -49,3 +49,4 @@ OAuth không chọn được kênh theo quyền Manager, token sẽ rơi vào k�
 | `rice-and-empires` | Rice & Empires @riceandempires | `UCXbGfWFVpLWxtpJk5CmgmCg` | raiangich → Brand Account Rice & Empires |
 | `ma-no-ke` | Ma Nó Kể @manokechuyen | `UCVU0SAILw3M8AqP2-JYFQxw` | raiangich → Brand Account Ma Nó Kể |
 | `baby-sensory` | Beebubeebo @beebubeebo | `UCj395-N8FiER9jEtyiyNMAQ` | raiangich → Brand Account Beebubeebo |
+| `mindtoburn` | MINDTOBURN @mindtoburn | `UCIEL0-WP-Q3LuGKZc7Z3k6A` | Brand Account MINDTOBURN |
