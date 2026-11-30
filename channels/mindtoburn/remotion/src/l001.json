@@ -1,0 +1,572 @@
+{
+ "vid": "l001",
+ "total": 650.91,
+ "chapters": [
+  {
+   "title": "Prologue",
+   "sub": "The future was announced",
+   "start": 0.6,
+   "dur": 55.12,
+   "audio": "l001/vo/am_michael/ch00.wav",
+   "beats": [
+    {
+     "p": 0,
+     "k": "ph",
+     "label": "PHOTO NEEDED",
+     "note": "Classic Nokia handset (Wikimedia Commons, CC/PD)",
+     "start": 0.6,
+     "end": 8.61
+    },
+    {
+     "p": 2,
+     "k": "list",
+     "items": [
+      "Survived the fall",
+      "Battery for days",
+      "A ringtone you knew"
+     ],
+     "start": 8.61,
+     "end": 19.44
+    },
+    {
+     "p": 3,
+     "k": "text",
+     "text": "NOKIA",
+     "sub": "the mobile phone brand",
+     "start": 19.44,
+     "end": 27.45
+    },
+    {
+     "p": 5,
+     "k": "year",
+     "year": "2011",
+     "label": "A transition it could not avoid",
+     "start": 27.45,
+     "end": 38.29
+    },
+    {
+     "p": 7,
+     "k": "text",
+     "text": "A burning platform.",
+     "sub": "",
+     "start": 38.29,
+     "end": 39.7
+    },
+    {
+     "p": 8,
+     "k": "bridge",
+     "state": "intact",
+     "left": "OLD PHONES",
+     "right": "NEW FUTURE",
+     "start": 39.7,
+     "end": 50.07
+    },
+    {
+     "p": 9,
+     "k": "title",
+     "text": "NOKIA",
+     "sub": "THE FALL OF A GIANT",
+     "start": 50.07,
+     "end": 56.92
+    }
+   ]
+  },
+  {
+   "title": "Chapter 1",
+   "sub": "Before the phone",
+   "start": 56.92,
+   "dur": 30.88,
+   "audio": "l001/vo/am_michael/ch01.wav",
+   "beats": [
+    {
+     "p": 0,
+     "k": "year",
+     "year": "1865",
+     "label": "Nokia's beginning: a paper mill",
+     "start": 56.92,
+     "end": 60.58
+    },
+    {
+     "p": 1,
+     "k": "timeline",
+     "items": [
+      [
+       "1865",
+       "Wood pulp & paper"
+      ],
+      [
+       "1967",
+       "Merger: rubber + cable"
+      ],
+      [
+       "Later",
+       "Electronics & telecom"
+      ]
+     ],
+     "hi": 1,
+     "start": 60.58,
+     "end": 73.15
+    },
+    {
+     "p": 3,
+     "k": "timeline",
+     "items": [
+      [
+       "1865",
+       "Wood pulp & paper"
+      ],
+      [
+       "1967",
+       "Merger: rubber + cable"
+      ],
+      [
+       "Later",
+       "Electronics & telecom"
+      ]
+     ],
+     "hi": 2,
+     "start": 73.15,
+     "end": 89.0
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2",
+   "sub": "The giant",
+   "start": 89.0,
+   "dur": 59.25,
+   "audio": "l001/vo/am_michael/ch02.wav",
+   "beats": [
+    {
+     "p": 0,
+     "k": "year",
+     "year": "1990s",
+     "label": "From novelty to everyday",
+     "start": 89.0,
+     "end": 102.05
+    },
+    {
+     "p": 2,
+     "k": "list",
+     "items": [
+      "Practical",
+      "Long battery",
+      "Familiar interface",
+      "Recognizable design"
+     ],
+     "start": 102.05,
+     "end": 118.35
+    },
+    {
+     "p": 5,
+     "k": "ph",
+     "label": "PHOTO NEEDED",
+     "note": "Nokia 3310 (Wikimedia Commons, CC/PD)",
+     "start": 118.35,
+     "end": 130.31
+    },
+    {
+     "p": 6,
+     "k": "text",
+     "text": "The phone became personal.",
+     "sub": "",
+     "start": 130.31,
+     "end": 135.2
+    },
+    {
+     "p": 7,
+     "k": "text",
+     "text": "What made you successful",
+     "sub": "will it keep being rewarded?",
+     "start": 135.2,
+     "end": 149.45
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3",
+   "sub": "The warning",
+   "start": 149.45,
+   "dur": 99.4,
+   "audio": "l001/vo/am_michael/ch03.wav",
+   "beats": [
+    {
+     "p": 0,
+     "k": "year",
+     "year": "Jan 2007",
+     "label": "Apple introduces the iPhone",
+     "start": 149.45,
+     "end": 166.55
+    },
+    {
+     "p": 3,
+     "k": "text",
+     "text": "The screen became the experience.",
+     "sub": "Software was the product",
+     "start": 166.55,
+     "end": 180.98
+    },
+    {
+     "p": 5,
+     "k": "text",
+     "text": "Android",
+     "sub": "the model spreads across makers and price points",
+     "start": 180.98,
+     "end": 189.53
+    },
+    {
+     "p": 7,
+     "k": "ph",
+     "label": "PHOTO NEEDED",
+     "note": "Nokia N97, 2009 (Wikimedia Commons, CC/PD)",
+     "start": 189.53,
+     "end": 209.3
+    },
+    {
+     "p": 10,
+     "k": "list",
+     "items": [
+      "Touchscreen",
+      "Physical keyboard",
+      "Substantial storage",
+      "Long feature list"
+     ],
+     "start": 209.3,
+     "end": 218.92
+    },
+    {
+     "p": 11,
+     "k": "quote",
+     "text": "Less refined and less predictable",
+     "cite": "Contemporary reviews (PCWorld, TechRadar), paraphrased",
+     "start": 218.92,
+     "end": 226.4
+    },
+    {
+     "p": 12,
+     "k": "text",
+     "text": "Features \u2260 experience",
+     "sub": "",
+     "start": 226.4,
+     "end": 250.05
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4",
+   "sub": "The other future",
+   "start": 250.05,
+   "dur": 73.03,
+   "audio": "l001/vo/am_michael/ch04.wav",
+   "beats": [
+    {
+     "p": 0,
+     "k": "fork",
+     "a": "SYMBIAN",
+     "b": "MEEGO (NOKIA / INTEL)",
+     "hi": -1,
+     "start": 250.05,
+     "end": 263.63
+    },
+    {
+     "p": 2,
+     "k": "ph",
+     "label": "PHOTO NEEDED",
+     "note": "Nokia N9, 2011 (Wikimedia Commons, CC/PD)",
+     "start": 263.63,
+     "end": 277.67
+    },
+    {
+     "p": 4,
+     "k": "text",
+     "text": "A good product",
+     "sub": "is not a platform strategy",
+     "start": 277.67,
+     "end": 283.29
+    },
+    {
+     "p": 5,
+     "k": "fork",
+     "a": "WINDOWS PHONE",
+     "b": "MEEGO: longer-term",
+     "hi": 0,
+     "start": 283.29,
+     "end": 302.01
+    },
+    {
+     "p": 8,
+     "k": "text",
+     "text": "Which future to bet the company on?",
+     "sub": "",
+     "start": 302.01,
+     "end": 324.28
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5",
+   "sub": "The leap",
+   "start": 324.28,
+   "dur": 99.35,
+   "audio": "l001/vo/am_michael/ch05.wav",
+   "beats": [
+    {
+     "p": 0,
+     "k": "year",
+     "year": "Sept 2010",
+     "label": "Stephen Elop becomes CEO",
+     "start": 324.28,
+     "end": 337.15
+    },
+    {
+     "p": 2,
+     "k": "year",
+     "year": "Feb 2011",
+     "label": "The \"burning platform\" memo",
+     "start": 337.15,
+     "end": 352.08
+    },
+    {
+     "p": 5,
+     "k": "year",
+     "year": "11 Feb 2011",
+     "label": "Nokia + Microsoft partnership",
+     "start": 352.08,
+     "end": 356.71
+    },
+    {
+     "p": 6,
+     "k": "fork",
+     "a": "WINDOWS PHONE: primary",
+     "b": "SYMBIAN: existing base",
+     "hi": 0,
+     "start": 356.71,
+     "end": 370.61
+    },
+    {
+     "p": 7,
+     "k": "data",
+     "value": "~150 million",
+     "label": "more Symbian devices Nokia expected to sell",
+     "src": "Nokia, 11 Feb 2011",
+     "start": 370.61,
+     "end": 381.42
+    },
+    {
+     "p": 9,
+     "k": "bridge",
+     "state": "strained",
+     "left": "SYMBIAN",
+     "right": "WINDOWS PHONE",
+     "start": 381.42,
+     "end": 402.52
+    },
+    {
+     "p": 12,
+     "k": "text",
+     "text": "Survive while asking the market",
+     "sub": "to believe in something else",
+     "start": 402.52,
+     "end": 424.83
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6",
+   "sub": "The bridge begins to break",
+   "start": 424.83,
+   "dur": 103.55,
+   "audio": "l001/vo/am_michael/ch06.wav",
+   "beats": [
+    {
+     "p": 0,
+     "k": "chain",
+     "nodes": [
+      "Developers",
+      "Operators",
+      "Retailers",
+      "Customers"
+     ],
+     "broken": -1,
+     "start": 424.83,
+     "end": 441.93
+    },
+    {
+     "p": 2,
+     "k": "chain",
+     "nodes": [
+      "Developers",
+      "Operators",
+      "Retailers",
+      "Customers"
+     ],
+     "broken": 0,
+     "start": 441.93,
+     "end": 451.43
+    },
+    {
+     "p": 3,
+     "k": "text",
+     "text": "Already under pressure",
+     "sub": "iOS \u00b7 Android \u00b7 new expectations",
+     "start": 451.43,
+     "end": 463.78
+    },
+    {
+     "p": 5,
+     "k": "bridge",
+     "state": "strained",
+     "left": "OLD: needs confidence",
+     "right": "NEW: needs time",
+     "start": 463.78,
+     "end": 473.76
+    },
+    {
+     "p": 6,
+     "k": "quote",
+     "text": "\u2026a faster decline of our Symbian volumes than we anticipated.",
+     "cite": "Nokia, Q4 2011 interim report, January 26, 2012",
+     "start": 473.76,
+     "end": 491.81
+    },
+    {
+     "p": 8,
+     "k": "list",
+     "items": [
+      "A weakening old platform",
+      "A fast-moving market",
+      "A new strategy that needed time"
+     ],
+     "start": 491.81,
+     "end": 503.21
+    },
+    {
+     "p": 9,
+     "k": "bridge",
+     "state": "broken",
+     "left": "SYMBIAN",
+     "right": "LUMIA",
+     "start": 503.21,
+     "end": 529.58
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7",
+   "sub": "The collapse",
+   "start": 529.58,
+   "dur": 85.5,
+   "audio": "l001/vo/am_michael/ch07.wav",
+   "beats": [
+    {
+     "p": 0,
+     "k": "year",
+     "year": "Oct 2011",
+     "label": "First Lumia phones announced",
+     "start": 529.58,
+     "end": 539.08
+    },
+    {
+     "p": 1,
+     "k": "ph",
+     "label": "PHOTO NEEDED",
+     "note": "Nokia Lumia 800 (Wikimedia Commons, CC/PD)",
+     "start": 539.08,
+     "end": 550.58
+    },
+    {
+     "p": 3,
+     "k": "bars",
+     "title": "Q4 2012 smartphones shipped (millions)",
+     "rows": [
+      [
+       "Lumia",
+       4.4
+      ],
+      [
+       "Symbian",
+       2.2
+      ]
+     ],
+     "src": "Nokia Q4 2012 report",
+     "start": 550.58,
+     "end": 574.58
+    },
+    {
+     "p": 5,
+     "k": "year",
+     "year": "Nov 2013",
+     "label": "Instagram on Windows Phone: beta, no video",
+     "start": 574.58,
+     "end": 597.08
+    },
+    {
+     "p": 7,
+     "k": "timeline",
+     "items": [
+      [
+       "3 Sep 2013",
+       "Microsoft announces deal"
+      ],
+      [
+       "25 Apr 2014",
+       "Devices & Services sale closes"
+      ]
+     ],
+     "hi": 1,
+     "start": 597.08,
+     "end": 606.58
+    },
+    {
+     "p": 8,
+     "k": "text",
+     "text": "Nokia did not disappear.",
+     "sub": "It stepped away from what made it famous",
+     "start": 606.58,
+     "end": 616.28
+    }
+   ]
+  },
+  {
+   "title": "Epilogue",
+   "sub": "The transition trap",
+   "start": 616.28,
+   "dur": 29.43,
+   "audio": "l001/vo/am_michael/ch08.wav",
+   "beats": [
+    {
+     "p": 0,
+     "k": "text",
+     "text": "Seeing the future",
+     "sub": "was not enough",
+     "start": 616.28,
+     "end": 627.07
+    },
+    {
+     "p": 2,
+     "k": "bridge",
+     "state": "broken",
+     "left": "THE PRESENT",
+     "right": "THE FUTURE",
+     "start": 627.07,
+     "end": 636.39
+    },
+    {
+     "p": 4,
+     "k": "text",
+     "text": "Can a company change its future",
+     "sub": "without destroying the present that funds it?",
+     "start": 636.39,
+     "end": 642.77
+    },
+    {
+     "p": 5,
+     "k": "brand",
+     "start": 642.77,
+     "end": 646.91
+    }
+   ]
+  }
+ ],
+ "music": null
+}

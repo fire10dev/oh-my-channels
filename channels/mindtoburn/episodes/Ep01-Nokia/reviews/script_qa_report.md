@@ -89,3 +89,38 @@ Ngày: 2026-11-30 · Reviewer: Claude · Lượt 2: **đối chiếu nguồn g�
 - Bỏ markup trước TTS: `**`, `---` (em dash) đổi thành ngắt nghỉ, bỏ `\` cuối dòng.
 - Cách đọc: 1865 = "eighteen sixty-five"; 3310 = "thirty-three ten"; N97 = "N ninety-seven"; N9 = "N nine"; Lumia 800 = "Lumia eight hundred".
 - Tên riêng cần nghe kỹ: Symbian (SIM-bee-ən), MeeGo (MEE-go), Lumia (LOO-mee-ə), Elop (EE-lop).
+
+---
+
+## Bổ sung 2026-11-30 (đêm, agent:night): kiểm nguồn gốc các mốc còn lại
+| Mốc | Kết luận | Nguồn gốc | Trích ngắn |
+|---|---|---|---|
+| 1865, Fredrik Idestam | ✅ Đúng năm. Nokia gọi là nhà máy **bột gỗ** (wood pulp) ở ghềnh Tammerkoski; "making paper" chấp nhận được. | [Nokia Form 20-F 2014](https://www.nokia.com/sites/default/files/2018-11/nokia_form_20-f_2014_1.pdf) | "set up his first wood pulp mill at the Tammerkoski Rapids" |
+| 1967 sáp nhập (Nokia Ab + Finnish Rubber Works + Finnish Cable Works) | ✅ | Như trên | "In 1967, we took our current form as Nokia Corporation" |
+| Elop CEO "September 2010" | ✅ Công bố 10/09/2010, hiệu lực **21/09/2010** | [Nokia trong Form 6-K](https://www.sec.gov/Archives/edgar/data/924613/000110465910047964/a10-17206_16k.htm) | "as of September 21, 2010" |
+| Memo Burning Platform | 🟡 Không có bản Nokia công bố chính thức. Bản rò rỉ lên Engadget 08/02/2011. Script viết "In February 2011" + "Days later" → an toàn. Không đưa nguyên văn memo lên màn hình. | [Engadget 08/02/2011](https://www.engadget.com/2011-02-08-nokia-ceo-stephen-elop-rallies-troops-in-brutally-honest-burnin.html) | — |
+| iPhone công bố 09/01/2007 | ✅ (mở bán Mỹ 29/06/2007) | [Apple Newsroom 09/01/2007](https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/) | "Apple® today introduced iPhone" |
+
+Kiểm bằng Codex (đọc nguồn), Claude rà lại. Q4 2011 quote đã được kiểm nguyên văn trước đó (script dòng 635).
+
+## Runtime scratch VO (Kokoro `am_michael`, speed 1.0, nghỉ 0,7 s giữa đoạn)
+| Phần | Mục tiêu | Đo được | Lệch |
+|---|---|---|---|
+| Prologue | 0:50 | 0:55 | +5 |
+| Ch1 | 0:25 | 0:31 | +6 |
+| Ch2 | 0:55 | 0:59 | +4 |
+| Ch3 | 1:25 | 1:39 | +14 |
+| Ch4 | 0:55 | 1:13 | +18 |
+| Ch5 | 1:25 | 1:39 | +14 |
+| Ch6 | 1:25 | 1:44 | +19 |
+| Ch7 | 1:15 | 1:26 | +11 |
+| Epilogue | 0:25 | 0:29 | +4 |
+| **Tổng VO** | **9:00** | **10:36** | **+96 s** |
+Rough cut (thêm 1,2 s giữa chương + intro/outro) ≈ 10:51. Vượt gate 9:30 → **đề xuất cắt, CHƯA áp dụng** (chủ kênh quyết):
+1. **Ch2** (theo runtime gate): bỏ "Nokia understood the mass market." (m6) và "Nokia helped define what a mobile phone should be." (~-5 s).
+2. **Ch4** (+18 s): gộp "The N9 was not the start of a new mass-market direction." + "It was a glimpse of a road Nokia had decided not to follow." thành câu sau; bỏ "MeeGo had been moved into a longer-term role." nếu đã có chữ trên màn hình (~-8 s).
+3. **Ch3**: bỏ "The competition was moving." và gộp "It was the product people touched, saw, and judged." vào câu trước (~-6 s).
+4. **Ch6**: bỏ "The old platform needed confidence… Nokia needed both at once." (đã có hình cây cầu nói thay) (~-9 s).
+5. **Ch5**: rút "Symbian would continue serving its existing base…" theo m2 (~-5 s).
+6. Hoặc tăng speed Kokoro 1.0 → 1.08 (giữ pause) ≈ -45 s; nhưng plan dặn không đọc nhanh để ép thời lượng.
+Cắt 1–5 ≈ -33 s → ~10:18; vẫn > 9:30. Muốn ≤ 9:30 cần thêm ~50 s: hoặc chấp nhận LONG ~10 phút, hoặc cắt sâu Ch6/Ch7.

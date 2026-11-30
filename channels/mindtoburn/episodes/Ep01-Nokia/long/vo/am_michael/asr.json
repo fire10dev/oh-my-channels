@@ -1,5 +1,45 @@
 {
- "ch00": {
+ "ch04": {
+  "wer": 0.062,
+  "errors": [
+   [
+    "mee go",
+    "migo"
+   ],
+   [
+    "n nine",
+    "n9"
+   ],
+   [
+    "n nine",
+    "n9"
+   ],
+   [
+    "mee go",
+    "migo"
+   ],
+   [
+    "n nine",
+    "n9"
+   ]
+  ],
+  "key_mismatch": {}
+ },
+ "ch05": {
+  "wer": 0.01,
+  "errors": [
+   [
+    "eelop",
+    "eilop"
+   ],
+   [
+    "eelop",
+    "eilop"
+   ]
+  ],
+  "key_mismatch": {}
+ },
+ "ch08": {
   "wer": 0.0,
   "errors": [],
   "key_mismatch": {}
