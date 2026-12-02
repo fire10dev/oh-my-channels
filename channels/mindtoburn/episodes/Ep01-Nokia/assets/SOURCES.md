@@ -15,3 +15,9 @@ Mỗi ảnh khi thêm: ghi URL trang file, tác giả, license, ngày tải vào
 
 | File | URL | Tác giả | License | Ngày |
 |---|---|---|---|---|
+| long/photos/p01_3310_blue.jpg | https://commons.wikimedia.org/wiki/File:Nokia_3310_blue.jpg | Michael Brandtner | Public domain | 2026-12-02 |
+| long/photos/p02_3310_grey.jpg | https://commons.wikimedia.org/wiki/File:Nokia_3310_grey_front.jpg | Multicherry | CC BY-SA 4.0 | 2026-12-02 |
+| long/photos/p03_3210.jpg | https://commons.wikimedia.org/wiki/File:Nokia_3210_3.jpg | Michael Brandtner | Public domain | 2026-12-02 |
+| long/photos/p04_1100.jpg | https://commons.wikimedia.org/wiki/File:Nokia_1100.JPG | Georgy90 | CC BY-SA 3.0 | 2026-12-02 |
+| long/photos/p05_nokia_hq.jpg | https://commons.wikimedia.org/wiki/File:Nokia_HQ.jpg | -Majestic- | CC BY-SA 3.0 | 2026-12-02 |
+| long/photos/p06_old_phones.jpg | https://commons.wikimedia.org/wiki/File:Collection_of_old_phones_and_PDAs.jpg | Shiny Things | CC BY 2.0 | 2026-12-02 |

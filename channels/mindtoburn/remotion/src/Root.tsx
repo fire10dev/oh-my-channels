@@ -14,5 +14,14 @@ export const RemotionRoot: React.FC = () => (
       height={1080}
       defaultProps={{data: l001 as LongData}}
     />
+    <Composition
+      id="L001-Prologue"
+      component={LongVideo}
+      durationInFrames={Math.ceil((l001 as LongData).chapters[1].start * FPS)}
+      fps={FPS}
+      width={1920}
+      height={1080}
+      defaultProps={{data: l001 as LongData}}
+    />
   </>
 );

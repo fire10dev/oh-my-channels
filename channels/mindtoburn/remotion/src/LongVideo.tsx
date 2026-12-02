@@ -3,7 +3,7 @@
 import {loadFont as loadSerif} from '@remotion/google-fonts/PlayfairDisplay';
 import {loadFont as loadSans} from '@remotion/google-fonts/Inter';
 import React from 'react';
-import {AbsoluteFill, Audio, Easing, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Easing, Img, interpolate, random, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 
 const {fontFamily: serif} = loadSerif('normal', {weights: ['600', '700'], subsets: ['latin']});
 const {fontFamily: sans} = loadSans('normal', {weights: ['400', '500', '600'], subsets: ['latin']});
@@ -232,9 +232,62 @@ const Brand: React.FC = () => (
   </Center>
 );
 
+
+// Licensed photo (Wikimedia CC/PD, see assets/SOURCES.md). Portrait shots sit on a blurred, darkened fill.
+const Photo: React.FC<{b: Beat}> = ({b}) => {
+  const f = useCurrentFrame();
+  const dur = (b.end - b.start) * FPS;
+  const t = f / Math.max(1, dur);
+  const src = staticFile(b.src);
+  const z = b.zoom ?? 'in';
+  const s = z === 'in' ? 1.0 + 0.08 * t : 1.08 - 0.08 * t;
+  const x = (b.pan ?? 0) * t * 40;
+  const side = b.items || b.text;
+  return (
+    <AbsoluteFill>
+      {b.mode === 'portrait' ? (
+        <>
+          <Img src={src} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(40px) brightness(0.35)', transform: 'scale(1.2)'}} />
+          <AbsoluteFill style={{justifyContent: 'center', alignItems: side ? 'flex-start' : 'center', paddingLeft: side ? 260 : 0}}>
+            <Img src={src} style={{height: '88%', objectFit: 'contain', transform: `scale(${s}) translateX(${x}px)`, filter: 'saturate(0.75) contrast(1.05)', boxShadow: '0 40px 120px rgba(0,0,0,0.7)'}} />
+          </AbsoluteFill>
+        </>
+      ) : (
+        <Img src={src} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${s}) translateX(${x}px)`, filter: `saturate(0.7) brightness(${b.dim ?? 0.75})`}} />
+      )}
+      {side && (
+        <AbsoluteFill style={{justifyContent: 'center', alignItems: b.mode === 'portrait' ? 'flex-end' : 'center', paddingRight: b.mode === 'portrait' ? 220 : 0}}>
+          {b.text ? (
+            <div style={{textAlign: 'center'}}>
+              <div style={{fontFamily: serif, fontWeight: 700, color: b.mode === 'portrait' ? C.ink : C.gold, fontSize: b.text.length < 8 ? 190 : 110, letterSpacing: b.text.length < 8 ? 20 : 0, opacity: useIn(10, 30), textShadow: '0 6px 40px rgba(0,0,0,0.8)'}}>{b.text}</div>
+              {b.sub && <div style={{fontFamily: sans, color: C.ink, fontSize: 48, opacity: useIn(24), textShadow: '0 4px 20px rgba(0,0,0,0.9)'}}>{b.sub}</div>}
+            </div>
+          ) : (
+            <div style={{display: 'flex', flexDirection: 'column', gap: 40}}>
+              {b.items.map((it: string, i: number) => {
+                const p = useIn(12 + i * 40);
+                return <div key={i} style={{fontFamily: serif, fontWeight: 600, color: C.ink, fontSize: 64, opacity: p, transform: `translateX(${(1 - p) * 30}px)`}}>{it}</div>;
+              })}
+            </div>
+          )}
+        </AbsoluteFill>
+      )}
+      {b.credit && <div style={{position: 'absolute', right: 40, bottom: 26, fontFamily: sans, fontSize: 20, color: 'rgba(233,228,216,0.55)'}}>{b.credit}</div>}
+    </AbsoluteFill>
+  );
+};
+
+const Grain: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', opacity: 0.07, mixBlendMode: 'overlay',
+      backgroundImage: `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' seed='${Math.floor(random(f) * 100)}'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")`}} />
+  );
+};
+
 const BEATS: Record<string, React.FC<{b: Beat}>> = {
   text: Text, title: Title, year: Year, list: List, timeline: Timeline, data: Data, quote: Quote,
-  fork: Fork, chain: Chain, bridge: Bridge, bars: Bars, ph: Placeholder, brand: Brand,
+  fork: Fork, chain: Chain, bridge: Bridge, bars: Bars, ph: Placeholder, brand: Brand, photo: Photo,
 };
 
 const ChapterTag: React.FC<{ch: Chapter}> = ({ch}) => {
@@ -276,6 +329,7 @@ export const LongVideo: React.FC<{data: LongData}> = ({data}) => {
         </React.Fragment>
       ))}
       {data.music && <Audio src={staticFile(data.music.src)} volume={data.music.gain} />}
+      <Grain />
       <AbsoluteFill style={{boxShadow: 'inset 0 0 260px rgba(0,0,0,0.75)', pointerEvents: 'none'}} />
     </AbsoluteFill>
   );

@@ -11,53 +11,75 @@
    "beats": [
     {
      "p": 0,
-     "k": "ph",
-     "label": "PHOTO NEEDED",
-     "note": "Classic Nokia handset (Wikimedia Commons, CC/PD)",
+     "k": "photo",
+     "mode": "portrait",
+     "src": "l001/photos/p01_3310_blue.jpg",
+     "zoom": "in",
+     "credit": "Nokia 3310 \u00b7 Michael Brandtner, Public domain, via Wikimedia Commons",
      "start": 0.6,
+     "end": 7.2
+    },
+    {
+     "p": 1,
+     "k": "photo",
+     "mode": "portrait",
+     "src": "l001/photos/p03_3210.jpg",
+     "zoom": "out",
+     "credit": "Nokia 3210 \u00b7 Michael Brandtner, Public domain, via Wikimedia Commons",
+     "start": 7.2,
      "end": 8.61
     },
     {
      "p": 2,
-     "k": "list",
+     "k": "photo",
+     "mode": "portrait",
+     "src": "l001/photos/p02_3310_grey.jpg",
      "items": [
-      "Survived the fall",
-      "Battery for days",
-      "A ringtone you knew"
+      "Survived the fall.",
+      "A battery for days.",
+      "A ringtone you knew."
      ],
+     "credit": "Nokia 3310 \u00b7 Multicherry, CC BY-SA 4.0, via Wikimedia Commons",
      "start": 8.61,
      "end": 19.44
     },
     {
      "p": 3,
-     "k": "text",
+     "k": "photo",
+     "mode": "portrait",
+     "src": "l001/photos/p04_1100.jpg",
      "text": "NOKIA",
      "sub": "the mobile phone brand",
+     "credit": "Nokia 1100 \u00b7 Georgy90, CC BY-SA 3.0, via Wikimedia Commons",
      "start": 19.44,
      "end": 27.45
     },
     {
      "p": 5,
-     "k": "year",
-     "year": "2011",
-     "label": "A transition it could not avoid",
+     "k": "photo",
+     "mode": "full",
+     "src": "l001/photos/p05_nokia_hq.jpg",
+     "pan": -1,
+     "dim": 0.55,
+     "text": "2011",
+     "sub": "a transition it could not avoid",
+     "credit": "Nokia HQ, Espoo \u00b7 -Majestic-, CC BY-SA 3.0, via Wikimedia Commons",
      "start": 27.45,
-     "end": 38.29
+     "end": 33.58
     },
     {
-     "p": 7,
-     "k": "text",
-     "text": "A burning platform.",
-     "sub": "",
-     "start": 38.29,
+     "p": 6,
+     "k": "ph",
+     "label": "MUSE m01 (ch\u1edd \u1ea3nh)",
+     "note": "Burning oil platform at night \u2014 prompt trong long/muse_prompts.md",
+     "start": 33.58,
      "end": 39.7
     },
     {
      "p": 8,
-     "k": "bridge",
-     "state": "intact",
-     "left": "OLD PHONES",
-     "right": "NEW FUTURE",
+     "k": "ph",
+     "label": "MUSE m02 (ch\u1edd \u1ea3nh)",
+     "note": "Unfinished bridge in fog \u2014 prompt trong long/muse_prompts.md",
      "start": 39.7,
      "end": 50.07
     },
