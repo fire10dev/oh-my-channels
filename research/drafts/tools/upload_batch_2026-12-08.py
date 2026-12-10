@@ -1,5 +1,5 @@
 import subprocess, json, re, sys, pathlib, datetime
-REPO = pathlib.Path("/Users/luan/Projects/FIRE10.DEV/REPO/oh-my-channels"); D = REPO/"research/drafts"
+REPO = pathlib.Path(__file__).resolve().parents[3]; D = REPO/"research/drafts"
 PLAN = [("rua-hoan-kiem","2026-12-08 19:00"),("hon-tro-1923","2026-12-09 12:00"),("saola-vu-quang","2026-12-09 19:00"),("ganh-da-dia","2026-12-10 12:00"),("tektite-dong-duong","2026-12-10 19:00"),("oc-eo-la-ma","2026-12-11 12:00"),("son-doong-oc-non","2026-12-11 19:00"),("bach-dang-coc-go","2026-12-12 12:00"),("krongno-lava-tube","2026-12-12 19:00"),("trang-an-ngan-bien","2026-12-13 12:00")]
 def yt(*a):
     r = subprocess.run(["node", "shared/youtube/yt.mjs", *a, "--confirm"], cwd=REPO, capture_output=True, text=True)

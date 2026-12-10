@@ -1,0 +1,7 @@
+# Giọng Việt VieNeu cho narrate.py các bản nháp (research/drafts/*/remotion/narrate.py). Python 3.12.
+# uv venv -p 3.12 shared/tts-vi/.venv && uv pip install -p shared/tts-vi/.venv -r shared/tts-vi/requirements.txt
+# Lần chạy đầu VieNeu tự tải model (cần mạng).
+vieneu==3.8.7
+numpy==2.5.5
+soundfile==0.14.0
+onnxruntime==1.32.0

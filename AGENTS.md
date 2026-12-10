@@ -45,6 +45,7 @@ Kênh: `off-limits-life` (@OffLimitsLife) · `tiny-leg-theory` (@TinyLegTheory +
 ## Media
 - **Nhạc: chỉ Flow Music (tự làm) hoặc YouTube Audio Library, mọi kênh** (owner 2026-11-29). Cấm nhạc CC/stock bên ngoài (Scott Buckley, Kevin MacLeod, Pixabay…): dù license đúng và có ghi công vẫn dính Content ID claim sai (Sentric, 5 video Rice & Empires), owner không muốn mất thời gian kháng cáo. Asset cũ `shared/library/music/scott-buckley/` không gắn vào video mới.
 - Không commit media (mp4/wav/mp3/ảnh render…): `.gitignore` gốc + của từng kênh. Media nằm cạnh code, đường dẫn ghi trong YT Hub.
+- Máy khác/agent khác: media lấy từ thư mục ASSETS (Google Drive `oh-my-channels-assets`, owner upload tay) → `python3 shared/assets/assets.py link`. Dựng thêm media → `assets.py pack` rồi báo owner upload. Chi tiết: `shared/assets/README.md`.
 - Nhạc/sfx dùng chung: `ythub asset list --kind music`; gắn vào video `ythub asset link <CODE> <ID> --role music`
   (license + dòng ghi công nằm trong asset — đưa vào mô tả video khi license đòi).
 

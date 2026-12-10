@@ -1,0 +1,11 @@
+# Media của các bản nháp: không vào git, nằm trong thư mục ASSETS (xem shared/assets/README.md)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+out/
+node_modules
+.DS_Store
+.antigravitycli/
+# Symlink public/img, public/music trỏ tương đối về ../../img, ../../music: được track (git add -f)

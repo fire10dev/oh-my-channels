@@ -25,6 +25,10 @@ for f in sorted((R / "music/yt-audio-library").glob("*.mp3")):
 for f in sorted((R / "music/flow-music-manoke").glob("*.wav")):
     rows.append([str(f.relative_to(R)), "https://www.flowmusic.app/ (song id: music/flow-music-manoke/songs.txt)", "Google Flow Music — AI-generated (user account)", "no", ""])
 
+# Music — Google Flow Music (AI, tạo cho MINDTOBURN 12/2026; *-bed-* = bản ghép lặp từ bài gốc cho từng video Long)
+for f in sorted((R / "music/flow-music-mindtoburn").glob("*.mp3")):
+    rows.append([str(f.relative_to(R)), "https://www.flowmusic.app/ (tài khoản owner, kênh MINDTOBURN)", "Google Flow Music — AI-generated (user account)", "no", ""])
+
 # Artifacts — The Met Open Access (CC0)
 m = R / "artifact/manifest.jsonl"
 if m.exists():
