@@ -1,6 +1,17 @@
 # AGENTS.md — oh-my-channels
 
-Mọi kênh YouTube của FIRE10 trong một repo. Dự án cá nhân, một máy.
+Mọi kênh YouTube của FIRE10 trong một repo. Dự án cá nhân, chạy trên nhiều máy và nhiều agent.
+
+## ⚠️ Media KHÔNG có trong git: đọc trước khi dựng hay render
+Ảnh, nhạc, giọng đọc (wav), kit footage nằm trong thư mục **ASSETS** `oh-my-channels-assets`: trên Google Drive (owner upload tay), có cùng cấu trúc đường dẫn với repo.
+1. Đầu session, nếu thiếu `img/`, `public/audio/` hoặc `public/music/`, hoặc Remotion báo 404 `staticFile`:
+   ```bash
+   export OMC_ASSETS="<đường dẫn tới oh-my-channels-assets>"; python3 shared/assets/assets.py link
+   ```
+   Lệnh này tạo symlink thư mục từ repo sang ASSETS, không xoá gì, chạy lại nhiều lần vẫn an toàn. **Không** tự tải lại ảnh, **không** sinh lại giọng đọc hay nhạc thay cho file có sẵn trong ASSETS: giọng VieNeu mỗi lần sinh ra một khác, còn nhạc Flow Music không có nguồn tải lại.
+2. Dựng thêm media: chạy `python3 shared/assets/assets.py pack` vào ASSETS, rồi ghi rõ trong báo cáo cuối "media mới cần upload: <thư mục>".
+3. Không tìm thấy ASSETS thì dừng lại và hỏi owner. Không render với media thiếu hoặc media thay thế.
+Chi tiết: `shared/assets/README.md`.
 
 ## Bố cục
 | Thư mục | Nội dung |
@@ -45,7 +56,6 @@ Kênh: `off-limits-life` (@OffLimitsLife) · `tiny-leg-theory` (@TinyLegTheory +
 ## Media
 - **Nhạc: chỉ Flow Music (tự làm) hoặc YouTube Audio Library, mọi kênh** (owner 2026-11-29). Cấm nhạc CC/stock bên ngoài (Scott Buckley, Kevin MacLeod, Pixabay…): dù license đúng và có ghi công vẫn dính Content ID claim sai (Sentric, 5 video Rice & Empires), owner không muốn mất thời gian kháng cáo. Asset cũ `shared/library/music/scott-buckley/` không gắn vào video mới.
 - Không commit media (mp4/wav/mp3/ảnh render…): `.gitignore` gốc + của từng kênh. Media nằm cạnh code, đường dẫn ghi trong YT Hub.
-- Máy khác/agent khác: media lấy từ thư mục ASSETS (Google Drive `oh-my-channels-assets`, owner upload tay) → `python3 shared/assets/assets.py link`. Dựng thêm media → `assets.py pack` rồi báo owner upload. Chi tiết: `shared/assets/README.md`.
 - Nhạc/sfx dùng chung: `ythub asset list --kind music`; gắn vào video `ythub asset link <CODE> <ID> --role music`
   (license + dòng ghi công nằm trong asset — đưa vào mô tả video khi license đòi).
 
