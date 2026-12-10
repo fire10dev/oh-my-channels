@@ -1,0 +1,158 @@
+{
+ "voice": "Thiện Minh",
+ "say": {
+  "Homo sapiens": "Hô mô xa pi en",
+  "Homo erectus": "Hô mô ê réc tút",
+  "Homo": "Hô mô",
+  "Pangaea": "Pan gia",
+  "Copernicus": "Cô péc ních",
+  "Galileo": "Ga li lê ô",
+  "Darwin": "Đác uyn",
+  "Galápagos": "Ga la pa gốt",
+  "Tyrannosaurus": "Ti ra nô xô rút",
+  "Stegosaurus": "Xtê gô xô rút",
+  "T. rex": "Ti réc",
+  "Oldowan": "Ôn đô oan",
+  "Nyayanga": "Nhai an ga",
+  "Paranthropus": "Pa ran trô pút",
+  "Wonderwerk": "Uân đơ véc",
+  "stromatolite": "xtrô ma tô lai",
+  "zircon": "ziếc con",
+  "Neanderthal": "Nê an đéc tan",
+  "Beagle": "Bi gồ",
+  "Cambri": "Cam bri",
+  "pyrit": "pi rít",
+  "MINDTOBURN": "Mai tu bơn",
+  "Kenya": "Kê nia",
+  "Ethiopia": "Ê ti ô pi a",
+  "kilômét": "ki lô mét",
+  "4,54": "bốn phẩy năm tư",
+  "3,48": "ba phẩy bốn tám",
+  "2,4": "hai phẩy bốn",
+  "2,9": "hai phẩy chín",
+  "2,8": "hai phẩy tám",
+  "99,9": "chín mươi chín phẩy chín",
+  "%": " phần trăm",
+  "4,4": "bốn phẩy bốn",
+  "Jack Hills": "Giắc Hin",
+  "Dmanisi": "Đờ ma ni xi",
+  "Java": "Gia va",
+  "Denisova": "Đê ni xô va",
+  "Gruzia": "Gru di a",
+  "GẦN ĐÚNG": "gần đúng",
+  "ĐÚNG": "đúng",
+  "SAI": "sai"
+ },
+ "extra": {
+  "11": 0.5,
+  "17": 0.5,
+  "22": 0.5,
+  "27": 0.5,
+  "32": 0.5,
+  "38": 0.5,
+  "47": 0.5,
+  "46": 0.8,
+  "48": 0.8,
+  "51": 3.5,
+  "1": 0.1,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.2,
+  "5": 0.6
+ },
+ "chapters": [
+  {
+   "from": 1,
+   "title": "Một bài hát ra tòa"
+  },
+  {
+   "from": 6,
+   "title": "Phiên xử 1: Bé nhỏ giữa vũ trụ"
+  },
+  {
+   "from": 12,
+   "title": "Phiên xử 2: Biển và cát"
+  },
+  {
+   "from": 18,
+   "title": "Phiên xử 3: Hóa đá bên nhau"
+  },
+  {
+   "from": 23,
+   "title": "Phiên xử 4: Lửa"
+  },
+  {
+   "from": 28,
+   "title": "Phiên xử 5: Thời đồ đá"
+  },
+  {
+   "from": 33,
+   "title": "Phiên xử 6: Darwin và nỗi cô đơn"
+  },
+  {
+   "from": 39,
+   "title": "Phán quyết: Hai triệu năm"
+  },
+  {
+   "from": 48,
+   "title": "Bảng điểm"
+  }
+ ],
+ "scenes": [
+  "Tòa khoa học, / phiên đặc biệt. // Bị cáo: / một bài hát.",
+  "Tội danh: / nhét cả vũ trụ, / biển cả, / lửa, / thời đồ đá / và Darwin / vào một bài hát buồn.",
+  "Nặng nhất: / khai man tuổi. // Bài hát bảo loài người có mặt hai triệu năm. // Giám định: / có người thật, / nhưng không phải bạn. // Vậy họ là ai? / Và bạn / bao nhiêu tuổi?",
+  "Bình tĩnh. // Tòa này xử cho vui thôi, / không ai bị bắt. / Bài hát là Hai Triệu Năm của Đen và Biên, / ta chỉ chấm điểm.",
+  "Mỗi ý trong bài / nhận một con dấu: / ĐÚNG, / GẦN ĐÚNG, / hoặc SAI.",
+  "Phiên xử thứ nhất. // Bài hát nói rằng ta bé nhỏ, / lạc lõng giữa vũ trụ mênh mông.",
+  "Con người không phải lúc nào cũng nghĩ vậy. / Suốt hàng nghìn năm, / ta tin Trái Đất đứng yên ở trung tâm, / và mọi thứ quay quanh mình.",
+  "Năm 1543, / Copernicus xuất bản cuốn sách đặt Mặt Trời vào trung tâm. // Trái Đất bị giáng chức lần đầu: / từ cái rốn vũ trụ, / xuống hành tinh thứ ba.",
+  "Năm 1610, / Galileo chĩa kính thiên văn lên Sao Mộc, / và thấy những mặt trăng quay quanh nó, / chứ không quay quanh ta.",
+  "Còn về thời gian thì sao? // Nếu dồn cả tuổi Trái Đất vào đúng một cuốn lịch, / thì toàn bộ lịch sử có chữ viết / chỉ dài bằng màn đếm ngược đêm giao thừa.",
+  "Bé về không gian, / bé cả về thời gian. // Phiên xử một: / ĐÚNG. // Nếu có phóng đại, / thì bài hát còn nói giảm đi.",
+  "Phiên xử thứ hai. // Bài hát nói biển, / sóng và cát / được bồi đắp qua hàng triệu năm.",
+  "Hãy quay về lúc Trái Đất mới ra đời, / hơn bốn tỷ rưỡi năm trước. // Không có biển xanh. / Chỉ có dung nham, / núi lửa, / và đá từ vũ trụ lao xuống.",
+  "Thứ lâu đời nhất còn sót lại từ thời đó / là vài hạt tinh thể còn nhỏ hơn hạt cát, / nằm ở miền Tây nước Úc: / già hơn bốn tỷ năm, chưa từng kêu mỏi.",
+  "Rồi Trái Đất nguội dần. / Hơi nước ngưng lại, / và đại dương phủ gần hết hành tinh.",
+  "Trong nước, / những thảm vi khuẩn bẫy cát bùn, / dày lên từng lớp mỏng một, / như chiếc bánh lớp làm chậm nhất thế giới. // Chiếc bánh lâu đời nhất còn lại: / khoảng ba tỷ rưỡi năm.",
+  "Vậy biển và cát không được bồi qua vài triệu năm, / mà qua vài tỷ năm. // Phiên xử hai: / GẦN ĐÚNG. / Ý thì đúng, / chỉ thiếu ba số không.",
+  "Phiên xử thứ ba, / và là phiên lãng mạn nhất. // Bài hát mơ được nằm lại bên người thương, / thành dấu vết trong đá.",
+  "Nghe thì đẹp. / Nhưng trở thành hóa thạch gần như là trúng xổ số. // Hơn 99,9% các loài từng sống trên Trái Đất / đã tuyệt chủng, / và đa số không để lại một mẩu xương nào.",
+  "Muốn thành hóa thạch, / xác phải bị vùi thật nhanh trong bùn, / không bị ăn, / không bị mục. // Rồi hàng triệu năm sau, / lớp đá ấy còn phải trồi lên / đúng chỗ có người đi tìm.",
+  "Ngay cả khủng long cũng chẳng được nằm cạnh nhau. / Khủng long gai lưng và khủng long bạo chúa cách nhau hơn bảy mươi lăm triệu năm. // Ông bạo chúa sống gần thời của bạn / hơn là gần ông gai lưng.",
+  "Phiên xử ba: / GẦN ĐÚNG. / Hóa thạch có thật, / nhưng cơ hội cho hai người là cực nhỏ. // Muốn lưu kỷ niệm, / chụp ảnh rẻ hơn.",
+  "Phiên xử thứ tư. // Bài hát đặt thời điểm con người biết dùng lửa / cạnh lúc gặp được một người để thương.",
+  "Lửa là có thật, / và rất xưa. // Dấu vết dùng lửa sớm nhất được nhiều nhà khoa học chấp nhận / nằm trong một hang đá ở Nam Phi, / khoảng một triệu năm trước, / có thể sớm hơn.",
+  "Còn tự nhóm lửa theo ý muốn, / bằng cách đập đá cho tóe lửa, / thì bằng chứng chắc chắn sớm nhất / chỉ khoảng bốn trăm nghìn năm trước, / ở một khu cắm trại cổ bên nước Anh.",
+  "Lửa nấu chín thức ăn, / sưởi ấm, / đuổi thú dữ. // Và tạo ra thứ giải trí buổi tối đầu tiên: / ngồi quanh đống lửa / và kể chuyện.",
+  "Phiên xử bốn: / ĐÚNG. / Kèm một chú thích nhỏ. // Người tìm ra lửa là họ hàng của ta, / không phải ta. / Buổi tiệc nướng đầu tiên / không có vị khách nào là loài người chúng ta.",
+  "Phiên xử thứ năm. // Bài hát nhắc tới thời kỳ đồ đá, / như một chương trong câu chuyện hai triệu năm của loài người.",
+  "Thời đồ đá bắt đầu bằng những con dao đá thô sơ nhất: / đập hòn đá này vào hòn đá kia, / lấy một cạnh sắc.",
+  "Bộ lâu đời nhất được biết, / gần ba triệu năm, / ở Kenya, / nằm cạnh răng của một người họ hàng xa, / răng to, hàm khỏe, / và không phải ông bà trực tiếp của ta.",
+  "Và kiểu dao đá này được dùng hơn một triệu năm, / gần như không đổi mẫu. // Không chiếc điện thoại nào bền được như thế.",
+  "Tức là thời đồ đá / dài hơn cả hai triệu năm, / và bắt đầu trước cả khi họ nhà người xuất hiện. // Phiên xử năm: / SAI. // Nếu trái tim ai đó thật sự là thời đồ đá, / bạn sẽ phải chờ lâu hơn cả tựa bài hát.",
+  "Phiên xử thứ sáu. // Bài hát gọi tên Darwin, / như thể tiến hóa đưa con người tới chỗ lẻ loi.",
+  "Năm 1859, / Darwin xuất bản Nguồn gốc các loài: / mọi sinh vật đều là họ hàng, / chia nhánh dần theo kiểu ai hợp cảnh thì ở lại.",
+  "Những chú chim sẻ trên một quần đảo xa, / mỏ to nhỏ khác nhau theo thức ăn, / nay là ví dụ kinh điển. // Dù lúc thu mẫu, / Darwin chưa nhận ra chúng quan trọng thế nào.",
+  "Và điểm mấu chốt: / tiến hóa không phải cái thang, / cũng không có đích đến. // Nó là một cái cây phân nhánh. / Không nhánh nào tiến hóa để làm gì cả.",
+  "Còn loài người thì sống sót nhờ đi theo nhóm: / ngồi chung quanh lửa, / chia nhau mảnh đá sắc. // Ta từng sống cùng thời với vài loài người anh em, / và thân nhau tới mức / một chút gen của họ vẫn còn trong nhiều người hôm nay.",
+  "Phiên xử sáu: / SAI về khoa học. / Còn về cảm xúc, / tòa không có thẩm quyền. // Loài người sinh ra để sống theo bầy. / Bằng chứng: / ta vẫn nhắn tin cho nhau lúc hai giờ sáng.",
+  "Và giờ là câu hỏi lớn nhất. // Hai triệu năm. / Con số trên tựa bài / có đúng không?",
+  "Quay lại cuốn lịch một năm. / Nửa đêm một tháng một: / Trái Đất ra đời. / Cuối tháng ba: / vi khuẩn làm bánh lớp. / Giữa tháng mười hai: / khủng long. / Tối hai mươi sáu: / tiểu hành tinh rơi.",
+  "Và hai triệu năm trước / rơi vào khoảng tám giờ tối, / ngày ba mươi mốt tháng mười hai.",
+  "Đó là thời của họ nhà người, / những người anh em cổ, / như người đứng thẳng.",
+  "Người đứng thẳng có dáng người khá giống ta, / và là loài người đầu tiên khăn gói rời châu Phi: / đi tới tận Gruzia, / rồi tới đảo Java bên Indonesia.",
+  "Họ nhà người còn già hơn nữa. / Mẫu hàm lâu đời nhất, / ở Ethiopia, / gần ba triệu năm.",
+  "Còn loài người hiện đại, / chính là bạn, / chỉ xuất hiện khoảng ba trăm nghìn năm trước, / ở châu Phi. // Trên cuốn lịch: / mười một giờ hai mươi lăm phút đêm, / ba mươi lăm phút trước giao thừa.",
+  "Phán quyết: / GẦN ĐÚNG. // Hai triệu năm đúng với họ nhà người, / nhưng sai với bạn. / Bạn trẻ hơn gần bảy lần.",
+  "Nên nếu nỗi cô đơn ấy thật sự đã hai triệu năm tuổi, / thì nó không phải của bạn. // Nó là tài sản thừa kế, / từ các cụ người đứng thẳng.",
+  "Tổng kết bảng điểm: / hai ĐÚNG, / ba GẦN ĐÚNG, / hai SAI.",
+  "Nhưng một bài hát đâu cần chấm bằng thước của nhà địa chất. // Nó chỉ cần làm ta tò mò: / ngẩng lên trời, / cúi xuống đá, / và hỏi: / mình từ đâu tới.",
+  "Ta chỉ là một nhánh nhỏ trên cây sự sống. // Nhưng là nhánh duy nhất / biết viết bài hát về chuyện đó, / và biết kiểm chứng nó.",
+  "Còn bạn chấm bài hát mấy điểm trên mười? // Viết vào bình luận nhé. / Đây là MINDTOBURN."
+ ],
+ "skip": [
+  2,
+  5
+ ]
+}

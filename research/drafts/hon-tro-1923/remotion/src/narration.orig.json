@@ -1,0 +1,271 @@
+[
+ {
+  "id": 1,
+  "audio": "audio/s01.wav",
+  "duration": 5.969,
+  "phrases": [
+   {
+    "text": "Năm một chín hai ba,",
+    "start": 0.15,
+    "end": 1.1
+   },
+   {
+    "text": "biển Việt Nam mọc lên một hòn đảo mới",
+    "start": 1.4,
+    "end": 3.195
+   },
+   {
+    "text": "Vài tháng sau,",
+    "start": 3.995,
+    "end": 4.746
+   },
+   {
+    "text": "nó biến mất",
+    "start": 5.046,
+    "end": 5.519
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "audio": "audio/s02.wav",
+  "duration": 6.355,
+  "phrases": [
+   {
+    "text": "Ngày mùng hai tháng ba,",
+    "start": 0.15,
+    "end": 1.164
+   },
+   {
+    "text": "một tàu hơi nước Nhật Bản,",
+    "start": 1.464,
+    "end": 2.734
+   },
+   {
+    "text": "thấy cột khói trắng bốc lên giữa biển,",
+    "start": 3.034,
+    "end": 4.736
+   },
+   {
+    "text": "gần đảo Phú Quý",
+    "start": 5.037,
+    "end": 5.905
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "audio": "audio/s03.wav",
+  "duration": 6.257,
+  "phrases": [
+   {
+    "text": "Thuyền trưởng tưởng có tàu đang cháy,",
+    "start": 0.15,
+    "end": 1.729
+   },
+   {
+    "text": "liền lao tới cứu",
+    "start": 2.029,
+    "end": 3.018
+   },
+   {
+    "text": "Tới nơi mới biết:",
+    "start": 3.818,
+    "end": 4.633
+   },
+   {
+    "text": "đó là núi lửa",
+    "start": 4.933,
+    "end": 5.807
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "audio": "audio/s04.wav",
+  "duration": 5.138,
+  "phrases": [
+   {
+    "text": "Một ngọn núi lửa dưới đáy biển đang phun",
+    "start": 0.15,
+    "end": 2.144
+   },
+   {
+    "text": "Cột hơi nước bốc cao hơn hai nghìn mét",
+    "start": 2.944,
+    "end": 4.688
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "audio": "audio/s05.wav",
+  "duration": 5.038,
+  "phrases": [
+   {
+    "text": "Tro và xỉ chất chồng lên nhau,",
+    "start": 0.15,
+    "end": 1.689
+   },
+   {
+    "text": "nhô khỏi mặt nước,",
+    "start": 1.989,
+    "end": 2.844
+   },
+   {
+    "text": "thành một hòn đảo hình móng ngựa",
+    "start": 3.144,
+    "end": 4.588
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "audio": "audio/s06.wav",
+  "duration": 5.277,
+  "phrases": [
+   {
+    "text": "Một tuần sau,",
+    "start": 0.15,
+    "end": 0.933
+   },
+   {
+    "text": "một tàu chiến Anh đi ngang,",
+    "start": 1.233,
+    "end": 2.584
+   },
+   {
+    "text": "đã đo và ghi lại hình dáng hòn đảo",
+    "start": 2.884,
+    "end": 4.827
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "audio": "audio/s07.wav",
+  "duration": 5.513,
+  "phrases": [
+   {
+    "text": "Đảo dài hơn bốn trăm mét,",
+    "start": 0.15,
+    "end": 1.434
+   },
+   {
+    "text": "cao khoảng ba mươi mét",
+    "start": 1.734,
+    "end": 2.675
+   },
+   {
+    "text": "Người Pháp đặt tên là đảo Tro",
+    "start": 3.475,
+    "end": 5.063
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "audio": "audio/s08.wav",
+  "duration": 3.741,
+  "phrases": [
+   {
+    "text": "Cách đó gần bốn cây số,",
+    "start": 0.15,
+    "end": 1.593
+   },
+   {
+    "text": "còn mọc thêm một đảo nhỏ nữa",
+    "start": 1.893,
+    "end": 3.291
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "audio": "audio/s09.wav",
+  "duration": 4.186,
+  "phrases": [
+   {
+    "text": "Nhưng đảo chỉ là tro và xỉ rời rạc,",
+    "start": 0.15,
+    "end": 2.126
+   },
+   {
+    "text": "chưa kịp kết thành đá cứng",
+    "start": 2.426,
+    "end": 3.736
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "audio": "audio/s10.wav",
+  "duration": 8.312,
+  "phrases": [
+   {
+    "text": "Tháng năm,",
+    "start": 0.15,
+    "end": 0.644
+   },
+   {
+    "text": "núi lửa ngừng phun",
+    "start": 0.944,
+    "end": 1.937
+   },
+   {
+    "text": "Sóng đánh tan dần,",
+    "start": 2.737,
+    "end": 3.748
+   },
+   {
+    "text": "và đến tháng chín,",
+    "start": 4.048,
+    "end": 5.023
+   },
+   {
+    "text": "hòn đảo chìm hẳn,",
+    "start": 5.323,
+    "end": 6.126
+   },
+   {
+    "text": "nằm dưới mặt nước hai mươi mét",
+    "start": 6.426,
+    "end": 7.862
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "audio": "audio/s11.wav",
+  "duration": 3.745,
+  "phrases": [
+   {
+    "text": "Đó là lần núi lửa phun gần đây nhất được ghi nhận ở Việt Nam",
+    "start": 0.15,
+    "end": 3.295
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "audio": "audio/s12.wav",
+  "duration": 6.153,
+  "phrases": [
+   {
+    "text": "Ngọn núi lửa ấy vẫn nằm dưới biển đến hôm nay",
+    "start": 0.15,
+    "end": 2.667
+   },
+   {
+    "text": "Nếu đảo mọc lại,",
+    "start": 3.467,
+    "end": 4.309
+   },
+   {
+    "text": "bạn có ra xem không?",
+    "start": 4.609,
+    "end": 5.703
+   }
+  ]
+ }
+]

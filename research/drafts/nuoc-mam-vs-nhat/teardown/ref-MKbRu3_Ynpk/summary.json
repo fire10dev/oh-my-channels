@@ -1,0 +1,23 @@
+{
+ "video": "/private/tmp/claude-502/s/420991802591/scratchpad/ref/v_MKbRu3_Ynpk/video.mp4",
+ "fps": 23.976023976023978,
+ "frames": 11564,
+ "seconds": 482.32,
+ "shots": 124,
+ "cuts_per_min": 15.3,
+ "shot_median": 3.29,
+ "shot_p10": 2.04,
+ "shot_p90": 6.04,
+ "pct_push_in": 16.9,
+ "pct_static": 9.7,
+ "pct_pan_over_100px": 20.2,
+ "method": "v2-orb-phase",
+ "pct_push_in_flow": 45.2,
+ "pct_pan_over_100px_flow": 60.5,
+ "audio": {
+  "lufs_i": -19.5,
+  "lra": 7.4,
+  "true_peak": 0.0,
+  "silences_over_0.3s": 3
+ }
+}

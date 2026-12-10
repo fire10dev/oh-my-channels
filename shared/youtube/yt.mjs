@@ -4,6 +4,8 @@
 //   node shared/youtube/yt.mjs auth   <channel>     # once per channel: consent in the browser, pick that channel's Brand Account
 //   node shared/youtube/yt.mjs whoami <channel>     # channels.list mine=true → real channel name + id
 //   node shared/youtube/yt.mjs upload <channel> --file x.mp4 --meta x.json (--private | --now | --at "YYYY-MM-DD HH:MM") [--confirm]
+//   node shared/youtube/yt.mjs captions <channel> --video ID --file x.srt --lang vi [--confirm]     # captions.insert (needs youtube.force-ssl)
+//   node shared/youtube/yt.mjs localize <channel> --video ID --lang en --meta en.json [--default vi] [--confirm]  # title/description translation
 //
 // Without --confirm nothing is uploaded (dry run). Upload prints one line: SUMMARY <channel> <url|-> <status>.
 // Secrets live outside the repo: $YT_CONFIG_DIR or ~/.config/oh-my-channels/youtube/
@@ -16,6 +18,12 @@ import http from 'node:http';
 import crypto from 'node:crypto';
 import {execFile} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import dns from 'node:dns';
+import net from 'node:net';
+
+// This Mac: undici fetch times out on Google's IPv6/first address (curl works). Prefer IPv4, give each address 2 s.
+dns.setDefaultResultOrder('ipv4first');
+net.setDefaultAutoSelectFamilyAttemptTimeout(2000);
 
 export const SCOPES = [
   'https://www.googleapis.com/auth/youtube.upload',
@@ -34,7 +42,7 @@ export function parseArgs(argv) {
   for (let i = 0; i < rest.length; i++) {
     const m = rest[i].match(/^--(.+)$/);
     if (!m) continue;
-    if (['file', 'meta', 'at'].includes(m[1])) opts[m[1]] = rest[++i];
+    if (['file', 'meta', 'at', 'video', 'lang', 'default'].includes(m[1])) opts[m[1]] = rest[++i];
     else flags[m[1]] = true;
   }
   return {cmd, channel, flags, opts};
@@ -179,7 +187,61 @@ export async function uploadVideo({file, body, accessToken: at, fetch: f = fetch
 }
 
 const USAGE = `usage: yt.mjs auth <channel> [--no-open] | whoami <channel> |
-       upload <channel> --file x.mp4 --meta x.json (--private | --now | --at "YYYY-MM-DD HH:MM") [--confirm]`;
+       upload <channel> --file x.mp4 --meta x.json (--private | --now | --at "YYYY-MM-DD HH:MM") [--confirm] |
+       captions <channel> --video ID --file x.srt --lang vi [--confirm] |
+       localize <channel> --video ID --lang en --meta en.json [--default vi] [--confirm]`;
+
+// ---------- captions + localizations (need the youtube / youtube.force-ssl scopes: re-run auth if missing) ----------
+export function captionBody({videoId, language, srt, boundary}) {
+  const meta = JSON.stringify({snippet: {videoId, language, name: '', isDraft: false}});
+  return Buffer.concat([
+    Buffer.from(`--${boundary}\r\ncontent-type: application/json; charset=UTF-8\r\n\r\n${meta}\r\n--${boundary}\r\ncontent-type: application/octet-stream\r\n\r\n`),
+    srt,
+    Buffer.from(`\r\n--${boundary}--`),
+  ]);
+}
+
+export function localizedSnippet(cur, {lang, title, description, defaultLanguage}) {
+  const snippet = {title: cur.snippet.title, description: cur.snippet.description, categoryId: cur.snippet.categoryId, defaultLanguage: cur.snippet.defaultLanguage || defaultLanguage};
+  if (cur.snippet.tags) snippet.tags = cur.snippet.tags;
+  return {id: cur.id, snippet, localizations: {...(cur.localizations || {}), [lang]: {title, description}}};
+}
+
+async function api(at, url, init = {}) {
+  const r = await fetch(url, {...init, headers: {authorization: `Bearer ${at}`, ...(init.headers || {})}});
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(`${r.status}: ${j.error?.message || JSON.stringify(j).slice(0, 300)}`);
+  return j;
+}
+
+async function captionsCmd(channel, {video, file, lang}, confirm) {
+  if (!video || !file || !lang) throw new Error('captions needs --video --file --lang');
+  const srt = fs.readFileSync(file);
+  const at = await accessToken(channel);
+  const existing = await api(at, `https://www.googleapis.com/youtube/v3/captions?part=snippet&videoId=${video}`);
+  const same = (existing.items || []).filter((c) => c.snippet.language === lang);
+  if (!confirm) return `DRY-RUN captions ${lang} ${path.basename(file)} → ${video}; existing ${lang} tracks: ${same.length}; add --confirm`;
+  const boundary = crypto.randomBytes(12).toString('hex');
+  const j = await api(at, 'https://www.googleapis.com/upload/youtube/v3/captions?part=snippet&uploadType=multipart', {
+    method: 'POST', headers: {'content-type': `multipart/related; boundary=${boundary}`}, body: captionBody({videoId: video, language: lang, srt, boundary}),
+  });
+  log('captions', channel, video, lang, j.id);
+  return `captions ${lang} uploaded (${j.id})${same.length ? `; note: ${same.length} older ${lang} track(s) still exist` : ''}`;
+}
+
+async function localizeCmd(channel, {video, lang, meta, default: def = 'vi'}, confirm) {
+  if (!video || !lang || !meta) throw new Error('localize needs --video --lang --meta');
+  const m = JSON.parse(fs.readFileSync(meta, 'utf8'));
+  if (!m.title || typeof m.description !== 'string' || /[<>]/.test(m.title + m.description) || [...m.title].length > 100) throw new Error('meta needs title (≤100, no < >) and description');
+  const at = await accessToken(channel);
+  const cur = (await api(at, `https://www.googleapis.com/youtube/v3/videos?part=snippet,localizations&id=${video}`)).items?.[0];
+  if (!cur) throw new Error(`video ${video} not found on this channel`);
+  const body = localizedSnippet(cur, {lang, title: m.title, description: m.description, defaultLanguage: def});
+  if (!confirm) return `DRY-RUN localize ${video} ${lang}: "${m.title}" (default language ${body.snippet.defaultLanguage}); add --confirm`;
+  await api(at, 'https://www.googleapis.com/youtube/v3/videos?part=snippet,localizations', {method: 'PUT', headers: {'content-type': 'application/json'}, body: JSON.stringify(body)});
+  log('localize', channel, video, lang);
+  return `localized ${video} ${lang}: "${m.title}"`;
+}
 
 async function main(argv) {
   const {cmd, channel, flags, opts} = parseArgs(argv);
@@ -188,6 +250,16 @@ async function main(argv) {
     const list = await whoami(channel);
     if (!list.length) console.log(`${channel}: token has no YouTube channel`);
     for (const c of list) console.log(`${channel}\t${c.title}\t${c.id}\t${c.handle || ''}`);
+    return;
+  }
+  if (cmd === 'captions' || cmd === 'localize') {
+    try {
+      console.log(`SUMMARY ${channel} ${await (cmd === 'captions' ? captionsCmd : localizeCmd)(channel, opts, !!flags.confirm)}`);
+    } catch (e) {
+      log('ERROR', e.stack || e.message);
+      console.log(`SUMMARY ${channel} FAIL ${e.message}${/insufficient|scope|403/i.test(e.message) ? ` — token lacks scope, run: node shared/youtube/yt.mjs auth ${channel}` : ''}`);
+      process.exitCode = 2;
+    }
     return;
   }
   if (cmd !== 'upload' || !channel || !opts.file || !opts.meta || !(flags.private || flags.now || opts.at)) {

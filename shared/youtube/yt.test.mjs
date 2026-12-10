@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {
-  parseArgs, validateMeta, parseAt, buildBody, authUrl, tokenFile, saveToken, readToken, uploadVideo, SCOPES,
+  parseArgs, validateMeta, parseAt, buildBody, authUrl, tokenFile, saveToken, readToken, uploadVideo, SCOPES, captionBody, localizedSnippet,
 } from './yt.mjs';
 
 const meta = {
@@ -122,4 +122,19 @@ test('uploadVideo: init error surfaces status + body', async () => {
   fs.writeFileSync(file, 'x');
   const fakeFetch = async () => new Response('{"error":{"message":"quotaExceeded"}}', {status: 403});
   await assert.rejects(uploadVideo({file, body: {}, accessToken: 'AT', fetch: fakeFetch}), /init 403.*quotaExceeded/);
+});
+
+test('captionBody wraps json + srt in multipart/related', () => {
+  const b = captionBody({videoId: 'abc', language: 'en', srt: Buffer.from('1\n00:00:00,000 --> 00:00:01,000\nHi\n'), boundary: 'XX'}).toString();
+  assert.match(b, /^--XX\r\ncontent-type: application\/json/);
+  assert.match(b, /"videoId":"abc","language":"en"/);
+  assert.match(b, /Hi\n\r\n--XX--$/);
+});
+
+test('localizedSnippet keeps snippet, sets default language, merges localizations', () => {
+  const cur = {id: 'v', snippet: {title: 'T', description: 'D', categoryId: '27', tags: ['a']}, localizations: {fr: {title: 'F', description: 'f'}}};
+  const b = localizedSnippet(cur, {lang: 'en', title: 'E', description: 'e', defaultLanguage: 'vi'});
+  assert.deepEqual(b.snippet, {title: 'T', description: 'D', categoryId: '27', defaultLanguage: 'vi', tags: ['a']});
+  assert.deepEqual(Object.keys(b.localizations), ['fr', 'en']);
+  assert.equal(localizedSnippet({...cur, snippet: {...cur.snippet, defaultLanguage: 'en'}}, {lang: 'en', title: 'E', description: 'e', defaultLanguage: 'vi'}).snippet.defaultLanguage, 'en');
 });

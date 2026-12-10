@@ -1,0 +1,153 @@
+{
+ "voice": "Thiện Minh",
+ "say": {
+  "Homo sapiens": "Hô mô xa pi en",
+  "Homo erectus": "Hô mô ê réc tút",
+  "Homo": "Hô mô",
+  "Pangaea": "Pan gia",
+  "Copernicus": "Cô péc ních",
+  "Galileo": "Ga li lê ô",
+  "Darwin": "Đác uyn",
+  "Galápagos": "Ga la pa gốt",
+  "Tyrannosaurus": "Ti ra nô xô rút",
+  "Stegosaurus": "Xtê gô xô rút",
+  "T. rex": "Ti réc",
+  "Oldowan": "Ôn đô oan",
+  "Nyayanga": "Nhai an ga",
+  "Paranthropus": "Pa ran trô pút",
+  "Wonderwerk": "Uân đơ véc",
+  "stromatolite": "xtrô ma tô lai",
+  "zircon": "ziếc con",
+  "Neanderthal": "Nê an đéc tan",
+  "Beagle": "Bi gồ",
+  "Cambri": "Cam bri",
+  "pyrit": "pi rít",
+  "MINDTOBURN": "Mai tu bơn",
+  "Kenya": "Kê nia",
+  "Ethiopia": "Ê ti ô pi a",
+  "kilômét": "ki lô mét",
+  "4,54": "bốn phẩy năm tư",
+  "3,48": "ba phẩy bốn tám",
+  "2,4": "hai phẩy bốn",
+  "2,9": "hai phẩy chín",
+  "2,8": "hai phẩy tám",
+  "99,9": "chín mươi chín phẩy chín",
+  "%": " phần trăm"
+ },
+ "extra": {
+  "3": 1.2,
+  "6": 0.4,
+  "11": 0.4,
+  "14": 0.4,
+  "22": 0.4,
+  "28": 0.4,
+  "33": 0.4,
+  "37": 0.4,
+  "42": 0.5,
+  "50": 0.5,
+  "55": 3.5
+ },
+ "chapters": [
+  {
+   "from": 1,
+   "title": "Hai triệu năm là bao lâu?"
+  },
+  {
+   "from": 4,
+   "title": "Trái Đất lúc mới sinh"
+  },
+  {
+   "from": 7,
+   "title": "Sự sống đầu tiên"
+  },
+  {
+   "from": 12,
+   "title": "Cây, không phải cái thang"
+  },
+  {
+   "from": 15,
+   "title": "Lục địa trôi, khủng long lên ngôi"
+  },
+  {
+   "from": 23,
+   "title": "Lửa và đá"
+  },
+  {
+   "from": 29,
+   "title": "Hai lần bị giáng chức"
+  },
+  {
+   "from": 34,
+   "title": "Chỉ là một nhánh"
+  },
+  {
+   "from": 38,
+   "title": "Lịch sử Trái Đất trong một năm"
+  },
+  {
+   "from": 43,
+   "title": "Hai triệu năm của ai?"
+  },
+  {
+   "from": 51,
+   "title": "Về lại hành tinh xanh"
+  }
+ ],
+ "scenes": [
+  "Hai triệu năm. / Nghe như vô tận, / đúng không?",
+  "Nhưng nếu gói cả lịch sử Trái Đất vào một năm, / thì hai triệu năm... // chỉ là chưa đầy bốn tiếng cuối cùng của đêm giao thừa.",
+  "Có một bài hát Việt tên là Hai Triệu Năm. / Hôm nay ta không hát. // Ta đi kiểm tra con số đó, / từ lúc Trái Đất còn chưa có ai để hát.",
+  "Khoảng 4,54 tỷ năm trước, / Trái Đất ra đời. // Và nó không hề xanh.",
+  "Bề mặt là dung nham nóng chảy, / núi lửa khắp nơi, / đá từ vũ trụ lao xuống liên tục. // Các nhà địa chất đặt tên thời kỳ này theo vị thần cai quản địa ngục.",
+  "Thứ lâu đời nhất còn sót lại từ Trái Đất thời đó / là vài tinh thể zircon nhỏ hơn hạt cát, / tìm thấy ở Tây Úc. // Không có ai than nóng, / vì chưa có ai cả.",
+  "Rồi Trái Đất nguội dần. / Hơi nước ngưng lại, / và đại dương phủ gần hết hành tinh.",
+  "Ở đâu đó trong nước, / sự sống bắt đầu. // Bắt đầu thế nào? / Thành thật mà nói, / khoa học vẫn chưa biết chắc.",
+  "Bằng chứng trực tiếp lâu đời nhất là stromatolite, / 3,48 tỷ năm tuổi, / ở Tây Úc. // Đó là những thảm vi khuẩn, / bẫy cát bùn, / dày lên từng lớp một.",
+  "Hóa thạch của sự sống đầu tiên / trông giống như... / một tảng đá. // Vì nó đúng là đá.",
+  "Gần ba tỷ năm tiếp theo, / sự sống chủ yếu là đơn bào. // Sinh sản bằng cách đơn giản nhất: / tự chia đôi. // Không cần hẹn hò, / không cần quà.",
+  "Và đây là chỗ nhiều người hình dung sai. // Tiến hóa không phải cái thang, / kiểu con khỉ đứng thẳng dần lên thành người.",
+  "Nó là một cái cây. // Mọi sinh vật sống hôm nay, / từ vi khuẩn tới bạn, / đều mọc ra từ cùng một gốc.",
+  "Con người không tiến hóa từ con tinh tinh trong sở thú. / Hai bên là họ hàng, / chung một tổ tiên sống khoảng năm đến mười ba triệu năm trước. // Họ hàng xa thôi, / đừng giận.",
+  "Trong lúc cây sự sống mọc nhánh, / mặt đất cũng không chịu đứng yên.",
+  "Khoảng ba trăm ba mươi lăm triệu năm trước, / các lục địa dồn lại thành một khối khổng lồ: / siêu lục địa Pangaea.",
+  "Rồi nó nứt ra, / và các mảnh trôi đi, / mỗi năm chỉ vài xăng ti mét, / chậm như móng tay mọc. // Nhìn bờ Nam Mỹ và châu Phi mà xem: / vẫn khớp nhau như hai mảnh ghép.",
+  "Trên những lục địa ấy, / khủng long thống trị mặt đất / hơn một trăm ba mươi triệu năm.",
+  "Rừng dương xỉ, / những con khủng long cổ dài nặng hàng chục tấn. // Ta biết chúng nhờ xương hóa thạch, / và cả những dấu chân còn in trên đá.",
+  "Một chuyện vui: / Tyrannosaurus sống sau Stegosaurus hơn bảy mươi triệu năm. // Tức là T. rex / sống gần thời của bạn / hơn là thời của Stegosaurus.",
+  "Rồi sáu mươi sáu triệu năm trước, / một tiểu hành tinh rộng hơn mười ki lô mét đâm xuống vùng nay là Mexico. // Khoảng ba phần tư số loài biến mất.",
+  "Khủng long không bay tuyệt chủng. / Nhưng chim thì còn, / và chim chính là khủng long. // Nên tối qua, / có thể bạn đã ăn một con khủng long rán.",
+  "Tua nhanh tới vài triệu năm gần đây. / Ở châu Phi, / một số loài họ người đã đứng thẳng đi lại.",
+  "Và một phát minh đổi đời: / lửa. // Dấu vết dùng lửa sớm nhất được nhiều nhà khoa học chấp nhận / nằm trong hang Wonderwerk ở Nam Phi, / khoảng một triệu năm trước, / có thể sớm hơn.",
+  "Còn tự tạo ra lửa, / bằng đá lửa và quặng pyrit, / thì bằng chứng chắc chắn sớm nhất / chỉ khoảng bốn trăm nghìn năm trước, ở Anh.",
+  "Lửa nấu chín thức ăn, / sưởi ấm, / đuổi thú dữ. // Và tạo ra thứ giải trí buổi tối đầu tiên: / ngồi quanh đống lửa / và kể chuyện.",
+  "Nhưng trước cả lửa, / đã có đá. // Công cụ đá Oldowan: / đập hòn đá này vào hòn đá kia, / lấy một cạnh sắc.",
+  "Bộ công cụ Oldowan lâu đời nhất được biết, khoảng 2,9 triệu năm, ở Nyayanga, Kenya, / nằm cạnh răng của Paranthropus, / một nhánh họ người khác, / không phải tổ tiên trực tiếp của ta. // Kiểu dao này được dùng hơn một triệu năm. / Không chiếc điện thoại nào bền được như thế.",
+  "Rồi rất lâu sau, / con người ngẩng lên trời / và hỏi: / mình đang ở đâu?",
+  "Năm 1543, / Copernicus xuất bản cuốn sách đặt Mặt Trời vào trung tâm, / không phải Trái Đất.",
+  "Năm 1610, / Galileo chĩa kính thiên văn lên Sao Mộc / và thấy những mặt trăng quay quanh nó. // Hóa ra không phải mọi thứ đều quay quanh ta. // Trái Đất bị giáng chức: / từ trung tâm vũ trụ, / xuống hành tinh thứ ba.",
+  "Năm 1859, / Charles Darwin xuất bản Nguồn gốc các loài: / mọi loài sinh vật cùng chung tổ tiên, / phân nhánh dần qua chọn lọc tự nhiên.",
+  "Những con sẻ ở Galápagos, / mỏ to nhỏ khác nhau theo thức ăn, / nay là ví dụ kinh điển. // Dù lúc thu mẫu trên tàu Beagle, / Darwin chưa nhận ra chúng quan trọng thế nào.",
+  "Hai lần giáng chức. / Trái Đất không còn là trung tâm, / và con người không còn là một tác phẩm riêng biệt.",
+  "Quay lại cái cây. / Thu nhỏ ra hết cỡ. // Hàng triệu nhánh. / Và con người... / là một nhánh nhỏ, / ở đâu đó trong này.",
+  "Hơn 99,9% các loài từng sống trên Trái Đất / đã tuyệt chủng. // Các nhánh khác không thua kém gì ta. / Chúng chỉ đến trước.",
+  "Ta không phải ngọn cây. / Ta là một chiếc lá, / còn đang xanh.",
+  "Giờ làm phép thử đã hứa. // Nén 4,54 tỷ năm vào đúng một năm dương lịch. / Nửa đêm ngày một tháng một: / Trái Đất ra đời.",
+  "Cuối tháng ba: / stromatolite. // Giữa tháng sáu: / oxy bắt đầu tích tụ trong không khí.",
+  "Giữa tháng mười một, / động vật mới bùng nổ ở kỷ Cambri. // Giữa tháng mười hai: / khủng long thống trị. // Tối hai mươi sáu: / tiểu hành tinh rơi.",
+  "Và hai triệu năm? / Khoảng tám giờ tối, / ngày ba mươi mốt tháng mười hai.",
+  "Toàn bộ lịch sử có chữ viết, / khoảng năm nghìn năm, / chưa đầy bốn mươi giây cuối. // Copernicus: / ba giây trước giao thừa. / Darwin: / một giây.",
+  "Và đây là chỗ con số hai triệu năm cần một lời đính chính.",
+  "Hai triệu năm trước / là thời của chi Homo, / những loài người cổ như Homo erectus, / người đứng thẳng.",
+  "Homo erectus là loài người đầu tiên có dáng cơ thể giống ta, / và thường được coi là loài người đầu tiên rời châu Phi, / đi tới tận châu Á.",
+  "Chi Homo, / tính từ mẫu hàm lâu đời nhất ở Ethiopia, / đã khoảng 2,8 triệu năm.",
+  "Còn Homo sapiens, / chính là chúng ta, / chỉ xuất hiện khoảng ba trăm nghìn năm trước, / ở châu Phi.",
+  "Nghĩa là: // hai triệu năm là tuổi của họ nhà người, / không phải tuổi của bạn. // Bạn trẻ hơn gần bảy lần.",
+  "Và trong phần lớn thời gian đó, / ta không đơn độc. / Người Neanderthal, / người Denisova, / từng sống cùng thời với ta. // Một ít gen của họ / vẫn còn trong nhiều người hôm nay.",
+  "Hai triệu năm là con số đẹp cho một bài hát. // Còn con số chính xác cho bạn là: / ba trăm nghìn. // Vẫn đủ để viết một bài hát rất dài.",
+  "Vẫn còn những câu hỏi chưa có lời đáp. / Sự sống bắt đầu thế nào? / Loài người đầu tiên xuất hiện chính xác khi nào? // Mỗi hóa thạch mới / lại có thể viết lại một trang.",
+  "Nhưng có một điều chắc chắn: / tất cả câu chuyện đó / xảy ra trên cùng một hòn đá xanh.",
+  "Từ dung nham, / tới một tế bào chia đôi, / tới khủng long, / tới hòn đá vỡ, / tới kính thiên văn, / tới chiếc màn hình bạn đang nhìn.",
+  "Ta chỉ là một nhánh trên cây sự sống. // Nhưng là nhánh duy nhất / biết kể lại câu chuyện này.",
+  "Nếu được quay về một mốc trong lịch sử ấy, / bạn chọn mốc nào? // Viết vào bình luận nhé. / Đây là MINDTOBURN."
+ ]
+}

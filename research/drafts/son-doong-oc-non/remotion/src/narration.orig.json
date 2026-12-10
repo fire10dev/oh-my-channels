@@ -1,0 +1,261 @@
+[
+ {
+  "id": 1,
+  "audio": "audio/s01.wav",
+  "duration": 7.578,
+  "phrases": [
+   {
+    "text": "Trong hang động lớn nhất thế giới,",
+    "start": 0.15,
+    "end": 1.664
+   },
+   {
+    "text": "có cả một khu rừng",
+    "start": 1.964,
+    "end": 3.037
+   },
+   {
+    "text": "Và trong khu rừng đó,",
+    "start": 3.837,
+    "end": 4.867
+   },
+   {
+    "text": "có một loài ốc mới chỉ tìm thấy ở đây",
+    "start": 5.167,
+    "end": 7.128
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "audio": "audio/s02.wav",
+  "duration": 5.913,
+  "phrases": [
+   {
+    "text": "Sơn Đoòng,",
+    "start": 0.15,
+    "end": 0.712
+   },
+   {
+    "text": "Phong Nha Kẻ Bàng",
+    "start": 1.012,
+    "end": 1.877
+   },
+   {
+    "text": "Hang rộng tới mức,",
+    "start": 2.677,
+    "end": 3.528
+   },
+   {
+    "text": "chứa vừa cả một dãy nhà chọc trời",
+    "start": 3.828,
+    "end": 5.463
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "audio": "audio/s03.wav",
+  "duration": 6.347,
+  "phrases": [
+   {
+    "text": "Năm một chín chín mươi,",
+    "start": 0.15,
+    "end": 1.194
+   },
+   {
+    "text": "anh Hồ Khanh đi rừng,",
+    "start": 1.494,
+    "end": 2.562
+   },
+   {
+    "text": "tìm thấy cửa hang,",
+    "start": 2.862,
+    "end": 3.774
+   },
+   {
+    "text": "rồi",
+    "start": 4.074,
+    "end": 4.413
+   },
+   {
+    "text": "quên mất đường",
+    "start": 5.213,
+    "end": 5.897
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "audio": "audio/s04.wav",
+  "duration": 4.849,
+  "phrases": [
+   {
+    "text": "Mãi tới năm hai nghìn không trăm lẻ chín,",
+    "start": 0.15,
+    "end": 1.949
+   },
+   {
+    "text": "anh mới dẫn được đoàn thám hiểm người Anh quay lại",
+    "start": 2.249,
+    "end": 4.399
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "audio": "audio/s05.wav",
+  "duration": 3.599,
+  "phrases": [
+   {
+    "text": "Họ đo được:",
+    "start": 0.15,
+    "end": 0.671
+   },
+   {
+    "text": "thể tích hang hơn ba mươi tám triệu mét khối",
+    "start": 0.971,
+    "end": 3.149
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "audio": "audio/s06.wav",
+  "duration": 4.086,
+  "phrases": [
+   {
+    "text": "Có hai chỗ trần hang đã sập xuống,",
+    "start": 0.15,
+    "end": 1.876
+   },
+   {
+    "text": "tạo thành hai giếng trời khổng lồ",
+    "start": 2.176,
+    "end": 3.636
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "audio": "audio/s07.wav",
+  "duration": 4.756,
+  "phrases": [
+   {
+    "text": "Nắng và mưa lọt vào",
+    "start": 0.15,
+    "end": 1.25
+   },
+   {
+    "text": "Cây mọc lên thành rừng,",
+    "start": 2.05,
+    "end": 3.115
+   },
+   {
+    "text": "ngay trong lòng hang",
+    "start": 3.415,
+    "end": 4.306
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "audio": "audio/s08.wav",
+  "duration": 6.037,
+  "phrases": [
+   {
+    "text": "Đầu năm hai nghìn không trăm hai mươi ba,",
+    "start": 0.15,
+    "end": 1.846
+   },
+   {
+    "text": "các nhà khoa học Việt Nam nhặt được ở đây,",
+    "start": 2.146,
+    "end": 4.19
+   },
+   {
+    "text": "một con ốc cạn lạ",
+    "start": 4.49,
+    "end": 5.587
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "audio": "audio/s09.wav",
+  "duration": 5.37,
+  "phrases": [
+   {
+    "text": "Năm hai nghìn không trăm hai mươi lăm,",
+    "start": 0.15,
+    "end": 1.793
+   },
+   {
+    "text": "nó được công bố là loài mới:",
+    "start": 2.093,
+    "end": 3.578
+   },
+   {
+    "text": "ốc nón Sơn Đoòng",
+    "start": 3.878,
+    "end": 4.92
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "audio": "audio/s10.wav",
+  "duration": 3.749,
+  "phrases": [
+   {
+    "text": "Trên cả thế giới,",
+    "start": 0.15,
+    "end": 1.037
+   },
+   {
+    "text": "chi ốc này trước đó chỉ có đúng một loài",
+    "start": 1.337,
+    "end": 3.3
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "audio": "audio/s11.wav",
+  "duration": 3.507,
+  "phrases": [
+   {
+    "text": "Vỏ nó hình nón,",
+    "start": 0.15,
+    "end": 1.029
+   },
+   {
+    "text": "nhỏ hơn loài họ hàng duy nhất kia",
+    "start": 1.329,
+    "end": 3.057
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "audio": "audio/s12.wav",
+  "duration": 7.241,
+  "phrases": [
+   {
+    "text": "Khu rừng trong hang vẫn còn đó đến hôm nay,",
+    "start": 0.15,
+    "end": 2.177
+   },
+   {
+    "text": "và có thể còn giấu nhiều loài chưa ai biết",
+    "start": 2.477,
+    "end": 4.39
+   },
+   {
+    "text": "Bạn nghĩ trong đó còn gì nữa?",
+    "start": 5.19,
+    "end": 6.791
+   }
+  ]
+ }
+]

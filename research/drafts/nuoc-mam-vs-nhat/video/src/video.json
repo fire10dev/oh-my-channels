@@ -1,0 +1,2706 @@
+{
+"fps": 30,
+"duration": 546.935,
+"beats": [
+{
+"id": "b01",
+"ch": "Mở đầu (cắt nhanh, khoảng 2 s/cảnh)",
+"start": 0.0,
+"dur": 4.433,
+"ov": {
+"big": "CÓ BAO NHIÊU CÁ?"
+},
+"shots": [
+{
+"start": 0.0,
+"dur": 2.216,
+"img": null,
+"hint": "hai chai nước mắm đặt cạnh nhau, zoom nhanh vào bảng thành phần của chai bên phải",
+"move": "left"
+},
+{
+"start": 2.216,
+"dur": 2.216,
+"img": null,
+"hint": "hai chai nước mắm đặt cạnh nhau, zoom nhanh vào bảng thành phần của chai bên phải",
+"move": "right"
+}
+],
+"caps": [
+{
+"start": 0.0,
+"dur": 3.853,
+"text": "Bạn có biết, chai nước mắm trong bếp nhà mình, có khi chẳng có bao nhiêu cá?"
+}
+]
+},
+{
+"id": "b02",
+"ch": "Mở đầu (cắt nhanh, khoảng 2 s/cảnh)",
+"start": 4.433,
+"dur": 6.934,
+"ov": {
+"big": "4 NĂM",
+"sub": "mới đóng chai"
+},
+"shots": [
+{
+"start": 4.433,
+"dur": 2.311,
+"img": null,
+"hint": "thùng gỗ khổng lồ trong xưởng tối, ánh đèn vàng, số \"4 NĂM\" bật lên",
+"move": "right"
+},
+{
+"start": 6.744,
+"dur": 2.311,
+"img": null,
+"hint": "thùng gỗ khổng lồ trong xưởng tối, ánh đèn vàng, số \"4 NĂM\" bật lên",
+"move": "out"
+},
+{
+"start": 9.056,
+"dur": 2.311,
+"img": null,
+"hint": "thùng gỗ khổng lồ trong xưởng tối, ánh đèn vàng, số \"4 NĂM\" bật lên",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 4.433,
+"dur": 2.877,
+"text": "Trong khi đó ở Nhật, có những thùng gỗ hơn trăm năm tuổi."
+},
+{
+"start": 7.49,
+"dur": 3.298,
+"text": "Mỗi mẻ nước tương ủ trong đó phải mất tới bốn năm mới được đóng chai."
+}
+]
+},
+{
+"id": "b03",
+"ch": "Mở đầu (cắt nhanh, khoảng 2 s/cảnh)",
+"start": 11.367,
+"dur": 6.979,
+"ov": {
+"big": "1%",
+"sub": "sản lượng nước tương Nhật"
+},
+"shots": [
+{
+"start": 11.367,
+"dur": 2.326,
+"img": null,
+"hint": "chữ \"1%\" phóng to, rồi cảnh khách nước ngoài xếp hàng trước một xưởng nhỏ",
+"move": "out"
+},
+{
+"start": 13.694,
+"dur": 2.326,
+"img": null,
+"hint": "chữ \"1%\" phóng to, rồi cảnh khách nước ngoài xếp hàng trước một xưởng nhỏ",
+"move": "up"
+},
+{
+"start": 16.02,
+"dur": 2.326,
+"img": null,
+"hint": "chữ \"1%\" phóng to, rồi cảnh khách nước ngoài xếp hàng trước một xưởng nhỏ",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 11.367,
+"dur": 3.388,
+"text": "Loại nước tương này chỉ chiếm khoảng một phần trăm sản lượng của cả nước Nhật."
+},
+{
+"start": 14.935,
+"dur": 2.832,
+"text": "Vậy mà khách khắp thế giới vẫn tìm tới tận xưởng để mua."
+}
+]
+},
+{
+"id": "b04",
+"ch": "Mở đầu (cắt nhanh, khoảng 2 s/cảnh)",
+"start": 18.347,
+"dur": 11.706,
+"ov": {},
+"shots": [
+{
+"start": 18.347,
+"dur": 2.341,
+"img": null,
+"hint": "chạy nhanh qua nước mắm, tương Bần, mắm tôm, rồi một đĩa sushi chiếm cả khung hình",
+"move": "up"
+},
+{
+"start": 20.688,
+"dur": 2.341,
+"img": null,
+"hint": "chạy nhanh qua nước mắm, tương Bần, mắm tôm, rồi một đĩa sushi chiếm cả khung hình",
+"move": "in"
+},
+{
+"start": 23.029,
+"dur": 2.341,
+"img": null,
+"hint": "chạy nhanh qua nước mắm, tương Bần, mắm tôm, rồi một đĩa sushi chiếm cả khung hình",
+"move": "left"
+},
+{
+"start": 25.37,
+"dur": 2.341,
+"img": null,
+"hint": "chạy nhanh qua nước mắm, tương Bần, mắm tôm, rồi một đĩa sushi chiếm cả khung hình",
+"move": "right"
+},
+{
+"start": 27.712,
+"dur": 2.341,
+"img": null,
+"hint": "chạy nhanh qua nước mắm, tương Bần, mắm tôm, rồi một đĩa sushi chiếm cả khung hình",
+"move": "out"
+}
+],
+"caps": [
+{
+"start": 18.347,
+"dur": 2.362,
+"text": "Người Nhật biến một chai nước tương thành di sản."
+},
+{
+"start": 20.889,
+"dur": 8.584,
+"text": "Còn chúng ta, có nước mắm ủ chượp cả năm trời, có tương Bần, có mắm tôm, có cả trăm loại mắm, nhưng nhắc tới ẩm thực châu Á, thế giới lại nhớ tới sushi trước."
+}
+]
+},
+{
+"id": "b05",
+"ch": "Mở đầu (cắt nhanh, khoảng 2 s/cảnh)",
+"start": 30.053,
+"dur": 7.572,
+"ov": {
+"big": "ĐỌC NHÃN 3 GIÂY",
+"sub": "cuối video"
+},
+"shots": [
+{
+"start": 30.053,
+"dur": 2.524,
+"img": null,
+"hint": "dấu hỏi lớn, rồi chữ \"ĐỌC NHÃN 3 GIÂY\" kèm mũi tên chỉ về cuối video",
+"move": "in"
+},
+{
+"start": 32.577,
+"dur": 2.524,
+"img": null,
+"hint": "dấu hỏi lớn, rồi chữ \"ĐỌC NHÃN 3 GIÂY\" kèm mũi tên chỉ về cuối video",
+"move": "left"
+},
+{
+"start": 35.101,
+"dur": 2.524,
+"img": null,
+"hint": "dấu hỏi lớn, rồi chữ \"ĐỌC NHÃN 3 GIÂY\" kèm mũi tên chỉ về cuối video",
+"move": "right"
+}
+],
+"caps": [
+{
+"start": 30.053,
+"dur": 0.653,
+"text": "Vì sao vậy?"
+},
+{
+"start": 30.886,
+"dur": 1.984,
+"text": "Và chai nước mắm nhà bạn đang thuộc loại nào?"
+},
+{
+"start": 33.05,
+"dur": 3.995,
+"text": "Xem tới cuối, mình sẽ chỉ bạn cách đọc nhãn trong ba giây là biết ngay."
+}
+]
+},
+{
+"id": "b06",
+"ch": "Mở đầu (cắt nhanh, khoảng 2 s/cảnh)",
+"start": 37.625,
+"dur": 10.571,
+"ov": {},
+"shots": [
+{
+"start": 37.625,
+"dur": 2.114,
+"img": null,
+"hint": "chữ tên kênh",
+"move": "left"
+},
+{
+"start": 39.739,
+"dur": 2.114,
+"img": null,
+"hint": "chữ tên kênh",
+"move": "right"
+},
+{
+"start": 41.853,
+"dur": 2.114,
+"img": null,
+"hint": "chữ tên kênh",
+"move": "out"
+},
+{
+"start": 43.967,
+"dur": 2.114,
+"img": null,
+"hint": "chữ tên kênh",
+"move": "up"
+},
+{
+"start": 46.081,
+"dur": 2.114,
+"img": null,
+"hint": "chữ tên kênh",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 37.625,
+"dur": 4.677,
+"text": "Nhưng trước hết, mình nói rõ một điều: video này không nhằm nói Việt Nam phải trở thành Nhật Bản."
+},
+{
+"start": 42.481,
+"dur": 5.134,
+"text": "Mình chỉ muốn hỏi: điều gì khiến người ta chịu lắng nghe câu chuyện của họ, mà chưa lắng nghe câu chuyện của mình?"
+}
+]
+},
+{
+"id": "b07",
+"ch": "Chương 1: Chai nước mắm nhà bạn có gì?",
+"start": 48.195,
+"dur": 5.319,
+"ov": {
+"chapter": "CHAI NƯỚC MẮM NHÀ BẠN CÓ GÌ?"
+},
+"shots": [
+{
+"start": 48.195,
+"dur": 2.659,
+"img": null,
+"hint": "thẻ chương \"CHAI NƯỚC MẮM NHÀ BẠN CÓ GÌ?\"",
+"move": "right"
+},
+{
+"start": 50.855,
+"dur": 2.659,
+"img": null,
+"hint": "thẻ chương \"CHAI NƯỚC MẮM NHÀ BẠN CÓ GÌ?\"",
+"move": "out"
+}
+],
+"caps": [
+{
+"start": 49.795,
+"dur": 2.539,
+"text": "Bắt đầu từ thứ quen thuộc nhất trong bếp: nước mắm."
+}
+]
+},
+{
+"id": "b08",
+"ch": "Chương 1: Chai nước mắm nhà bạn có gì?",
+"start": 53.514,
+"dur": 10.796,
+"ov": {
+"big": "CÁ CƠM + MUỐI + THỜI GIAN"
+},
+"shots": [
+{
+"start": 53.514,
+"dur": 3.599,
+"img": null,
+"hint": "thùng gỗ ủ chượp ở nhà thùng, tay người trộn cá cơm với muối",
+"move": "out"
+},
+{
+"start": 57.113,
+"dur": 3.599,
+"img": null,
+"hint": "thùng gỗ ủ chượp ở nhà thùng, tay người trộn cá cơm với muối",
+"move": "up"
+},
+{
+"start": 60.712,
+"dur": 3.599,
+"img": null,
+"hint": "thùng gỗ ủ chượp ở nhà thùng, tay người trộn cá cơm với muối",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 53.514,
+"dur": 4.71,
+"text": "Ngày xưa, để có một mẻ nước mắm, người ta chỉ cần ba thứ: cá cơm, muối và thời gian."
+},
+{
+"start": 58.404,
+"dur": 2.574,
+"text": "Cá trộn muối, cho vào thùng gỗ hoặc bể ủ chượp."
+},
+{
+"start": 61.158,
+"dur": 2.572,
+"text": "Rồi cứ thế để đó, nhiều tháng, có khi hơn một năm."
+}
+]
+},
+{
+"id": "b09",
+"ch": "Chương 1: Chai nước mắm nhà bạn có gì?",
+"start": 64.31,
+"dur": 10.503,
+"ov": {},
+"shots": [
+{
+"start": 64.31,
+"dur": 3.501,
+"img": null,
+"hint": "cận cảnh giọt nước mắm màu cánh gián nhỏ xuống từ vòi thùng",
+"move": "up"
+},
+{
+"start": 67.811,
+"dur": 3.501,
+"img": null,
+"hint": "cận cảnh giọt nước mắm màu cánh gián nhỏ xuống từ vòi thùng",
+"move": "in"
+},
+{
+"start": 71.312,
+"dur": 3.501,
+"img": null,
+"hint": "cận cảnh giọt nước mắm màu cánh gián nhỏ xuống từ vòi thùng",
+"move": "left"
+}
+],
+"caps": [
+{
+"start": 64.31,
+"dur": 3.026,
+"text": "Trong suốt thời gian ấy, protein trong cá tự phân giải."
+},
+{
+"start": 67.516,
+"dur": 5.439,
+"text": "Màu cánh gián, mùi thơm, vị ngọt hậu, độ đạm, tất cả đều sinh ra từ chính con cá và thời gian."
+},
+{
+"start": 73.135,
+"dur": 1.099,
+"text": "Không ai phải thêm vào."
+}
+]
+},
+{
+"id": "b10",
+"ch": "Chương 1: Chai nước mắm nhà bạn có gì?",
+"start": 74.813,
+"dur": 13.984,
+"ov": {},
+"shots": [
+{
+"start": 74.813,
+"dur": 3.496,
+"img": null,
+"hint": "người thợ đảo chượp bằng cây gỗ dài, mồ hôi, nắng gắt",
+"move": "in"
+},
+{
+"start": 78.309,
+"dur": 3.496,
+"img": null,
+"hint": "người thợ đảo chượp bằng cây gỗ dài, mồ hôi, nắng gắt",
+"move": "left"
+},
+{
+"start": 81.805,
+"dur": 3.496,
+"img": null,
+"hint": "người thợ đảo chượp bằng cây gỗ dài, mồ hôi, nắng gắt",
+"move": "right"
+},
+{
+"start": 85.301,
+"dur": 3.496,
+"img": null,
+"hint": "người thợ đảo chượp bằng cây gỗ dài, mồ hôi, nắng gắt",
+"move": "out"
+}
+],
+"caps": [
+{
+"start": 74.813,
+"dur": 1.846,
+"text": "Nghe thì đơn giản, nhưng làm thì không."
+},
+{
+"start": 76.839,
+"dur": 2.781,
+"text": "Người thợ phải canh nắng, canh muối, đảo chượp đều tay."
+},
+{
+"start": 79.8,
+"dur": 1.805,
+"text": "Mặn quá thì cá không chịu chín."
+},
+{
+"start": 81.786,
+"dur": 1.323,
+"text": "Nhạt quá thì cả thùng hỏng."
+},
+{
+"start": 83.288,
+"dur": 4.929,
+"text": "Mỗi nhà thùng có một bí quyết riêng, và bí quyết đó không nằm trong sách, mà nằm trong tay người làm."
+}
+]
+},
+{
+"id": "b11",
+"ch": "Chương 1: Chai nước mắm nhà bạn có gì?",
+"start": 88.797,
+"dur": 8.285,
+"ov": {},
+"shots": [
+{
+"start": 88.797,
+"dur": 2.762,
+"img": null,
+"hint": "kệ siêu thị đầy chai, camera lướt ngang",
+"move": "left"
+},
+{
+"start": 91.559,
+"dur": 2.762,
+"img": null,
+"hint": "kệ siêu thị đầy chai, camera lướt ngang",
+"move": "right"
+},
+{
+"start": 94.32,
+"dur": 2.762,
+"img": null,
+"hint": "kệ siêu thị đầy chai, camera lướt ngang",
+"move": "out"
+}
+],
+"caps": [
+{
+"start": 88.797,
+"dur": 1.617,
+"text": "Còn bây giờ, hãy ra siêu thị."
+},
+{
+"start": 90.594,
+"dur": 2.39,
+"text": "Bạn sẽ thấy hàng chục loại chai trông na ná nhau."
+},
+{
+"start": 93.164,
+"dur": 3.338,
+"text": "Nhưng lật ra sau đọc kỹ, công thức của chúng khác nhau rất nhiều."
+}
+]
+},
+{
+"id": "b12",
+"ch": "Chương 1: Chai nước mắm nhà bạn có gì?",
+"start": 97.082,
+"dur": 8.754,
+"ov": {
+"list": [
+"Chất điều vị",
+"Hương liệu",
+"Phẩm màu",
+"Chất bảo quản",
+"Chất tạo ngọt"
+]
+},
+"shots": [
+{
+"start": 97.082,
+"dur": 2.918,
+"img": null,
+"hint": "bảng thành phần, từng dòng sáng lên lần lượt: chất điều vị, hương liệu, màu, chất bảo quản, chất tạo ngọt",
+"move": "right"
+},
+{
+"start": 100.0,
+"dur": 2.918,
+"img": null,
+"hint": "bảng thành phần, từng dòng sáng lên lần lượt: chất điều vị, hương liệu, màu, chất bảo quản, chất tạo ngọt",
+"move": "out"
+},
+{
+"start": 102.918,
+"dur": 2.918,
+"img": null,
+"hint": "bảng thành phần, từng dòng sáng lên lần lượt: chất điều vị, hương liệu, màu, chất bảo quản, chất tạo ngọt",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 97.082,
+"dur": 1.169,
+"text": "Có loại thêm chất điều vị."
+},
+{
+"start": 98.431,
+"dur": 3.531,
+"text": "Có loại thêm hương liệu, thêm màu, thêm chất bảo quản, thêm chất tạo ngọt."
+},
+{
+"start": 102.142,
+"dur": 3.113,
+"text": "Có loại trên nhãn không ghi là nước mắm, mà ghi là nước chấm."
+}
+]
+},
+{
+"id": "b13",
+"ch": "Chương 1: Chai nước mắm nhà bạn có gì?",
+"start": 105.836,
+"dur": 12.196,
+"ov": {
+"split": [
+"LÊN MEN",
+"PHA CHẾ"
+]
+},
+"shots": [
+{
+"start": 105.836,
+"dur": 3.049,
+"img": null,
+"hint": "chia đôi màn hình, bên trái thùng gỗ, bên phải dây chuyền nhà máy",
+"move": "out"
+},
+{
+"start": 108.885,
+"dur": 3.049,
+"img": null,
+"hint": "chia đôi màn hình, bên trái thùng gỗ, bên phải dây chuyền nhà máy",
+"move": "up"
+},
+{
+"start": 111.934,
+"dur": 3.049,
+"img": null,
+"hint": "chia đôi màn hình, bên trái thùng gỗ, bên phải dây chuyền nhà máy",
+"move": "in"
+},
+{
+"start": 114.983,
+"dur": 3.049,
+"img": null,
+"hint": "chia đôi màn hình, bên trái thùng gỗ, bên phải dây chuyền nhà máy",
+"move": "left"
+}
+],
+"caps": [
+{
+"start": 105.836,
+"dur": 1.742,
+"text": "Mình nói rõ để bạn khỏi hiểu lầm."
+},
+{
+"start": 107.758,
+"dur": 2.836,
+"text": "Phụ gia được phép dùng, dùng đúng liều, thì không phải là độc."
+},
+{
+"start": 110.774,
+"dur": 6.677,
+"text": "Nhưng một chai có hương vị sinh ra từ quá trình lên men, và một chai có hương vị được pha chế cho giống, là hai sản phẩm khác nhau."
+}
+]
+},
+{
+"id": "b14",
+"ch": "Chương 1: Chai nước mắm nhà bạn có gì?",
+"start": 118.032,
+"dur": 3.314,
+"ov": {},
+"shots": [
+{
+"start": 118.032,
+"dur": 3.314,
+"img": null,
+"hint": "bàn tay người mua cầm chai, lật mặt sau",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 118.032,
+"dur": 2.734,
+"text": "Và người mua có quyền biết mình đang trả tiền cho loại nào."
+}
+]
+},
+{
+"id": "b15",
+"ch": "Chương 2: Một phần trăm làm nên thương hiệu",
+"start": 121.346,
+"dur": 3.716,
+"ov": {
+"chapter": "1% LÀM NÊN THƯƠNG HIỆU"
+},
+"shots": [
+{
+"start": 121.346,
+"dur": 3.716,
+"img": null,
+"hint": "thẻ chương \"1% LÀM NÊN THƯƠNG HIỆU\"",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 122.946,
+"dur": 0.936,
+"text": "Bây giờ, sang Nhật."
+}
+]
+},
+{
+"id": "b16",
+"ch": "Chương 2: Một phần trăm làm nên thương hiệu",
+"start": 125.061,
+"dur": 7.934,
+"ov": {
+"big": "99%",
+"sub": "nhà máy"
+},
+"shots": [
+{
+"start": 125.061,
+"dur": 3.967,
+"img": null,
+"hint": "nhà máy nước tương hiện đại, bồn thép, dây chuyền đóng chai",
+"move": "left"
+},
+{
+"start": 129.028,
+"dur": 3.967,
+"img": null,
+"hint": "nhà máy nước tương hiện đại, bồn thép, dây chuyền đóng chai",
+"move": "right"
+}
+],
+"caps": [
+{
+"start": 125.061,
+"dur": 2.706,
+"text": "Điều thú vị là người Nhật cũng ăn đồ công nghiệp như ai."
+},
+{
+"start": 127.948,
+"dur": 4.468,
+"text": "Phần lớn nước tương ở Nhật được làm trong nhà máy hiện đại, bồn thép, quy trình nhanh, giá rẻ."
+}
+]
+},
+{
+"id": "b17",
+"ch": "Chương 2: Một phần trăm làm nên thương hiệu",
+"start": 132.995,
+"dur": 12.82,
+"ov": {
+"big": "KIOKE",
+"sub": "thùng gỗ"
+},
+"shots": [
+{
+"start": 132.995,
+"dur": 3.205,
+"img": null,
+"hint": "xưởng gỗ tối, những thùng gỗ cao hơn đầu người, lớp men phủ trên thành thùng",
+"move": "right"
+},
+{
+"start": 136.2,
+"dur": 3.205,
+"img": null,
+"hint": "xưởng gỗ tối, những thùng gỗ cao hơn đầu người, lớp men phủ trên thành thùng",
+"move": "out"
+},
+{
+"start": 139.405,
+"dur": 3.205,
+"img": null,
+"hint": "xưởng gỗ tối, những thùng gỗ cao hơn đầu người, lớp men phủ trên thành thùng",
+"move": "up"
+},
+{
+"start": 142.61,
+"dur": 3.205,
+"img": null,
+"hint": "xưởng gỗ tối, những thùng gỗ cao hơn đầu người, lớp men phủ trên thành thùng",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 132.995,
+"dur": 5.66,
+"text": "Nhưng bên cạnh đó, họ vẫn giữ lại một phần rất nhỏ: những xưởng ủ nước tương trong thùng gỗ, gọi là kioke."
+},
+{
+"start": 138.836,
+"dur": 1.508,
+"text": "Có thùng đã dùng qua nhiều đời."
+},
+{
+"start": 140.523,
+"dur": 4.712,
+"text": "Trên thành gỗ là cả một quần thể vi sinh vật sống, thứ làm nên hương vị riêng của từng xưởng."
+}
+]
+},
+{
+"id": "b18",
+"ch": "Chương 2: Một phần trăm làm nên thương hiệu",
+"start": 145.815,
+"dur": 9.838,
+"ov": {
+"big": "THẾ HỆ THỨ 5"
+},
+"shots": [
+{
+"start": 145.815,
+"dur": 3.279,
+"img": null,
+"hint": "người thợ già đứng cạnh thùng gỗ, chữ \"THẾ HỆ THỨ 5\"",
+"move": "out"
+},
+{
+"start": 149.094,
+"dur": 3.279,
+"img": null,
+"hint": "người thợ già đứng cạnh thùng gỗ, chữ \"THẾ HỆ THỨ 5\"",
+"move": "up"
+},
+{
+"start": 152.374,
+"dur": 3.279,
+"img": null,
+"hint": "người thợ già đứng cạnh thùng gỗ, chữ \"THẾ HỆ THỨ 5\"",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 145.815,
+"dur": 2.733,
+"text": "Người giữ nghề ở đó được nhìn như người gìn giữ di sản."
+},
+{
+"start": 148.728,
+"dur": 6.346,
+"text": "Có gia đình đã làm nước tương năm thế hệ, và giờ còn tự tay đóng thùng gỗ mới, để nghề không chết khi những thùng cũ mục đi."
+}
+]
+},
+{
+"id": "b19",
+"ch": "Chương 2: Một phần trăm làm nên thương hiệu",
+"start": 155.653,
+"dur": 13.47,
+"ov": {
+"list": [
+"Honjozo · lên men truyền thống",
+"Marudaizu · đậu nành nguyên hạt",
+"Kioke · ủ thùng gỗ",
+"Koji · men mốc"
+]
+},
+"shots": [
+{
+"start": 155.653,
+"dur": 3.367,
+"img": null,
+"hint": "chai nước tương, các chữ Nhật trên nhãn sáng lên kèm phụ đề tiếng Việt",
+"move": "up"
+},
+{
+"start": 159.021,
+"dur": 3.367,
+"img": null,
+"hint": "chai nước tương, các chữ Nhật trên nhãn sáng lên kèm phụ đề tiếng Việt",
+"move": "in"
+},
+{
+"start": 162.388,
+"dur": 3.367,
+"img": null,
+"hint": "chai nước tương, các chữ Nhật trên nhãn sáng lên kèm phụ đề tiếng Việt",
+"move": "left"
+},
+{
+"start": 165.756,
+"dur": 3.367,
+"img": null,
+"hint": "chai nước tương, các chữ Nhật trên nhãn sáng lên kèm phụ đề tiếng Việt",
+"move": "right"
+}
+],
+"caps": [
+{
+"start": 155.653,
+"dur": 3.152,
+"text": "Và nhìn vào một chai nước tương Nhật, người mua đọc được cả câu chuyện."
+},
+{
+"start": 158.986,
+"dur": 2.309,
+"text": "Honjozo, nghĩa là lên men truyền thống."
+},
+{
+"start": 161.475,
+"dur": 2.483,
+"text": "Marudaizu, nghĩa là dùng đậu nành nguyên hạt."
+},
+{
+"start": 164.138,
+"dur": 2.038,
+"text": "Kioke, nghĩa là ủ trong thùng gỗ."
+},
+{
+"start": 166.356,
+"dur": 2.187,
+"text": "Koji, là men mốc làm nên mọi thứ."
+}
+]
+},
+{
+"id": "b20",
+"ch": "Chương 2: Một phần trăm làm nên thương hiệu",
+"start": 169.123,
+"dur": 15.34,
+"ov": {
+"big": "QUỐC KHUẨN",
+"sub": "koji"
+},
+"shots": [
+{
+"start": 169.123,
+"dur": 3.068,
+"img": null,
+"hint": "hạt gạo và đậu phủ lớp mốc trắng mịn như nhung, phóng to",
+"move": "in"
+},
+{
+"start": 172.191,
+"dur": 3.068,
+"img": null,
+"hint": "hạt gạo và đậu phủ lớp mốc trắng mịn như nhung, phóng to",
+"move": "left"
+},
+{
+"start": 175.259,
+"dur": 3.068,
+"img": null,
+"hint": "hạt gạo và đậu phủ lớp mốc trắng mịn như nhung, phóng to",
+"move": "right"
+},
+{
+"start": 178.327,
+"dur": 3.068,
+"img": null,
+"hint": "hạt gạo và đậu phủ lớp mốc trắng mịn như nhung, phóng to",
+"move": "out"
+},
+{
+"start": 181.395,
+"dur": 3.068,
+"img": null,
+"hint": "hạt gạo và đậu phủ lớp mốc trắng mịn như nhung, phóng to",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 169.123,
+"dur": 3.2,
+"text": "Koji là một loại nấm mốc có lợi, được nuôi trên gạo hoặc đậu."
+},
+{
+"start": 172.503,
+"dur": 3.273,
+"text": "Nó là trái tim của nước tương, của miso, của rượu sake."
+},
+{
+"start": 175.957,
+"dur": 4.607,
+"text": "Người Nhật trân trọng nó tới mức gọi nó là quốc khuẩn, tức là loại vi sinh vật của quốc gia."
+},
+{
+"start": 180.743,
+"dur": 3.139,
+"text": "Thử nghĩ xem, một loại nấm mốc, mà cũng có danh phận như vậy."
+}
+]
+},
+{
+"id": "b21",
+"ch": "Chương 2: Một phần trăm làm nên thương hiệu",
+"start": 184.463,
+"dur": 13.026,
+"ov": {},
+"shots": [
+{
+"start": 184.463,
+"dur": 3.257,
+"img": null,
+"hint": "du khách đội mũ, đi giữa hàng thùng gỗ, ngửi, nếm thử nước tương trên đầu đũa",
+"move": "left"
+},
+{
+"start": 187.719,
+"dur": 3.257,
+"img": null,
+"hint": "du khách đội mũ, đi giữa hàng thùng gỗ, ngửi, nếm thử nước tương trên đầu đũa",
+"move": "right"
+},
+{
+"start": 190.976,
+"dur": 3.257,
+"img": null,
+"hint": "du khách đội mũ, đi giữa hàng thùng gỗ, ngửi, nếm thử nước tương trên đầu đũa",
+"move": "out"
+},
+{
+"start": 194.232,
+"dur": 3.257,
+"img": null,
+"hint": "du khách đội mũ, đi giữa hàng thùng gỗ, ngửi, nếm thử nước tương trên đầu đũa",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 184.463,
+"dur": 1.611,
+"text": "Các xưởng này còn mở cửa đón khách."
+},
+{
+"start": 186.253,
+"dur": 7.586,
+"text": "Người ta bay nửa vòng trái đất, chỉ để đứng giữa những thùng gỗ ấy, ngửi mùi men, nếm một giọt nước tương trên đầu đũa, rồi mua một chai mang về làm quà."
+},
+{
+"start": 194.019,
+"dur": 2.89,
+"text": "Một chai nước tương bình thường, bỗng trở thành một trải nghiệm."
+}
+]
+},
+{
+"id": "b22",
+"ch": "Chương 2: Một phần trăm làm nên thương hiệu",
+"start": 197.489,
+"dur": 8.999,
+"ov": {
+"big": "1%",
+"sub": "vẫn có chỗ đứng"
+},
+"shots": [
+{
+"start": 197.489,
+"dur": 3.0,
+"img": null,
+"hint": "chữ \"99%\" mờ đi, chữ \"1%\" sáng lên",
+"move": "right"
+},
+{
+"start": 200.489,
+"dur": 3.0,
+"img": null,
+"hint": "chữ \"99%\" mờ đi, chữ \"1%\" sáng lên",
+"move": "out"
+},
+{
+"start": 203.488,
+"dur": 3.0,
+"img": null,
+"hint": "chữ \"99%\" mờ đi, chữ \"1%\" sáng lên",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 197.489,
+"dur": 2.368,
+"text": "Nghĩa là người Nhật không loại bỏ thực phẩm công nghiệp."
+},
+{
+"start": 200.037,
+"dur": 5.872,
+"text": "Họ chỉ làm một việc: giữ cho một phần trăm truyền thống vẫn có chỗ đứng, và kể câu chuyện của nó cho cả thế giới nghe."
+}
+]
+},
+{
+"id": "b23",
+"ch": "Chương 3: Việt Nam đâu có nghèo",
+"start": 206.488,
+"dur": 5.051,
+"ov": {
+"chapter": "VIỆT NAM ĐÂU CÓ NGHÈO"
+},
+"shots": [
+{
+"start": 206.488,
+"dur": 2.526,
+"img": null,
+"hint": "thẻ chương \"VIỆT NAM ĐÂU CÓ NGHÈO\"",
+"move": "out"
+},
+{
+"start": 209.014,
+"dur": 2.526,
+"img": null,
+"hint": "thẻ chương \"VIỆT NAM ĐÂU CÓ NGHÈO\"",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 208.088,
+"dur": 1.15,
+"text": "Vậy quay về Việt Nam."
+},
+{
+"start": 209.419,
+"dur": 0.941,
+"text": "Chúng ta có gì?"
+}
+]
+},
+{
+"id": "b24",
+"ch": "Chương 3: Việt Nam đâu có nghèo",
+"start": 211.54,
+"dur": 8.117,
+"ov": {
+"label": [
+"MIỀN BẮC",
+"Tương Bần (Hưng Yên) · Tương Cự Đà (Hà Nội)"
+]
+},
+"shots": [
+{
+"start": 211.54,
+"dur": 2.706,
+"img": null,
+"hint": "bản đồ Việt Nam, ghim sáng lần lượt từ Bắc vào Nam",
+"move": "up"
+},
+{
+"start": 214.245,
+"dur": 2.706,
+"img": null,
+"hint": "bản đồ Việt Nam, ghim sáng lần lượt từ Bắc vào Nam",
+"move": "in"
+},
+{
+"start": 216.951,
+"dur": 2.706,
+"img": null,
+"hint": "bản đồ Việt Nam, ghim sáng lần lượt từ Bắc vào Nam",
+"move": "left"
+}
+],
+"caps": [
+{
+"start": 211.54,
+"dur": 3.372,
+"text": "Ngoài Bắc, có tương Bần ở Hưng Yên, có tương Cự Đà ở Hà Nội."
+},
+{
+"start": 215.092,
+"dur": 3.985,
+"text": "Những hũ tương làm từ đậu nành, gạo nếp và nắng, phơi cả mùa hè mới ngấu."
+}
+]
+},
+{
+"id": "b25",
+"ch": "Chương 3: Việt Nam đâu có nghèo",
+"start": 219.656,
+"dur": 8.438,
+"ov": {
+"label": [
+"MIỀN TRUNG",
+"Nước mắm Nam Ô (Đà Nẵng) · mắm cá · mắm ruốc"
+]
+},
+"shots": [
+{
+"start": 219.656,
+"dur": 2.813,
+"img": null,
+"hint": "ghim dịch xuống miền Trung, cảnh làng chài, thùng mắm",
+"move": "in"
+},
+{
+"start": 222.469,
+"dur": 2.813,
+"img": null,
+"hint": "ghim dịch xuống miền Trung, cảnh làng chài, thùng mắm",
+"move": "left"
+},
+{
+"start": 225.282,
+"dur": 2.813,
+"img": null,
+"hint": "ghim dịch xuống miền Trung, cảnh làng chài, thùng mắm",
+"move": "right"
+}
+],
+"caps": [
+{
+"start": 219.656,
+"dur": 4.31,
+"text": "Vào miền Trung, có nước mắm Nam Ô ở Đà Nẵng, một làng nghề đã có hàng trăm năm."
+},
+{
+"start": 224.146,
+"dur": 3.369,
+"text": "Có mắm cá, mắm ruốc, và đủ thứ mắm mà mỗi làng làm một kiểu."
+}
+]
+},
+{
+"id": "b26",
+"ch": "Chương 3: Việt Nam đâu có nghèo",
+"start": 228.095,
+"dur": 7.86,
+"ov": {
+"label": [
+"MIỀN NAM",
+"Phú Quốc · Phan Thiết · mắm cá linh, cá sặc"
+]
+},
+"shots": [
+{
+"start": 228.095,
+"dur": 3.93,
+"img": null,
+"hint": "ghim xuống Phú Quốc, Phan Thiết, rồi chợ mắm miền Tây",
+"move": "left"
+},
+{
+"start": 232.025,
+"dur": 3.93,
+"img": null,
+"hint": "ghim xuống Phú Quốc, Phan Thiết, rồi chợ mắm miền Tây",
+"move": "right"
+}
+],
+"caps": [
+{
+"start": 228.095,
+"dur": 2.909,
+"text": "Xuống phía Nam, có nước mắm Phú Quốc, nước mắm Phan Thiết."
+},
+{
+"start": 231.184,
+"dur": 4.191,
+"text": "Về miền Tây thì có mắm cá linh, mắm cá sặc, mắm thái, cả một chợ mắm thơm nức."
+}
+]
+},
+{
+"id": "b27",
+"ch": "Chương 3: Việt Nam đâu có nghèo",
+"start": 235.955,
+"dur": 20.83,
+"ov": {},
+"shots": [
+{
+"start": 235.955,
+"dur": 2.976,
+"img": null,
+"hint": "mâm cơm gia đình, cận từng món",
+"move": "right"
+},
+{
+"start": 238.93,
+"dur": 2.976,
+"img": null,
+"hint": "mâm cơm gia đình, cận từng món",
+"move": "out"
+},
+{
+"start": 241.906,
+"dur": 2.976,
+"img": null,
+"hint": "mâm cơm gia đình, cận từng món",
+"move": "up"
+},
+{
+"start": 244.882,
+"dur": 2.976,
+"img": null,
+"hint": "mâm cơm gia đình, cận từng món",
+"move": "in"
+},
+{
+"start": 247.857,
+"dur": 2.976,
+"img": null,
+"hint": "mâm cơm gia đình, cận từng món",
+"move": "left"
+},
+{
+"start": 250.833,
+"dur": 2.976,
+"img": null,
+"hint": "mâm cơm gia đình, cận từng món",
+"move": "right"
+},
+{
+"start": 253.809,
+"dur": 2.976,
+"img": null,
+"hint": "mâm cơm gia đình, cận từng món",
+"move": "out"
+}
+],
+"caps": [
+{
+"start": 235.955,
+"dur": 5.063,
+"text": "Và trong mâm cơm hằng ngày, chúng ta còn có dưa cải muối, cà pháo, chao, giấm nuôi, nem chua."
+},
+{
+"start": 241.198,
+"dur": 2.963,
+"text": "Toàn là đồ lên men, toàn là kinh nghiệm cha truyền con nối."
+},
+{
+"start": 244.341,
+"dur": 7.621,
+"text": "Nghĩ mà xem, một ngày của người Việt, từ bát phở buổi sáng, đĩa cơm tấm buổi trưa, tới bữa cơm nhà buổi tối, có bữa nào thiếu được chén nước mắm không?"
+},
+{
+"start": 252.142,
+"dur": 4.063,
+"text": "Nó có mặt ở khắp nơi, tới mức chính chúng ta cũng quên mất nó quý giá thế nào."
+}
+]
+},
+{
+"id": "b28",
+"ch": "Chương 3: Việt Nam đâu có nghèo",
+"start": 256.784,
+"dur": 7.234,
+"ov": {
+"big": "QUÊ BẠN CÓ GÌ?",
+"sub": "bình luận cho mình biết"
+},
+"shots": [
+{
+"start": 256.784,
+"dur": 3.617,
+"img": null,
+"hint": "chữ \"QUÊ BẠN CÓ GÌ?\" kèm biểu tượng bình luận",
+"move": "out"
+},
+{
+"start": 260.402,
+"dur": 3.617,
+"img": null,
+"hint": "chữ \"QUÊ BẠN CÓ GÌ?\" kèm biểu tượng bình luận",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 256.784,
+"dur": 1.332,
+"text": "Chắc chắn mình còn kể thiếu."
+},
+{
+"start": 258.296,
+"dur": 2.958,
+"text": "Quê bạn có loại mắm hay loại tương nào mà người ngoài chưa biết?"
+},
+{
+"start": 261.434,
+"dur": 2.004,
+"text": "Ghi xuống phần bình luận nhé, mình đọc hết."
+}
+]
+},
+{
+"id": "b29",
+"ch": "Chương 3: Việt Nam đâu có nghèo",
+"start": 264.019,
+"dur": 7.571,
+"ov": {},
+"shots": [
+{
+"start": 264.019,
+"dur": 3.786,
+"img": null,
+"hint": "cá cơm, muối hạt, đồng hồ cát",
+"move": "up"
+},
+{
+"start": 267.804,
+"dur": 3.786,
+"img": null,
+"hint": "cá cơm, muối hạt, đồng hồ cát",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 264.019,
+"dur": 2.697,
+"text": "Riêng nước mắm, đây là thứ rất riêng của Việt Nam."
+},
+{
+"start": 266.896,
+"dur": 4.114,
+"text": "Chỉ cá cơm, muối và thời gian, mà ra một hương vị không có gì thay thế được."
+}
+]
+},
+{
+"id": "b30",
+"ch": "Chương 3: Việt Nam đâu có nghèo",
+"start": 271.59,
+"dur": 20.923,
+"ov": {
+"big": "NATTO"
+},
+"shots": [
+{
+"start": 271.59,
+"dur": 2.989,
+"img": null,
+"hint": "khách Tây nhăn mặt trước bát mắm tôm, rồi cảnh hộp natto kéo sợi",
+"move": "in"
+},
+{
+"start": 274.579,
+"dur": 2.989,
+"img": null,
+"hint": "khách Tây nhăn mặt trước bát mắm tôm, rồi cảnh hộp natto kéo sợi",
+"move": "left"
+},
+{
+"start": 277.568,
+"dur": 2.989,
+"img": null,
+"hint": "khách Tây nhăn mặt trước bát mắm tôm, rồi cảnh hộp natto kéo sợi",
+"move": "right"
+},
+{
+"start": 280.557,
+"dur": 2.989,
+"img": null,
+"hint": "khách Tây nhăn mặt trước bát mắm tôm, rồi cảnh hộp natto kéo sợi",
+"move": "out"
+},
+{
+"start": 283.546,
+"dur": 2.989,
+"img": null,
+"hint": "khách Tây nhăn mặt trước bát mắm tôm, rồi cảnh hộp natto kéo sợi",
+"move": "up"
+},
+{
+"start": 286.535,
+"dur": 2.989,
+"img": null,
+"hint": "khách Tây nhăn mặt trước bát mắm tôm, rồi cảnh hộp natto kéo sợi",
+"move": "in"
+},
+{
+"start": 289.524,
+"dur": 2.989,
+"img": null,
+"hint": "khách Tây nhăn mặt trước bát mắm tôm, rồi cảnh hộp natto kéo sợi",
+"move": "left"
+}
+],
+"caps": [
+{
+"start": 271.59,
+"dur": 3.153,
+"text": "Nhiều người sẽ nói: nhưng mắm nặng mùi lắm, người nước ngoài sợ."
+},
+{
+"start": 274.923,
+"dur": 0.507,
+"text": "Đúng vậy."
+},
+{
+"start": 275.61,
+"dur": 2.063,
+"text": "Nhưng bạn có biết món natto của Nhật không?"
+},
+{
+"start": 277.852,
+"dur": 2.722,
+"text": "Đậu nành lên men, nhớt, kéo sợi, mùi rất nồng."
+},
+{
+"start": 280.754,
+"dur": 1.689,
+"text": "Người nước ngoài cũng sợ y như vậy."
+},
+{
+"start": 282.624,
+"dur": 6.087,
+"text": "Vậy mà natto vẫn được cả thế giới biết tới, được nhắc tới như một món ăn tốt cho sức khỏe, như một nét văn hóa."
+},
+{
+"start": 288.891,
+"dur": 1.311,
+"text": "Mùi không phải là rào cản."
+},
+{
+"start": 290.382,
+"dur": 1.551,
+"text": "Cách kể chuyện mới là rào cản."
+}
+]
+},
+{
+"id": "b31",
+"ch": "Chương 3: Việt Nam đâu có nghèo",
+"start": 292.513,
+"dur": 6.142,
+"ov": {
+"big": "?"
+},
+"shots": [
+{
+"start": 292.513,
+"dur": 3.071,
+"img": null,
+"hint": "dấu hỏi lớn trên nền bản đồ thế giới",
+"move": "left"
+},
+{
+"start": 295.584,
+"dur": 3.071,
+"img": null,
+"hint": "dấu hỏi lớn trên nền bản đồ thế giới",
+"move": "right"
+}
+],
+"caps": [
+{
+"start": 292.513,
+"dur": 0.911,
+"text": "Có đủ hết như vậy."
+},
+{
+"start": 293.604,
+"dur": 4.471,
+"text": "Thế tại sao nước mắm và tương Việt chưa trở thành biểu tượng như nước tương và miso của Nhật?"
+}
+]
+},
+{
+"id": "b32",
+"ch": "Chương 4: Ba lý do thế giới nhớ Nhật hơn",
+"start": 298.655,
+"dur": 6.966,
+"ov": {
+"chapter": "3 LÝ DO"
+},
+"shots": [
+{
+"start": 298.655,
+"dur": 3.483,
+"img": null,
+"hint": "thẻ chương \"3 LÝ DO\", số 1–2–3 hiện lần lượt",
+"move": "right"
+},
+{
+"start": 302.138,
+"dur": 3.483,
+"img": null,
+"hint": "thẻ chương \"3 LÝ DO\", số 1–2–3 hiện lần lượt",
+"move": "out"
+}
+],
+"caps": [
+{
+"start": 300.255,
+"dur": 1.433,
+"text": "Theo mình, có ba lý do."
+},
+{
+"start": 301.868,
+"dur": 2.573,
+"text": "Và lý do thứ ba mới là cái khiến mình giật mình nhất."
+}
+]
+},
+{
+"id": "b33",
+"ch": "Chương 4: Ba lý do thế giới nhớ Nhật hơn",
+"start": 305.622,
+"dur": 16.222,
+"ov": {
+"big": "1",
+"sub": "người làm nghề là nhân vật"
+},
+"shots": [
+{
+"start": 305.622,
+"dur": 3.244,
+"img": null,
+"hint": "số \"1\", chân dung người thợ, tên người được ghi rõ",
+"move": "out"
+},
+{
+"start": 308.866,
+"dur": 3.244,
+"img": null,
+"hint": "số \"1\", chân dung người thợ, tên người được ghi rõ",
+"move": "up"
+},
+{
+"start": 312.11,
+"dur": 3.244,
+"img": null,
+"hint": "số \"1\", chân dung người thợ, tên người được ghi rõ",
+"move": "in"
+},
+{
+"start": 315.355,
+"dur": 3.244,
+"img": null,
+"hint": "số \"1\", chân dung người thợ, tên người được ghi rõ",
+"move": "left"
+},
+{
+"start": 318.599,
+"dur": 3.244,
+"img": null,
+"hint": "số \"1\", chân dung người thợ, tên người được ghi rõ",
+"move": "right"
+}
+],
+"caps": [
+{
+"start": 305.622,
+"dur": 2.58,
+"text": "Lý do thứ nhất: họ biến người làm nghề thành nhân vật."
+},
+{
+"start": 308.382,
+"dur": 4.897,
+"text": "Bạn mua một chai nước tương thủ công của Nhật, bạn biết nó do ai làm, ở làng nào, đời thứ mấy."
+},
+{
+"start": 313.459,
+"dur": 4.655,
+"text": "Người làm nghề không phải người bán hàng, mà là một người nghệ nhân có tên, có mặt, có câu chuyện."
+},
+{
+"start": 318.294,
+"dur": 2.969,
+"text": "Còn ở mình, bạn có biết tên một người làm nước mắm nào không?"
+}
+]
+},
+{
+"id": "b34",
+"ch": "Chương 4: Ba lý do thế giới nhớ Nhật hơn",
+"start": 321.843,
+"dur": 25.4,
+"ov": {
+"big": "2",
+"sub": "câu chuyện viết lên nhãn"
+},
+"shots": [
+{
+"start": 321.843,
+"dur": 3.175,
+"img": null,
+"hint": "số \"2\", nhãn chai phóng to, từng dòng thông tin sáng lên",
+"move": "up"
+},
+{
+"start": 325.018,
+"dur": 3.175,
+"img": null,
+"hint": "số \"2\", nhãn chai phóng to, từng dòng thông tin sáng lên",
+"move": "in"
+},
+{
+"start": 328.193,
+"dur": 3.175,
+"img": null,
+"hint": "số \"2\", nhãn chai phóng to, từng dòng thông tin sáng lên",
+"move": "left"
+},
+{
+"start": 331.368,
+"dur": 3.175,
+"img": null,
+"hint": "số \"2\", nhãn chai phóng to, từng dòng thông tin sáng lên",
+"move": "right"
+},
+{
+"start": 334.543,
+"dur": 3.175,
+"img": null,
+"hint": "số \"2\", nhãn chai phóng to, từng dòng thông tin sáng lên",
+"move": "out"
+},
+{
+"start": 337.718,
+"dur": 3.175,
+"img": null,
+"hint": "số \"2\", nhãn chai phóng to, từng dòng thông tin sáng lên",
+"move": "up"
+},
+{
+"start": 340.893,
+"dur": 3.175,
+"img": null,
+"hint": "số \"2\", nhãn chai phóng to, từng dòng thông tin sáng lên",
+"move": "in"
+},
+{
+"start": 344.068,
+"dur": 3.175,
+"img": null,
+"hint": "số \"2\", nhãn chai phóng to, từng dòng thông tin sáng lên",
+"move": "left"
+}
+],
+"caps": [
+{
+"start": 321.843,
+"dur": 2.417,
+"text": "Lý do thứ hai: họ viết câu chuyện lên nhãn."
+},
+{
+"start": 324.441,
+"dur": 2.498,
+"text": "Nguyên liệu gì, lên men cách nào, ủ bao lâu."
+},
+{
+"start": 327.119,
+"dur": 4.003,
+"text": "Người mua hiểu mình đang cầm cái gì trên tay, nên họ sẵn sàng trả giá cao hơn."
+},
+{
+"start": 331.302,
+"dur": 2.678,
+"text": "Khi người mua hiểu, người làm nghề mới sống được bằng nghề."
+},
+{
+"start": 334.16,
+"dur": 9.025,
+"text": "Còn ở mình, hai chai nước mắm, một chai ủ chượp hơn một năm, một chai pha chế trong vài ngày, đứng cạnh nhau trên kệ, nhãn nhìn gần như giống nhau, giá chênh nhau không bao nhiêu."
+},
+{
+"start": 343.365,
+"dur": 3.298,
+"text": "Người làm thật thì thiệt, mà người mua cũng chẳng biết đường nào mà chọn."
+}
+]
+},
+{
+"id": "b35",
+"ch": "Chương 4: Ba lý do thế giới nhớ Nhật hơn",
+"start": 347.243,
+"dur": 20.93,
+"ov": {
+"big": "3",
+"sub": "UNESCO ghi danh Washoku · 2013"
+},
+"shots": [
+{
+"start": 347.243,
+"dur": 2.99,
+"img": null,
+"hint": "số \"3\", bản đồ thế giới, các điểm sáng là nhà hàng Nhật lan ra khắp nơi",
+"move": "in"
+},
+{
+"start": 350.233,
+"dur": 2.99,
+"img": null,
+"hint": "số \"3\", bản đồ thế giới, các điểm sáng là nhà hàng Nhật lan ra khắp nơi",
+"move": "left"
+},
+{
+"start": 353.223,
+"dur": 2.99,
+"img": null,
+"hint": "số \"3\", bản đồ thế giới, các điểm sáng là nhà hàng Nhật lan ra khắp nơi",
+"move": "right"
+},
+{
+"start": 356.213,
+"dur": 2.99,
+"img": null,
+"hint": "số \"3\", bản đồ thế giới, các điểm sáng là nhà hàng Nhật lan ra khắp nơi",
+"move": "out"
+},
+{
+"start": 359.203,
+"dur": 2.99,
+"img": null,
+"hint": "số \"3\", bản đồ thế giới, các điểm sáng là nhà hàng Nhật lan ra khắp nơi",
+"move": "up"
+},
+{
+"start": 362.193,
+"dur": 2.99,
+"img": null,
+"hint": "số \"3\", bản đồ thế giới, các điểm sáng là nhà hàng Nhật lan ra khắp nơi",
+"move": "in"
+},
+{
+"start": 365.183,
+"dur": 2.99,
+"img": null,
+"hint": "số \"3\", bản đồ thế giới, các điểm sáng là nhà hàng Nhật lan ra khắp nơi",
+"move": "left"
+}
+],
+"caps": [
+{
+"start": 347.243,
+"dur": 2.329,
+"text": "Lý do thứ ba: họ không kể chuyện một mình."
+},
+{
+"start": 349.752,
+"dur": 5.162,
+"text": "Ẩm thực đi cùng du lịch, đi cùng phim ảnh, đi cùng đồ gốm, dao thủ công, đi cùng cả một lối sống."
+},
+{
+"start": 355.094,
+"dur": 6.756,
+"text": "Năm 2013, văn hóa ẩm thực Washoku được UNESCO ghi danh là di sản văn hóa phi vật thể của nhân loại."
+},
+{
+"start": 362.03,
+"dur": 5.563,
+"text": "Nhà hàng Nhật mở khắp thế giới, mang theo nước tương, miso và cả triết lý về mùa vụ, về sự cân bằng."
+}
+]
+},
+{
+"id": "b36",
+"ch": "Chương 4: Ba lý do thế giới nhớ Nhật hơn",
+"start": 368.173,
+"dur": 14.925,
+"ov": {
+"big": "~10 TRIỆU",
+"sub": "lượt xem"
+},
+"shots": [
+{
+"start": 368.173,
+"dur": 2.985,
+"img": null,
+"hint": "con số \"~10 TRIỆU LƯỢT XEM\" đếm lên, cạnh hình một thùng gỗ",
+"move": "left"
+},
+{
+"start": 371.158,
+"dur": 2.985,
+"img": null,
+"hint": "con số \"~10 TRIỆU LƯỢT XEM\" đếm lên, cạnh hình một thùng gỗ",
+"move": "right"
+},
+{
+"start": 374.143,
+"dur": 2.985,
+"img": null,
+"hint": "con số \"~10 TRIỆU LƯỢT XEM\" đếm lên, cạnh hình một thùng gỗ",
+"move": "out"
+},
+{
+"start": 377.128,
+"dur": 2.985,
+"img": null,
+"hint": "con số \"~10 TRIỆU LƯỢT XEM\" đếm lên, cạnh hình một thùng gỗ",
+"move": "up"
+},
+{
+"start": 380.113,
+"dur": 2.985,
+"img": null,
+"hint": "con số \"~10 TRIỆU LƯỢT XEM\" đếm lên, cạnh hình một thùng gỗ",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 368.173,
+"dur": 4.69,
+"text": "Bạn biết không, có một video tiếng Anh chỉ kể về một gia đình làm nước tương trong thùng gỗ."
+},
+{
+"start": 373.043,
+"dur": 1.972,
+"text": "Không có diễn viên, không có kỷ xảo."
+},
+{
+"start": 375.196,
+"dur": 1.825,
+"text": "Vậy mà đã có gần mười triệu lượt xem."
+},
+{
+"start": 377.2,
+"dur": 2.741,
+"text": "Mười triệu người, chịu ngồi xem một ông chú đóng thùng gỗ."
+},
+{
+"start": 380.121,
+"dur": 2.397,
+"text": "Đó là sức mạnh của một câu chuyện được kể đúng cách."
+}
+]
+},
+{
+"id": "b37",
+"ch": "Chương 4: Ba lý do thế giới nhớ Nhật hơn",
+"start": 383.098,
+"dur": 10.82,
+"ov": {},
+"shots": [
+{
+"start": 383.098,
+"dur": 3.607,
+"img": null,
+"hint": "một hũ tương Bần đứng một mình giữa khung hình trống",
+"move": "right"
+},
+{
+"start": 386.705,
+"dur": 3.607,
+"img": null,
+"hint": "một hũ tương Bần đứng một mình giữa khung hình trống",
+"move": "out"
+},
+{
+"start": 390.311,
+"dur": 3.607,
+"img": null,
+"hint": "một hũ tương Bần đứng một mình giữa khung hình trống",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 383.098,
+"dur": 1.564,
+"text": "Đó là cái khiến mình giật mình."
+},
+{
+"start": 384.842,
+"dur": 1.272,
+"text": "Họ không chỉ có món ngon."
+},
+{
+"start": 386.295,
+"dur": 3.263,
+"text": "Họ có cả một hệ thống, từ người làm, người bán, tới người kể chuyện."
+},
+{
+"start": 389.738,
+"dur": 3.6,
+"text": "Còn chúng ta, mỗi làng nghề đang tự kể chuyện của mình, nhỏ và rời rạc."
+}
+]
+},
+{
+"id": "b38",
+"ch": "Chương 4: Ba lý do thế giới nhớ Nhật hơn",
+"start": 393.918,
+"dur": 9.018,
+"ov": {},
+"shots": [
+{
+"start": 393.918,
+"dur": 3.006,
+"img": null,
+"hint": "bàn tay người già trao hũ tương cho một bàn tay trẻ",
+"move": "out"
+},
+{
+"start": 396.924,
+"dur": 3.006,
+"img": null,
+"hint": "bàn tay người già trao hũ tương cho một bàn tay trẻ",
+"move": "up"
+},
+{
+"start": 399.929,
+"dur": 3.006,
+"img": null,
+"hint": "bàn tay người già trao hũ tương cho một bàn tay trẻ",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 393.918,
+"dur": 4.587,
+"text": "Nhưng tin tốt là, thứ khó nhất thì mình đã có rồi: sản phẩm, lịch sử và con người."
+},
+{
+"start": 398.685,
+"dur": 3.67,
+"text": "Cái còn thiếu là kể câu chuyện ấy cho đúng, và kể cho đủ nhiều người nghe."
+}
+]
+},
+{
+"id": "b39",
+"ch": "Chương 5: Mình làm được gì?",
+"start": 402.935,
+"dur": 9.728,
+"ov": {
+"chapter": "MÌNH LÀM ĐƯỢC GÌ?"
+},
+"shots": [
+{
+"start": 402.935,
+"dur": 3.243,
+"img": null,
+"hint": "thẻ chương \"MÌNH LÀM ĐƯỢC GÌ?\"",
+"move": "up"
+},
+{
+"start": 406.178,
+"dur": 3.243,
+"img": null,
+"hint": "thẻ chương \"MÌNH LÀM ĐƯỢC GÌ?\"",
+"move": "in"
+},
+{
+"start": 409.42,
+"dur": 3.243,
+"img": null,
+"hint": "thẻ chương \"MÌNH LÀM ĐƯỢC GÌ?\"",
+"move": "left"
+}
+],
+"caps": [
+{
+"start": 404.535,
+"dur": 4.824,
+"text": "Nghe tới đây, chắc bạn sẽ hỏi: chuyện bảo tồn, chuyện thương hiệu quốc gia, thì liên quan gì tới mình?"
+},
+{
+"start": 409.539,
+"dur": 1.944,
+"text": "Thật ra, liên quan nhiều hơn bạn nghĩ."
+}
+]
+},
+{
+"id": "b40",
+"ch": "Chương 5: Mình làm được gì?",
+"start": 412.663,
+"dur": 13.161,
+"ov": {
+"big": "1",
+"sub": "kể chuyện quê mình"
+},
+"shots": [
+{
+"start": 412.663,
+"dur": 3.29,
+"img": null,
+"hint": "tay cầm điện thoại quay một hũ mắm của mẹ ở quê",
+"move": "in"
+},
+{
+"start": 415.953,
+"dur": 3.29,
+"img": null,
+"hint": "tay cầm điện thoại quay một hũ mắm của mẹ ở quê",
+"move": "left"
+},
+{
+"start": 419.243,
+"dur": 3.29,
+"img": null,
+"hint": "tay cầm điện thoại quay một hũ mắm của mẹ ở quê",
+"move": "right"
+},
+{
+"start": 422.533,
+"dur": 3.29,
+"img": null,
+"hint": "tay cầm điện thoại quay một hũ mắm của mẹ ở quê",
+"move": "out"
+}
+],
+"caps": [
+{
+"start": 412.663,
+"dur": 1.671,
+"text": "Việc thứ nhất: kể chuyện quê mình."
+},
+{
+"start": 414.514,
+"dur": 1.187,
+"text": "Không cần máy quay xịn."
+},
+{
+"start": 415.881,
+"dur": 4.468,
+"text": "Một video ngắn quay cảnh mẹ bạn làm dưa, ông bạn phơi tương, cô hàng xóm đánh chượp."
+},
+{
+"start": 420.529,
+"dur": 1.849,
+"text": "Mỗi video như vậy là một mảnh ghép."
+},
+{
+"start": 422.558,
+"dur": 2.685,
+"text": "Người Nhật cũng đã bắt đầu từ những câu chuyện nhỏ như vậy."
+}
+]
+},
+{
+"id": "b41",
+"ch": "Chương 5: Mình làm được gì?",
+"start": 425.824,
+"dur": 11.869,
+"ov": {
+"big": "2",
+"sub": "hỏi nguồn gốc"
+},
+"shots": [
+{
+"start": 425.824,
+"dur": 2.967,
+"img": null,
+"hint": "người mua đứng trước sạp hàng ở chợ, hỏi người bán",
+"move": "left"
+},
+{
+"start": 428.791,
+"dur": 2.967,
+"img": null,
+"hint": "người mua đứng trước sạp hàng ở chợ, hỏi người bán",
+"move": "right"
+},
+{
+"start": 431.758,
+"dur": 2.967,
+"img": null,
+"hint": "người mua đứng trước sạp hàng ở chợ, hỏi người bán",
+"move": "out"
+},
+{
+"start": 434.725,
+"dur": 2.967,
+"img": null,
+"hint": "người mua đứng trước sạp hàng ở chợ, hỏi người bán",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 425.824,
+"dur": 1.4,
+"text": "Việc thứ hai: hỏi nguồn gốc."
+},
+{
+"start": 427.404,
+"dur": 3.322,
+"text": "Lần tới đi chợ, hãy hỏi chai mắm này của làng nào, ủ bao lâu."
+},
+{
+"start": 430.906,
+"dur": 2.676,
+"text": "Khi người mua bắt đầu hỏi, người bán sẽ bắt đầu ghi."
+},
+{
+"start": 433.762,
+"dur": 3.35,
+"text": "Và khi nhãn ghi rõ, người làm nghề thật sẽ được trả công xứng đáng."
+}
+]
+},
+{
+"id": "b42",
+"ch": "Chương 5: Mình làm được gì?",
+"start": 437.692,
+"dur": 12.871,
+"ov": {
+"big": "3",
+"sub": "tặng quà quê"
+},
+"shots": [
+{
+"start": 437.692,
+"dur": 3.218,
+"img": null,
+"hint": "món quà quê gói giấy kraft, trao cho một người bạn nước ngoài",
+"move": "right"
+},
+{
+"start": 440.91,
+"dur": 3.218,
+"img": null,
+"hint": "món quà quê gói giấy kraft, trao cho một người bạn nước ngoài",
+"move": "out"
+},
+{
+"start": 444.128,
+"dur": 3.218,
+"img": null,
+"hint": "món quà quê gói giấy kraft, trao cho một người bạn nước ngoài",
+"move": "up"
+},
+{
+"start": 447.346,
+"dur": 3.218,
+"img": null,
+"hint": "món quà quê gói giấy kraft, trao cho một người bạn nước ngoài",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 437.692,
+"dur": 1.875,
+"text": "Việc thứ ba: tặng quà bằng đồ quê."
+},
+{
+"start": 439.748,
+"dur": 7.607,
+"text": "Lần tới có bạn nước ngoài, thay vì tặng bánh kẹo đóng hộp, hãy tặng một chai nước mắm ngon, một hũ tương Bần, kèm một câu chuyện ngắn về nơi làm ra nó."
+},
+{
+"start": 447.535,
+"dur": 2.449,
+"text": "Đó là cách quảng bá rẻ nhất, mà cũng thật nhất."
+}
+]
+},
+{
+"id": "b43",
+"ch": "Chương 6: Đọc nhãn 3 giây",
+"start": 450.563,
+"dur": 5.727,
+"ov": {
+"chapter": "ĐỌC NHÃN 3 GIÂY"
+},
+"shots": [
+{
+"start": 450.563,
+"dur": 2.863,
+"img": null,
+"hint": "thẻ chương \"ĐỌC NHÃN 3 GIÂY\", đồng hồ đếm 3–2–1",
+"move": "out"
+},
+{
+"start": 453.427,
+"dur": 2.863,
+"img": null,
+"hint": "thẻ chương \"ĐỌC NHÃN 3 GIÂY\", đồng hồ đếm 3–2–1",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 452.163,
+"dur": 2.947,
+"text": "Như đã hứa, đây là cách đọc nhãn nước mắm trong ba giây."
+}
+]
+},
+{
+"id": "b44",
+"ch": "Chương 6: Đọc nhãn 3 giây",
+"start": 456.29,
+"dur": 7.207,
+"ov": {
+"list": [
+"1 · TÊN",
+"Nước mắm",
+"Nước chấm",
+"Nước mắm pha chế"
+]
+},
+"shots": [
+{
+"start": 456.29,
+"dur": 3.604,
+"img": null,
+"hint": "số \"1\", tên sản phẩm trên nhãn được khoanh tròn",
+"move": "up"
+},
+{
+"start": 459.893,
+"dur": 3.604,
+"img": null,
+"hint": "số \"1\", tên sản phẩm trên nhãn được khoanh tròn",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 456.29,
+"dur": 1.346,
+"text": "Giây thứ nhất: nhìn tên."
+},
+{
+"start": 457.816,
+"dur": 2.784,
+"text": "Ghi là nước mắm, hay nước chấm, hay nước mắm pha chế."
+},
+{
+"start": 460.78,
+"dur": 2.137,
+"text": "Ba cái tên này là ba loại khác nhau."
+}
+]
+},
+{
+"id": "b45",
+"ch": "Chương 6: Đọc nhãn 3 giây",
+"start": 463.497,
+"dur": 11.516,
+"ov": {
+"list": [
+"2 · THÀNH PHẦN",
+"Cá cơm, muối → truyền thống",
+"Nước, đường, chất điều vị → pha chế"
+]
+},
+"shots": [
+{
+"start": 463.497,
+"dur": 2.879,
+"img": null,
+"hint": "số \"2\", dòng thành phần, các chữ \"cá cơm\", \"muối\" sáng lên đầu tiên",
+"move": "in"
+},
+{
+"start": 466.376,
+"dur": 2.879,
+"img": null,
+"hint": "số \"2\", dòng thành phần, các chữ \"cá cơm\", \"muối\" sáng lên đầu tiên",
+"move": "left"
+},
+{
+"start": 469.255,
+"dur": 2.879,
+"img": null,
+"hint": "số \"2\", dòng thành phần, các chữ \"cá cơm\", \"muối\" sáng lên đầu tiên",
+"move": "right"
+},
+{
+"start": 472.134,
+"dur": 2.879,
+"img": null,
+"hint": "số \"2\", dòng thành phần, các chữ \"cá cơm\", \"muối\" sáng lên đầu tiên",
+"move": "out"
+}
+],
+"caps": [
+{
+"start": 463.497,
+"dur": 1.737,
+"text": "Giây thứ hai: nhìn dòng thành phần."
+},
+{
+"start": 465.414,
+"dur": 3.056,
+"text": "Thành phần được xếp theo lượng, nhiều đứng trước, ít đứng sau."
+},
+{
+"start": 468.65,
+"dur": 2.137,
+"text": "Loại truyền thống thường chỉ có cá cơm và muối."
+},
+{
+"start": 470.966,
+"dur": 3.467,
+"text": "Nếu đứng đầu là nước, đường, chất điều vị, thì đó là loại pha chế."
+}
+]
+},
+{
+"id": "b46",
+"ch": "Chương 6: Đọc nhãn 3 giây",
+"start": 475.013,
+"dur": 7.203,
+"ov": {
+"big": "3 · ĐỘ ĐẠM",
+"sub": "gam đạm / lít"
+},
+"shots": [
+{
+"start": 475.013,
+"dur": 3.602,
+"img": null,
+"hint": "số \"3\", con số độ đạm trên nhãn phóng to",
+"move": "left"
+},
+{
+"start": 478.615,
+"dur": 3.602,
+"img": null,
+"hint": "số \"3\", con số độ đạm trên nhãn phóng to",
+"move": "right"
+}
+],
+"caps": [
+{
+"start": 475.013,
+"dur": 1.425,
+"text": "Giây thứ ba: nhìn độ đạm."
+},
+{
+"start": 476.618,
+"dur": 2.743,
+"text": "Con số này cho biết trong một lít có bao nhiêu gam đạm."
+},
+{
+"start": 479.541,
+"dur": 2.095,
+"text": "Thường thì càng nhiều cá, độ đạm càng cao."
+}
+]
+},
+{
+"id": "b47",
+"ch": "Chương 6: Đọc nhãn 3 giây",
+"start": 482.216,
+"dur": 17.955,
+"ov": {
+"split": [
+"NƯỚC MẮM",
+"NƯỚC CHẤM"
+]
+},
+"shots": [
+{
+"start": 482.216,
+"dur": 2.992,
+"img": null,
+"hint": "hai nhãn đặt cạnh nhau, khoanh đỏ từng điểm khác nhau",
+"move": "right"
+},
+{
+"start": 485.208,
+"dur": 2.992,
+"img": null,
+"hint": "hai nhãn đặt cạnh nhau, khoanh đỏ từng điểm khác nhau",
+"move": "out"
+},
+{
+"start": 488.201,
+"dur": 2.992,
+"img": null,
+"hint": "hai nhãn đặt cạnh nhau, khoanh đỏ từng điểm khác nhau",
+"move": "up"
+},
+{
+"start": 491.193,
+"dur": 2.992,
+"img": null,
+"hint": "hai nhãn đặt cạnh nhau, khoanh đỏ từng điểm khác nhau",
+"move": "in"
+},
+{
+"start": 494.186,
+"dur": 2.992,
+"img": null,
+"hint": "hai nhãn đặt cạnh nhau, khoanh đỏ từng điểm khác nhau",
+"move": "left"
+},
+{
+"start": 497.178,
+"dur": 2.992,
+"img": null,
+"hint": "hai nhãn đặt cạnh nhau, khoanh đỏ từng điểm khác nhau",
+"move": "right"
+}
+],
+"caps": [
+{
+"start": 482.216,
+"dur": 0.859,
+"text": "Thử áp dụng nhé."
+},
+{
+"start": 483.255,
+"dur": 4.388,
+"text": "Chai bên trái: tên là nước mắm, thành phần chỉ có cá cơm và muối, độ đạm ghi rõ."
+},
+{
+"start": 487.823,
+"dur": 5.161,
+"text": "Chai bên phải: tên là nước chấm, thành phần mở đầu bằng nước, rồi đường, rồi chất điều vị, rồi hương liệu."
+},
+{
+"start": 493.164,
+"dur": 2.417,
+"text": "Ba giây, bạn đã biết mình đang cầm loại nào."
+},
+{
+"start": 495.761,
+"dur": 3.83,
+"text": "Chọn loại nào là quyền của bạn, nhưng ít nhất, giờ bạn chọn với đôi mắt mở."
+}
+]
+},
+{
+"id": "b48",
+"ch": "Chương 6: Đọc nhãn 3 giây",
+"start": 500.171,
+"dur": 12.662,
+"ov": {
+"split": [
+"TỰ NHIÊN ≠ AN TOÀN TUYỆT ĐỐI",
+"CÔNG NGHIỆP ≠ ĐỘC HẠI"
+]
+},
+"shots": [
+{
+"start": 500.171,
+"dur": 3.166,
+"img": null,
+"hint": "chia đôi màn hình: chữ \"TỰ NHIÊN ≠ AN TOÀN TUYỆT ĐỐI\" và \"CÔNG NGHIỆP ≠ ĐỘC HẠI\"",
+"move": "out"
+},
+{
+"start": 503.336,
+"dur": 3.166,
+"img": null,
+"hint": "chia đôi màn hình: chữ \"TỰ NHIÊN ≠ AN TOÀN TUYỆT ĐỐI\" và \"CÔNG NGHIỆP ≠ ĐỘC HẠI\"",
+"move": "up"
+},
+{
+"start": 506.502,
+"dur": 3.166,
+"img": null,
+"hint": "chia đôi màn hình: chữ \"TỰ NHIÊN ≠ AN TOÀN TUYỆT ĐỐI\" và \"CÔNG NGHIỆP ≠ ĐỘC HẠI\"",
+"move": "in"
+},
+{
+"start": 509.668,
+"dur": 3.166,
+"img": null,
+"hint": "chia đôi màn hình: chữ \"TỰ NHIÊN ≠ AN TOÀN TUYỆT ĐỐI\" và \"CÔNG NGHIỆP ≠ ĐỘC HẠI\"",
+"move": "left"
+}
+],
+"caps": [
+{
+"start": 500.171,
+"dur": 3.343,
+"text": "Nhưng nhớ giúp mình: tự nhiên không có nghĩa là an toàn tuyệt đối."
+},
+{
+"start": 503.694,
+"dur": 3.4,
+"text": "Đồ lên men vẫn cần kiểm soát độ mặn, vi sinh và cách bảo quản."
+},
+{
+"start": 507.274,
+"dur": 2.154,
+"text": "Và công nghiệp cũng không có nghĩa là độc hại."
+},
+{
+"start": 509.607,
+"dur": 2.646,
+"text": "Điều quan trọng là chất lượng thật, và nhãn ghi thật."
+}
+]
+},
+{
+"id": "b49",
+"ch": "Kết (chậm lại)",
+"start": 512.833,
+"dur": 7.682,
+"ov": {},
+"shots": [
+{
+"start": 512.833,
+"dur": 3.841,
+"img": null,
+"hint": "bình minh trên biển, thuyền đánh cá về bến",
+"move": "up"
+},
+{
+"start": 516.674,
+"dur": 3.841,
+"img": null,
+"hint": "bình minh trên biển, thuyền đánh cá về bến",
+"move": "in"
+}
+],
+"caps": [
+{
+"start": 512.833,
+"dur": 1.978,
+"text": "Một chai nước mắm không chỉ là gia vị."
+},
+{
+"start": 514.991,
+"dur": 4.944,
+"text": "Đằng sau nó là biển, là cá cơm, là muối, là thời gian, và là bàn tay của những người làm nghề."
+}
+]
+},
+{
+"id": "b50",
+"ch": "Kết (chậm lại)",
+"start": 520.515,
+"dur": 7.487,
+"ov": {},
+"shots": [
+{
+"start": 520.515,
+"dur": 3.744,
+"img": null,
+"hint": "hũ tương phơi dưới nắng trong sân gạch",
+"move": "in"
+},
+{
+"start": 524.259,
+"dur": 3.744,
+"img": null,
+"hint": "hũ tương phơi dưới nắng trong sân gạch",
+"move": "left"
+}
+],
+"caps": [
+{
+"start": 520.515,
+"dur": 1.914,
+"text": "Một hũ tương cũng không chỉ là món ăn."
+},
+{
+"start": 522.609,
+"dur": 4.813,
+"text": "Đằng sau nó là hạt đậu, hạt gạo, là nắng, và là hiểu biết được truyền từ đời này sang đời khác."
+}
+]
+},
+{
+"id": "b51",
+"ch": "Kết (chậm lại)",
+"start": 528.003,
+"dur": 5.599,
+"ov": {},
+"shots": [
+{
+"start": 528.003,
+"dur": 5.599,
+"img": null,
+"hint": "mâm cơm gia đình, ánh đèn ấm",
+"move": "left"
+}
+],
+"caps": [
+{
+"start": 528.003,
+"dur": 1.523,
+"text": "Mình không cần trở thành Nhật Bản."
+},
+{
+"start": 529.705,
+"dur": 3.317,
+"text": "Mình chỉ cần kể câu chuyện của chính mình, trước khi nó bị quên mất."
+}
+]
+},
+{
+"id": "b52",
+"ch": "Kết (chậm lại)",
+"start": 533.602,
+"dur": 11.833,
+"ov": {
+"big": "QUÊ BẠN CÓ GÌ?",
+"sub": "đăng ký kênh để nghe tiếp"
+},
+"shots": [
+{
+"start": 533.602,
+"dur": 3.944,
+"img": null,
+"hint": "chữ \"QUÊ BẠN CÓ GÌ?\" + nút đăng ký",
+"move": "right"
+},
+{
+"start": 537.546,
+"dur": 3.944,
+"img": null,
+"hint": "chữ \"QUÊ BẠN CÓ GÌ?\" + nút đăng ký",
+"move": "out"
+},
+{
+"start": 541.491,
+"dur": 3.944,
+"img": null,
+"hint": "chữ \"QUÊ BẠN CÓ GÌ?\" + nút đăng ký",
+"move": "up"
+}
+],
+"caps": [
+{
+"start": 533.602,
+"dur": 5.251,
+"text": "Còn bây giờ, nói cho mình biết: quê bạn có loại mắm, loại tương nào xứng đáng được cả thế giới biết tới?"
+},
+{
+"start": 539.033,
+"dur": 4.809,
+"text": "Nếu thấy video này đáng xem, hãy đăng ký kênh để cùng mình kể tiếp những câu chuyện như vậy."
+},
+{
+"start": 544.022,
+"dur": 0.833,
+"text": "Hẹn gặp lại bạn."
+}
+]
+}
+]
+}

@@ -8,6 +8,8 @@ node shared/youtube/yt.mjs whoami <kênh>        # in tên kênh + channelId th�
 node shared/youtube/yt.mjs upload <kênh> --file x.mp4 --meta x.json --private [--confirm]
 node shared/youtube/yt.mjs upload <kênh> --file x.mp4 --meta x.json --now [--confirm]
 node shared/youtube/yt.mjs upload <kênh> --file x.mp4 --meta x.json --at "2026-12-01 09:00" [--confirm]   # giờ +07, ≥15 phút nữa
+node shared/youtube/yt.mjs captions <kênh> --video ID --file x.srt --lang vi [--confirm]          # tải phụ đề (captions.insert)
+node shared/youtube/yt.mjs localize <kênh> --video ID --lang en --meta en.json [--default vi] [--confirm]  # title + mô tả bản dịch
 ```
 
 - Thiếu `--confirm` thì chỉ dry-run: kiểm tra meta, file, token rồi dừng.
@@ -49,3 +51,8 @@ OAuth không chọn được kênh theo quyền Manager, token sẽ rơi vào k�
 | `rice-and-empires` | Rice & Empires @riceandempires | `UCXbGfWFVpLWxtpJk5CmgmCg` | raiangich → Brand Account Rice & Empires |
 | `ma-no-ke` | Ma Nó Kể @manokechuyen | `UCVU0SAILw3M8AqP2-JYFQxw` | raiangich → Brand Account Ma Nó Kể |
 | `baby-sensory` | Beebubeebo @beebubeebo | `UCj395-N8FiER9jEtyiyNMAQ` | raiangich → Brand Account Beebubeebo |
+
+## Phụ đề + bản dịch (captions / localize)
+- Cần scope `youtube` + `youtube.force-ssl`. Token cấp trước 2026-12-08 chỉ có upload + readonly → chạy lại `auth <kênh>` (chọn đúng Brand Account) rồi mới dùng được.
+- `localize` đặt `defaultLanguage` (mặc định `vi`) nếu video chưa có, giữ nguyên title/mô tả/tags gốc, thêm bản dịch vào `localizations`. `en.json` = `{"title", "description"}`.
+- Mạng: `yt.mjs` tự đặt `dns.setDefaultResultOrder('ipv4first')` + `net.setDefaultAutoSelectFamilyAttemptTimeout(2000)` (máy này undici fetch timeout tới Google, curl vẫn chạy). Không cần NODE_OPTIONS nữa.

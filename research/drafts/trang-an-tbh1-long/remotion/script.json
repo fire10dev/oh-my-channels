@@ -1,0 +1,60 @@
+{
+ "voice": "Thiện Minh",
+ "say": {"Indonesia": "In đô nê xi a", "A-D-N": "a đê en"},
+ "extra": {"3": 0.5, "6": 0.3, "12": 0.4, "19": 0.5, "23": 0.5, "28": 0.4, "32": 0.4, "36": 2.2},
+ "chapters": [
+  {"from": 1, "no": "00", "title": "Mở hồ sơ"},
+  {"from": 4, "no": "01", "title": "Hiện trường"},
+  {"from": 7, "no": "02", "title": "Nạn nhân"},
+  {"from": 13, "no": "03", "title": "Vết thương"},
+  {"from": 20, "no": "04", "title": "Hung khí"},
+  {"from": 24, "no": "05", "title": "Ba hướng điều tra"},
+  {"from": 29, "no": "06", "title": "Thế giới của ông"},
+  {"from": 33, "no": "07", "title": "Kết luận?"}
+ ],
+ "scenes": [
+  "Mười hai nghìn năm trước, / ở Tràng An, / một người đàn ông bị một vật nhọn găm vào cổ. // Hung khí vẫn nằm ngay cạnh ông.",
+  "Không nhân chứng, / không camera, / hồ sơ chỉ có đúng một bộ xương. // Vậy mà các nhà khoa học vẫn làm được cả một cuộc khám nghiệm.",
+  "Và càng khám, / vụ này càng lạ: // thứ đã bắn trúng ông, / có vẻ không thuộc về nơi này.",
+
+  "Hiện trường: / hang Thung Bình Một, / trong một ngọn núi đá vôi đứng riêng giữa đồng, / ở rìa tây bắc quần thể Tràng An, Ninh Bình.",
+  "Cuối năm hai nghìn không trăm mười bảy, / một nhóm khảo cổ Việt Nam và quốc tế đào ở cửa hang. // Xuống gần một mét, / họ chạm vào một hộp sọ.",
+  "Ông nằm giữa một lớp dày toàn vỏ ốc núi, / xương thú và than củi. // Nói thẳng ra, / đó là đống rác bếp của người tiền sử. // Với dân khảo cổ, / rác bếp quý hơn vàng.",
+
+  "Câu hỏi đầu tiên của mọi cuộc điều tra: // nạn nhân là ai?",
+  "Giới tính: nam. // Xương to và chắc, / A-D-N cũng xác nhận.",
+  "Tuổi thì hỏi răng và xương. // Răng khôn mọc đủ: / trên hai mươi mốt. // Đầu xương đòn vừa liền xong: / trên ba mươi. // Các đường khớp sọ chốt lại: / khoảng ba mươi lăm.",
+  "Cao chừng một mét bảy, / ngang ngửa thanh niên Việt Nam bây giờ. // Mà đó là mười hai nghìn năm trước, / khi chưa ai có sữa hộp.",
+  "Răng cửa mòn rất lạ, / mòn ở mặt trong. // Có lẽ ông dùng răng như bàn tay thứ ba, / để tước cây, tước sợi. // Nha sĩ thời nay mà thấy, / chắc sẽ thở dài.",
+  "Còn lại, / bộ xương gần như không có dấu bệnh tật. // Một người đàn ông khỏe mạnh, / đang độ sung sức. // Vậy cái gì đã giết ông?",
+
+  "Nghi phạm số một lộ diện ngay: / hộp sọ vỡ nát. // Ông bị đánh vào đầu chăng?",
+  "Không. // Đè ngay bên trên là một tảng đá lớn, / và trần hang có một hốc khuyết đúng chỗ đó. // Thủ phạm là… trần hang. // Nghi phạm số một: / trắng án.",
+  "Manh mối thật nằm ở cổ. // Ông có một chiếc xương sườn mọc thừa ở cổ, / thứ mà một trăm, / thậm chí năm trăm người mới có một. // Và chiếc xương hiếm ấy… / bị gãy.",
+  "Xương ở chỗ đó được cơ bọc kín. // Muốn làm gãy nó, / phải là một vật nhỏ, / nhọn, / lao tới rất nhanh. // To hơn một chút thôi, / ông đã chết tại chỗ.",
+  "Nhưng ông không chết ngay. // Chỗ gãy có lỗ thoát mủ, / tức là nhiễm trùng. // Hai đầu xương không liền lại, / mà cọ vào nhau thành một khớp giả.",
+  "Cơ thể cần rất lâu mới làm được như thế. // Nghĩa là ông đã sống thêm có lẽ vài tháng, / với một vết thương mưng mủ ở cổ, / mười hai nghìn năm trước khi có kháng sinh.",
+  "Và nằm lẫn giữa những mảnh xương ấy, / là tang vật số hai trăm sáu mươi tám.",
+
+  "Một mảnh thạch anh trắng đục, / hình tam giác, / dài chưa tới hai phân, / nặng không phẩy bốn gam. // Nhẹ hơn một chiếc kẹp giấy.",
+  "Bé thế thì làm được gì? // Một mình nó thì không. / Nhưng gắn vào đầu một thứ vũ khí phóng đi, / nó thành đầu đạn. // Trên cạnh còn một vết mẻ tí hon, / kiểu vết mẻ do va đập.",
+  "Rồi mới tới chỗ lạ nhất. // Hang này có sáu trăm mười lăm món đồ đá. / Hai mươi lăm món bằng thạch anh. // Không món nào được ghè đẽo kiểu này. / Cả vùng Tràng An cũng không.",
+  "Giống như khám một hiện trường ở làng, / mà nhặt được vỏ đạn của một loại súng… / cả vùng không ai có. // Bài báo dùng đúng một chữ: // ngoại lai.",
+
+  "Vậy nó từ đâu tới? // Có ba hướng điều tra.",
+  "Hướng một: / người lạ từ phương xa. // Mũi nhọn tí hon kiểu này, / tới giờ mới chỉ thấy trên các hòn đảo của Indonesia, / cách Tràng An hơn hai nghìn cây số. // Xa hơn cả đường từ Hà Nội vào tới Cà Mau.",
+  "Hướng hai: / người không đi, / nhưng hàng thì đi. // Mũi nhọn được đổi chác qua nhiều tay, / rồi mới tới đây. // Hướng này là kênh suy luận, / bài báo không viết.",
+  "Hướng ba, / thú vị nhất: / dân vùng này vốn cũng biết làm, / chỉ là chưa ai để ý. // Mái đá Ngườm ở Thái Nguyên, / cách Hà Nội chừng trăm cây số, / có rất nhiều mảnh đá nhỏ hai ba phân, / cùng thời với ông.",
+  "Biết đâu câu trả lời đã nằm sẵn trong kho bảo tàng, / dưới một cái nhãn rất khiêm tốn: // mảnh tước nhỏ.",
+
+  "Muốn hiểu vụ này, / phải nhìn thế giới của ông. // Mười hai nghìn năm trước, / kỷ băng hà vừa tàn, / mực biển còn thấp hơn bây giờ khoảng năm, sáu chục mét.",
+  "Vịnh Bắc Bộ khi ấy phần lớn là đất liền. // Từ Tràng An muốn ra tới biển, / phải đi bộ vài trăm cây số.",
+  "Người thời đó chưa trồng lúa, / chưa chăn nuôi. / Họ săn thú, / hái lượm, / và ăn rất nhiều ốc núi. // A-D-N của ông, / mẫu cổ nhất từng đọc được ở Việt Nam, / thuộc đúng dòng thợ săn bản địa ấy.",
+  "Phải vài nghìn năm sau, / biển mới dâng tràn vào, / biến Tràng An thành một vịnh Hạ Long thu nhỏ. // Nhưng đó là chuyện của một hồ sơ khác.",
+
+  "Quay lại câu hỏi lớn: / đây có phải án mạng? // Nhóm nghiên cứu cho rằng, / đây có lẽ là dấu vết xung đột giữa người với người, / sớm nhất ở Đông Nam Á lục địa.",
+  "Nhưng chỉ là có lẽ. // Một mũi lao lạc hướng trong buổi đi săn, / về lý thuyết cũng có thể để lại vết thương như thế. // Khoa học ở đây làm đúng việc của một thám tử tử tế: / chưa đủ chứng cứ thì chưa kết tội.",
+  "Có một điều thì rõ: / ông không bị bỏ mặc. // Vài tháng cuối đời ấy, / ai đã mang thức ăn, nước uống cho ông? // Khi ông mất, / ông được chôn ngay trong hang, / nằm co, / hai tay kê dưới mặt.",
+  "Mười hai nghìn năm sau, / hồ sơ vẫn mở. // Theo bạn, / mũi thạch anh ấy từ đâu tới: / người lạ, / hàng trao đổi, / hay chính người trong vùng? // Bình luận giả thuyết của bạn nhé."
+ ]
+}

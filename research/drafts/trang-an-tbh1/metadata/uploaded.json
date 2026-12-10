@@ -1,0 +1,19 @@
+{
+ "videoId": "fI5H-h5sWSk",
+ "url": "https://youtube.com/shorts/fI5H-h5sWSk",
+ "channel": {
+  "title": "MINDTOBURN",
+  "token": "mindtoburn"
+ },
+ "mode": "scheduled",
+ "at": "2026-12-07T08:09:45.337Z",
+ "file": "remotion/out/tbh1-short-v2.mp4",
+ "status": {
+  "uploadStatus": "uploaded",
+  "privacyStatus": "private",
+  "selfDeclaredMadeForKids": false,
+  "containsSyntheticMedia": true
+ },
+ "publishAt": "2026-12-07T12:00:00Z",
+ "note": "Owner set schedule 19:00 +07 and edited title/description in Studio (checked via API 2026-12-07 15:2x)"
+}
