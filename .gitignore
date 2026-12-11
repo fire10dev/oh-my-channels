@@ -34,3 +34,6 @@ shared/capcut/pyJianYingDraft/
 research/ref-nobody/**/*.jpg
 research/ref-nobody/**/*.webp
 .serena/
+
+# trỏ tới thư mục ASSETS (media ngoài git), riêng từng máy: shared/assets/assets.py point DIR
+/.assets

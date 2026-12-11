@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
 """assets.py — media ngoài git (nhạc, ảnh, giọng đọc, kit) nằm trong một thư mục ASSETS riêng, cùng cấu trúc đường dẫn với repo.
 
-ASSETS = thư mục "oh-my-channels-assets" (bản trên Google Drive do owner upload tay). Lấy từ --assets hoặc biến môi trường OMC_ASSETS.
+Mô hình: MỘT thư mục ASSETS "oh-my-channels-assets" (share qua Google Drive) là nơi media nằm thật. Repo chỉ trỏ tới nó:
+  repo/.assets                      -> ASSETS (symlink tuyệt đối, gitignore, riêng từng máy; đổi chỗ ASSETS = chạy lại `point`)
+  repo/<thư mục media>              -> <tương đối>/.assets/<thư mục media>  (img/, music/, public/audio/…)
 
-  assets.py pack  --assets DIR [--dry]   máy có media: copy file media bị gitignore sang DIR/<đường dẫn trong repo> (APFS clone, không tốn chỗ)
-  assets.py link  --assets DIR [--dry]   máy mới checkout: tạo symlink repo/<path> -> DIR/<path> cho mọi file trong DIR mà repo chưa có
+  assets.py point DIR               đặt repo/.assets -> DIR (máy mới, hoặc ASSETS dời vào Drive)
+  assets.py link  [--dry]           tạo symlink cho mọi thư mục/file trong ASSETS mà repo chưa có; sửa symlink hỏng / kiểu cũ
+  assets.py adopt [--dry]           máy đang giữ media thật trong repo: dời thư mục media thuần vào ASSETS rồi thay bằng symlink
+                                    (bản gốc chuyển sang thư mục backup cạnh repo, không xoá)
+  assets.py pack  [--dry]           copy file media còn nằm thật trong repo sang ASSETS (file lẻ trong thư mục có code)
+ASSETS lấy từ --assets, OMC_ASSETS, hoặc repo/.assets.
 
 Bỏ qua: node_modules, .venv, cache, *.log, .DS_Store, và remotion/out (bản render: dựng lại được, video đã nằm trên YouTube).
 Chạy từ bất kỳ đâu trong repo. Không xoá gì; `pack` ghi đè file trong DIR chỉ khi khác kích thước hoặc mtime.
@@ -68,6 +74,70 @@ def pack(assets: Path, dry: bool):
     print(f'{"(dry) " if dry else ""}pack: {n} file, {size/1e6:.0f} MB -> {assets}')
 
 
+POINTER = REPO / '.assets'
+
+
+def target(dst: Path, rel: str) -> str:
+    """Đích symlink tương đối đi qua repo/.assets, để dời ASSETS chỉ cần sửa một symlink."""
+    return os.path.relpath(POINTER / rel, dst.parent)
+
+
+def point(assets: Path):
+    if POINTER.is_symlink():
+        POINTER.unlink()
+    elif POINTER.exists():
+        sys.exit(f'{POINTER} tồn tại và không phải symlink')
+    POINTER.symlink_to(assets, target_is_directory=True)
+    print(f'.assets -> {assets}')
+
+
+def media_dirs():
+    """Thư mục cao nhất chỉ chứa media bị gitignore (không file tracked, không code chưa track, không thứ bị bỏ qua như out/)."""
+    media = set(ignored_files())
+    pure = {}
+    for d, dirs, files in os.walk(REPO, topdown=False):
+        p = Path(d)
+        if p == REPO or '.git' in p.parts:
+            continue
+        rel = p.relative_to(REPO).as_posix()
+        ok = all(pure.get(f'{rel}/{x}', False) for x in dirs) and bool(files or dirs)
+        for name in files:
+            if name in SKIP_NAMES:
+                continue
+            f = p / name
+            ok = ok and not f.is_symlink() and f'{rel}/{name}' in media
+        if p.is_symlink():
+            ok = False
+        pure[rel] = ok
+    tops = [r for r, ok in pure.items() if ok and not pure.get(r.rsplit('/', 1)[0] if '/' in r else '', False)]
+    return sorted(tops), media
+
+
+def adopt(assets: Path, dry: bool):
+    tops, media = media_dirs()
+    backup = REPO.parent / f'.{REPO.name}-media-backup'
+    covered = set()
+    n_files = 0
+    for rel in tops:
+        files = [m for m in media if m.startswith(rel + '/')]
+        covered.update(files)
+        missing = [m for m in files if not (assets / m).exists() or (assets / m).stat().st_size != (REPO / m).stat().st_size]
+        if missing:
+            print(f'BỎ QUA {rel}: {len(missing)} file chưa có/khác trong ASSETS (chạy pack trước), vd {missing[0]}'); continue
+        n_files += len(files)
+        if dry:
+            print(f'adopt {rel}  ({len(files)} file)'); continue
+        (backup / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.move(str(REPO / rel), str(backup / rel))
+        (REPO / rel).symlink_to(target(REPO / rel, rel), target_is_directory=True)
+    loose = sorted(media - covered)
+    print(f'{"(dry) " if dry else ""}adopt: {len(tops)} thư mục, {n_files} file -> symlink; backup bản gốc: {backup}')
+    if loose:
+        print(f'{len(loose)} file media nằm lẫn với code, giữ nguyên trong repo (đã có bản trong ASSETS qua pack), vd:')
+        for m in loose[:10]:
+            print('   ', m)
+
+
 def link(assets: Path, dry: bool):
     """Symlink ở cấp THƯ MỤC cao nhất mà repo chưa có (img/, music/, public/audio/…), chỉ symlink từng file khi thư mục đã có
     file trong git. Lý do: Remotion không phục vụ file trong public/ nếu bản thân file là symlink (404), nhưng đi theo symlink thư mục."""
@@ -79,15 +149,18 @@ def link(assets: Path, dry: bool):
         if dry:
             print(f'link {kind:4} {rel}'); return
         dst.parent.mkdir(parents=True, exist_ok=True)
-        dst.symlink_to(src, target_is_directory=src.is_dir())
+        dst.symlink_to(target(dst, src.relative_to(assets).as_posix()), target_is_directory=src.is_dir())
 
     def walk(src_dir: Path):
         for src in sorted(src_dir.iterdir()):
             if src.name in SKIP_NAMES or src.name == 'README-ASSETS.md':
                 continue
             dst = REPO / src.relative_to(assets)
-            if dst.is_symlink() and not dst.exists():
-                dst.unlink()  # symlink hỏng (ASSETS đổi chỗ): làm lại
+            if dst.is_symlink() and (not dst.exists() or os.path.isabs(os.readlink(dst))):
+                if dry:
+                    print(f'relink {dst.relative_to(REPO).as_posix()}')
+                else:
+                    dst.unlink()  # symlink hỏng, hoặc kiểu cũ trỏ tuyệt đối vào ASSETS: làm lại qua .assets
             if src.is_dir():
                 if not dst.exists():
                     make(src, dst, 'dir')
@@ -106,16 +179,30 @@ def link(assets: Path, dry: bool):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['pack', 'link'])
+    ap.add_argument('cmd', choices=['pack', 'link', 'adopt', 'point'])
+    ap.add_argument('dir', nargs='?', help='cho `point`: thư mục ASSETS')
     ap.add_argument('--assets', default=os.environ.get('OMC_ASSETS'))
     ap.add_argument('--dry', action='store_true')
     a = ap.parse_args()
-    if not a.assets:
-        sys.exit('cần --assets DIR hoặc OMC_ASSETS')
-    assets = Path(a.assets).expanduser().resolve()
-    if a.cmd != 'pack' and not assets.is_dir():
-        sys.exit(f'không thấy thư mục {assets}')
-    {'pack': lambda: pack(assets, a.dry), 'link': lambda: link(assets, a.dry)}[a.cmd]()
+    if a.cmd == 'point':
+        d = a.dir or a.assets
+        if not d or not Path(d).expanduser().is_dir():
+            sys.exit('cần thư mục ASSETS có thật: assets.py point DIR')
+        return point(Path(d).expanduser().resolve())
+    if a.assets:
+        assets = Path(a.assets).expanduser().resolve()
+        if not POINTER.is_symlink() or POINTER.resolve() != assets:
+            if a.dry:
+                print(f'(dry) sẽ đặt .assets -> {assets}')
+            else:
+                point(assets)
+    elif POINTER.is_symlink():
+        assets = POINTER.resolve()
+    else:
+        sys.exit('cần --assets DIR, OMC_ASSETS, hoặc chạy `assets.py point DIR` trước')
+    if not assets.is_dir():
+        sys.exit(f'không thấy thư mục {assets} (.assets hỏng? chạy `assets.py point DIR`)')
+    {'pack': lambda: pack(assets, a.dry), 'link': lambda: link(assets, a.dry), 'adopt': lambda: adopt(assets, a.dry)}[a.cmd]()
 
 
 if __name__ == '__main__':
