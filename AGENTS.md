@@ -3,14 +3,9 @@
 Mọi kênh YouTube của FIRE10 trong một repo. Dự án cá nhân, chạy trên nhiều máy và nhiều agent.
 
 ## ⚠️ Media KHÔNG có trong git: đọc trước khi dựng hay render
-Ảnh, nhạc, giọng đọc (wav), kit footage nằm thật trong **một** thư mục **ASSETS** `oh-my-channels-assets`, được share qua Google Drive, có cùng cấu trúc đường dẫn với repo. Repo chỉ trỏ tới thư mục này: `repo/.assets` → ASSETS (riêng từng máy), còn các thư mục media (`img/`, `public/audio/`…) là symlink tương đối đi qua `.assets`.
-1. Đầu session, nếu `.assets` chưa có hoặc bị hỏng, thiếu `img/`, `public/audio/` hay `public/music/`, hoặc Remotion báo 404 `staticFile`:
-   ```bash
-   python3 shared/assets/assets.py point "<đường dẫn tới oh-my-channels-assets>"; python3 shared/assets/assets.py link
-   ```
-   Lệnh này chỉ tạo symlink, không xoá gì, chạy lại nhiều lần vẫn an toàn. **Không** tự tải lại ảnh, **không** sinh lại giọng đọc hay nhạc thay cho file có sẵn trong ASSETS: giọng VieNeu mỗi lần sinh ra một khác, còn nhạc Flow Music không có nguồn tải lại.
-2. Dựng thêm media: file ghi vào thư mục đã là symlink thì nằm thẳng trong ASSETS. Project mới thì dựng xong chạy `python3 shared/assets/assets.py pack && python3 shared/assets/assets.py adopt`.
-3. Không tìm thấy ASSETS thì dừng lại và hỏi owner. Không render với media thiếu hoặc media thay thế.
+Mọi media thật (ảnh, nhạc, giọng đọc wav, kit footage) nằm trong **`assets/`** ở gốc repo. Thư mục này bị gitignore và có cùng cấu trúc đường dẫn với repo. Các thư mục media trong code (`img/`, `public/audio/`, `public/music/`…) là symlink tương đối trỏ vào `assets/`. Bàn giao máy khác: owner zip cả repo.
+1. Thiếu `assets/` hoặc Remotion báo 404 `staticFile`: dừng lại và hỏi owner. Không render với media thiếu hoặc media thay thế. **Không** tự tải lại ảnh, **không** sinh lại giọng đọc hay nhạc thay cho file có trong `assets/`: giọng VieNeu mỗi lần sinh ra một khác, còn nhạc Flow Music không có nguồn tải lại.
+2. Dựng project mới xong: chạy `python3 shared/assets/assets.py adopt` để dời thư mục media vào `assets/`, rồi báo trong báo cáo cuối "symlink mới cần commit".
 Chi tiết: `shared/assets/README.md`.
 
 ## Bố cục

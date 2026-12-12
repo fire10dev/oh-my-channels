@@ -35,5 +35,5 @@ research/ref-nobody/**/*.jpg
 research/ref-nobody/**/*.webp
 .serena/
 
-# trỏ tới thư mục ASSETS (media ngoài git), riêng từng máy: shared/assets/assets.py point DIR
-/.assets
+# media (ảnh, nhạc, giọng đọc, kit): nằm thật ở assets/, code trỏ vào bằng symlink tương đối; zip cả repo khi bàn giao
+/assets/
