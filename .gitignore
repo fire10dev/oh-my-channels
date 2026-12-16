@@ -37,3 +37,6 @@ research/ref-nobody/**/*.webp
 
 # media (ảnh, nhạc, giọng đọc, kit): nằm thật ở assets/, code trỏ vào bằng symlink tương đối; zip cả repo khi bàn giao
 /assets/
+
+# ghi chú nội bộ (2nd brain): không vào git, đồng bộ qua Google Drive cùng assets/
+/megabrain/

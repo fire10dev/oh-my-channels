@@ -1,0 +1,20 @@
+# rclone filter: thứ tự quan trọng, luật đầu tiên khớp sẽ thắng
++ **/.env.example
+- **/.env
+- **/.env.*
+- **/*.pem
+- **/*.key
+- **/client_secret*
+- **/cookies*
+- **/node_modules/**
+- **/.venv/**
+- **/venv/**
+- **/__pycache__/**
+- **/.remotion/**
+- **/.cache/**
+- **/.build/**
+- **/.buildtmp/**
+- shared/ace-step/checkpoints/**
+- .DS_Store
+- **/.DS_Store
+- *.log
