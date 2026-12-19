@@ -26,3 +26,7 @@ Kênh @MINDTOBURN · UCIEL0-WP-Q3LuGKZc7Z3k6A. Trao đổi với owner bằng ti
 - Short dẫn Long tập trung một câu hỏi, khoảng 50–60 giây hoặc ngắn hơn nếu đủ ý. Thumbnail dọc giữ chữ và nhận diện của Long, nâng dòng Khoa học vui vẻ tránh giao diện YouTube. Giữ mô tả có nội dung, bỏ phần liệt kê ảnh, nhạc, giọng đọc trừ ghi công bắt buộc. Chuẩn bị Community khi được giao.
 - Cập nhật YT Hub sau từng bước bằng set/log/fact/task với YTHUB_ACTOR. Ghi quyết định mới vào MEGABRAIN. Duyệt nháp, duyệt xuất bản cuối và cho phép tải lên là các quyết định riêng.
 - Chỉ upload khi owner lệnh rõ trong chat cho đúng video, kể cả private. Owner tự publish/schedule. Không tự sửa video, gắn Related, đăng Community, bình luận hay đổi cài đặt. Lịch thử nghiệm và URL có sẵn không cấp quyền thao tác.
+
+## Tham khảo
+
+- Podcast dễ ngủ (học từ Messtori, 17/12/2026): `research/reports/2026-12-17-mindtoburn-hoc-tu-messtori.md`. §7 liệt kê MP4 từng Long trên Drive kèm file ID. Đây là hướng thử, owner tự ra chỉ thị.
