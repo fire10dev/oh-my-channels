@@ -112,4 +112,4 @@ Lưu ý cho người ra chỉ thị:
 - Nhạc nền phải là Flow Music (`flow-music-mindtoburn/` trên Drive) hoặc YouTube Audio Library.
 - Không có Long nào dài 10–15 phút. 9 chương (bỏ R04) chỉ được khoảng 45–55 phút.
 
-Dữ liệu thô của Messtori (70 video, view, thời lượng) ở `research/reports/2026-12-17-messtori-channel.tsv` trong repo.
+Dữ liệu thô của Messtori (70 video, view, thời lượng) ở `research/reports/2026-12-17-mindtoburn-podcast-de-ngu-kenh-mau.tsv` trong repo.
