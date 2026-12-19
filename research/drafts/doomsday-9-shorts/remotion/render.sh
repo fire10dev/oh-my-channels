@@ -6,5 +6,5 @@ SCALE=${SCALE:-0.3333333333333333}
 OUT=../../../../assets/research/drafts/doomsday-9-shorts/out
 mkdir -p "$OUT"
 for id in "$@"; do
-  npx remotion render "$id" "$OUT/$id-draft.mp4" --scale="$SCALE" --log=error --concurrency=4
+  NAME=${NAME:-draft}; npx remotion render "$id" "$OUT/$id-$NAME.mp4" --scale="$SCALE" --log=error --concurrency=4
 done
