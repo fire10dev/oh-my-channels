@@ -29,4 +29,4 @@ Kênh @MINDTOBURN · UCIEL0-WP-Q3LuGKZc7Z3k6A. Trao đổi với owner bằng ti
 
 ## Tham khảo
 
-- Podcast dễ ngủ (học từ Messtori, 17/12/2026): `research/reports/2026-12-17-mindtoburn-hoc-tu-messtori.md`. §7 liệt kê MP4 từng Long trên Drive kèm file ID. Đây là hướng thử, owner tự ra chỉ thị.
+- Podcast dễ ngủ (17/12/2026): `research/reports/2026-12-17-mindtoburn-podcast-de-ngu.md`. §7 liệt kê MP4 từng Long trên Drive kèm file ID. Đây là hướng thử, owner tự ra chỉ thị.
